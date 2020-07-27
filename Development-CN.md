@@ -10,7 +10,7 @@
 
 比如 `BATTLE_PREPARATION` 按钮文件是这样的
 
-![BATTLE_PREPARATION](development.assets/BATTLE_PREPARATION.png)
+![BATTLE_PREPARATION](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/development.assets/BATTLE_PREPARATION.png)
 
 在 `asset.py` 它是这样的
 
@@ -24,7 +24,7 @@ BATTLE_PREPARATION = Button(area=(1043, 607, 1241, 667), color=(234, 179, 97), b
 
 1. **截图**
 
-   ![screenshot](development.assets/screenshot.png)
+   ![screenshot](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/development.assets/screenshot.png)
 
 2. **将图片复制到./asset下相应的目录中**, 更改文件名, 比如 `SEARCH_CONFIRM.png`
 
@@ -115,7 +115,7 @@ BATTLE_PREPARATION = Button(area=(1043, 607, 1241, 667), color=(234, 179, 97), b
 
 下图展示了`self.get_relative_image((-1, -1, 1, 0), output_shape=(120, 60))`的裁切区域
 
-![relative_crop](development.assets/relative_crop.png)
+![relative_crop](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/development.assets/relative_crop.png)
 
 运行 `dev_tools/relative_crop.py` 后, 会得到大量的临时图片, 找到对应格子的图片, 在图片中裁切出需要的模板.
 
@@ -162,7 +162,7 @@ BATTLE_PREPARATION = Button(area=(1043, 607, 1241, 667), color=(234, 179, 97), b
 
    在 `碧蓝航线WIKI` 中查看敌人刷新信息, 如果是新地图, WIKI可能需要一两天的时间更新.
 
-   ![wiki_7_2](development.assets/wiki_7_2.jpg)
+   ![wiki_7_2](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/development.assets/wiki_7_2.jpg)
 
    ```
    MAP.map_data = '''
