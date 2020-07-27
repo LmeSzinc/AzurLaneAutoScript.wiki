@@ -10,10 +10,11 @@
 
 **Development**
 
-* Perspective [EN]
-* [Pespective](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Perspective-CN) [CN]
-* Debug perspective [EN]
+* [Perspective [EN]](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Perspective-EN)
+* [Pespective [CN]](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Perspective-CN)
+* [Debug perspective [EN]](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/How-to-debug-a-perspective-error)
+* [Item statistics --DEPRECATED--](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/How-to-do-statistics-on-item-drop-rate)
 
 **MISC**
 
-* Bugs in AzurLane [EN]
+* [Bugs in AzurLane [EN]](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Bugs-in-AzurLane)
