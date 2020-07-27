@@ -28,15 +28,15 @@ In one point perspective:
 - the perspective of horizontal lines are still horizontal lines.
 - the perspective of all vertical lines intersect at one point, called `vanish point`. The further a vanish point away from grids, the perspective of vertical lines closer to 90 degree.
 
-![vanish_point](perspective.assets/vanish_point.png)
+![vanish_point](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/perspective.assets/vanish_point.png)
 
 - All diagonals of the grids intersect at one point, called `distant point`, The further a distant point away from grids, the grid become fatter. In fact, there are 2 distant point, the following image draws the one to the left of vanish point.
 
-![distant_point](perspective.assets/distant_point.png)
+![distant_point](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/perspective.assets/distant_point.png)
 
 ## Screenshot Pre-processing
 
-![preprocess](perspective.assets/preprocess.png)
+![preprocess](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/perspective.assets/preprocess.png)
 
 When perspective.py gets an screenshot, function  `load_image`  do such process:
 
@@ -66,13 +66,13 @@ FIND_PEAKS_PARAMETERS = {
 }
 ```
 
-![find_peaks](perspective.assets/find_peaks.png)
+![find_peaks](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/perspective.assets/find_peaks.png)
 
 As you can see, some grid lines are not detected and has many mistake as well. Not a big deal.
 
 Scan every row and draw the image. (For better performance, image will be flatten to 1-D array before detection, which will reduce time cost to 1/4.)
 
-![peaks](perspective.assets/peaks.png)
+![peaks](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/perspective.assets/peaks.png)
 
 We gets 4 images so far, they are `vertical inner lines`, `horizontal inner lines`, `vertical edge lines`, `horizontal edge lines`. This process takes about 0.13 s on `I7-8700k` , and the full map detection process will take about 0.15 s.
 
@@ -82,7 +82,7 @@ P. S. Parameters use to detect inner lines are different from edge lines. In dif
 
 Function `hough_lines` use  `cv2.HoughLines` to detect lines. Now we have 4 group of lines.
 
-![hough_lines_1](perspective.assets/hough_lines_1.png)
+![hough_lines_1](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/perspective.assets/hough_lines_1.png)
 
 Take `vertical inner lines` for example. There some incorrect lines.
 
@@ -94,7 +94,7 @@ As mention above, all vertical lines in one point perspective intersect at one p
 
 Function `_vanish_point_value` , use to calculate the distance between a point and a group of lines, and use `scipy.optimize.brute` to brute-force solve the closest point to vertical lines, which is called `vanish point`. This surface shows the sum of distance from the point to the group of vertical line. In order to ignore wrong lines far away from vanish point, it uses logarithm.
 
-![vanish_point_distance](perspective.assets/vanish_point_distance.png)
+![vanish_point_distance](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/perspective.assets/vanish_point_distance.png)
 
 Still remember `mid` ? we re-link then to vanish point, and act as vertical lines. This is the 2nd correction.
 
@@ -104,13 +104,13 @@ We intersect the corrected vertical lines and the origin horizontal lines. `dist
 
 This image draws the oblique lines. Although there are many mistakes, it do gets the correct point.
 
-![diatant_point_links](perspective.assets/diatant_point_links.png)
+![diatant_point_links](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/perspective.assets/diatant_point_links.png)
 
 ## Cleansing Grid Lines
 
 With the above process, we get grid lines like this. It's generally correct, but with mistakes.
 
-![mid_cleanse_before](perspective.assets/mid_cleanse_before.png)
+![mid_cleanse_before](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/perspective.assets/mid_cleanse_before.png)
 
 Take the `mid` of vertical lines.
 
@@ -124,7 +124,7 @@ We know all grid has a same width, so theoretically, `mid` is an arithmetic prog
 
 Then, transform the linear function as `b = -x * a + y`, and  `x ∈ [n - 10, n + 10]` . If treat `a` to be independent variable and treat `b` to be dependent variable, it's a group of lines with amount of 11 * 21. Draw them.
 
-![mid_cleanse_lines_with_circle](perspective.assets/mid_cleanse_lines_with_circle.png)
+![mid_cleanse_lines_with_circle](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/perspective.assets/mid_cleanse_lines_with_circle.png)
 
 Discover that many lines intersect at where the orange circle pointed out, we call them `coincident point`. Those incorrect `mid` from incorrect lines can't intersect there, and get deleted.
 
@@ -143,19 +143,19 @@ So the linear function is `y = 129.0958336 * x - 201.33197146` .
 > ```
 > This function makes it less effect by lines far away, encourage optimizer to choose the local minimum.
 >
-> ![mid_cleanse_function](perspective.assets/mid_cleanse_function.png)
+> ![mid_cleanse_function](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/perspective.assets/mid_cleanse_function.png)
 
 >How to cleanse horizontal lines?
 >
 >Make any line through `distant point`, link intersections and  `vanish point` . This finish a map relation from horizontal lines to vertical lines. When cleanse finished, do a reversed process.
 >
->![mid_cleanse_convert](perspective.assets/mid_cleanse_convert.png)
+>![mid_cleanse_convert](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/perspective.assets/mid_cleanse_convert.png)
 
 At last, generate `mid`, and crop it with the edge of map and screen. Missing `mid` get filled now. Re-link `mid` to vanish point, and the cleansing of grid lines is finished.
 
 Draw results:
 
-![mid_cleanse_after](perspective.assets/mid_cleanse_after-1584008112022.png)
+![mid_cleanse_after](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/perspective.assets/mid_cleanse_after-1584008112022.png)
 
 # Grid Cropping
 
@@ -163,7 +163,7 @@ In fact, shipgrils, enemies, mystery are images fixed on grid center. They are s
 
 P. S. They are scaled only, but not perspective transform. Only red border and yellow border on the ground are perspective transformed.
 
-![crop_basic](perspective.assets/crop_basic.png)
+![crop_basic](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/perspective.assets/crop_basic.png)
 
 In `grid_predictor.py`, provides function  `get_relative_image` , which do crops according to grid center, and rescale to given shape. Now we can simply use template matching.
 
@@ -180,7 +180,7 @@ for loca, grid in grids.grids.items():
 out
 ```
 
-![crop_scale](perspective.assets/crop_scale.png)
+![crop_scale](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/perspective.assets/crop_scale.png)
 
 ## Parsing Grid Data
 
