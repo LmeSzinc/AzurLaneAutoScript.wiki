@@ -14,21 +14,21 @@
 
    你会看到有一个名为 `toolkit` 的目录, 和一个名为 `Easy_Install-V2.bat` 的批处理文件
 
-   ![folder_unzip](Installation_cn.assets/folder_unzip.png)
+   ![folder_unzip](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/Installation_cn.assets/folder_unzip.png)
 
 3. **右键 Easy_Install-V2.bat, 选择"以管理员身份运行"**
 
    当看到这些提示时, 说明已经获取到管理员权限, 按下回车键继续
 
-   ![install_admin](Installation_cn.assets/install_admin.png)
+   ![install_admin](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/Installation_cn.assets/install_admin.png)
 
    这下面这个界面,  输入 `gitee` , 也就是从选择码云(gitee)镜像下载, 然后按下回车键
 
-   ![install_batch](Installation_cn.assets/install_batch.png)
+   ![install_batch](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/Installation_cn.assets/install_batch.png)
 
    当看到如下信息时, 说明安装成功
 
-   ![install_batch_finish](Installation_cn.assets/install_batch_finish.png)
+   ![install_batch_finish](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/Installation_cn.assets/install_batch_finish.png)
 
    再次按下回车, 就会回到标题界面
 
@@ -38,13 +38,13 @@
 
    在安装完成后, 你会看到刚才的目录下多出很多文件和文件夹
 
-   ![folder_install_finish](Installation_cn.assets/folder_install_finish.png)
+   ![folder_install_finish](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/Installation_cn.assets/folder_install_finish.png)
 
    现在右键点击 alas.bat, 选择 "**以管理员身份运行**"
 
    你将会看到一个黑色的命令行窗口
 
-   ![alas_adb](Installation_cn.assets/alas_adb.png)
+   ![alas_adb](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/Installation_cn.assets/alas_adb.png)
 
    在第一次运行的时候, 要求输入模拟器的SERIAL
 
@@ -62,17 +62,17 @@
 
    你会看到一些一闪而过的信息
 
-   ![alas_u2_init](Installation_cn.assets/alas_u2_init.png)
+   ![alas_u2_init](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/Installation_cn.assets/alas_u2_init.png)
 
    接下来, 进入到主界面
 
-   ![alas_main](Installation_cn.assets/alas_main.png)
+   ![alas_main](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/Installation_cn.assets/alas_main.png)
 
    按下数字2, 也就是选择国服, 然后回车
 
    然后 Alas 的 GUI 就出来了
 
-   ![alas_gui](Installation_cn.assets/alas_gui.png)
+   ![alas_gui](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/Installation_cn.assets/alas_gui.png)
    
 5. **检查模拟器连接**
 
@@ -88,11 +88,11 @@
 
    - 点击`开始`, 这将保存选项并检查连接, 然后点击`编辑`返回主界面
 
-   ![alas_emulator_settings](Installation_cn.assets/alas_emulator_settings.png)
+   ![alas_emulator_settings](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/Installation_cn.assets/alas_emulator_settings.png)
 
    当你看到以下信息时, 说明一切正常.
 
-   ![alas_emulator_save](Installation_cn.assets/alas_emulator_save.png)
+   ![alas_emulator_save](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/Installation_cn.assets/alas_emulator_save.png)
 
    现在可以点击`编辑`返回主界面, 开始使用Alas了.
 
@@ -102,13 +102,13 @@
 
 右键点击 alas.bat, 选择 "**以管理员身份运行**", 进入 Alas.bat 的主界面.
 
-![alas_main](Installation_cn.assets/alas_main.png)
+![alas_main](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/Installation_cn.assets/alas_main.png)
 
 按下数字4, 也就是更新, 再按下回车键.
 
 这里会询问更新的方式.
 
-![alas_update_method](Installation_cn.assets/alas_update_method.png)
+![alas_update_method](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/Installation_cn.assets/alas_update_method.png)
 
 一般选 1 , 也就是覆盖已有文件(会保留用户设置). 如果你手动修改了一些文件, 比如编写了自己的地图逻辑, 并且希望保留, 就选 2.
 
@@ -116,7 +116,7 @@
 
 进入到选择界面
 
-![alas_update](Installation_cn.assets/alas_update.png)
+![alas_update](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/Installation_cn.assets/alas_update.png)
 
 输入数字4, 选择从gitee镜像更新. 如果 Alas 有大版本更新需要更新, 就输入数字 5, 更新运行环境.
 
@@ -124,7 +124,7 @@
 
 看到以下信息时, 说明更新完成
 
-![alas_update_finish](Installation_cn.assets/alas_update_finish.png)
+![alas_update_finish](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/Installation_cn.assets/alas_update_finish.png)
 
 再次按下回车, 就会回到标题界面
 
