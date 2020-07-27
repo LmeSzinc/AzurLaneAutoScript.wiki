@@ -8,7 +8,7 @@
 
    下载 `AzurLaneAutoScript.zip`, 不要下载 `Source code`.
 
-   ![install_release](Installation_cn.assets/install_release.png)
+   ![install_release](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/Installation_cn.assets/install_release.png)
 
 2. **解压** 解压到目录, 比如解压到 `D:\AzurLaneAutoScript`, 请确保有至少 1.5 GB 的空间.
 
