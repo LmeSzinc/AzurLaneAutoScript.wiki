@@ -1,56 +1,58 @@
-# 傻瓜式安装教程
+# Easy Install Method
 
-下面讲述如何使用傻瓜式安装包, 安装 Alas
+The following guide describes how to install ALAS using the easy install method
 
-1. **下载** 傻瓜式安装包
+1. **Download** the easy install package
 
-   点击 [这里](https://github.com/whoamikyo/AzurLaneAutoScript/releases) , 找到最新的傻瓜式安装包
+   Click [here](https://github.com/whoamikyo/AzurLaneAutoScript/releases), to find the latest installation package.
 
-   下载 `AzurLaneAutoScript.zip`, 不要下载 `Source code`.
+   Download `AzurLaneAutoScript.zip`, don't download `Source code`.
 
    ![install_release](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/Installation_cn.assets/install_release.png)
 
-2. **解压** 解压到目录, 比如解压到 `D:\AzurLaneAutoScript`, 请确保有至少 1.5 GB 的空间.
+2. **Unzip** Unzip to a directory, such as `D:\AzurLaneAutoScript`, make sure there is at least 1.5 GB of space.
 
-   你会看到有一个名为 `toolkit` 的目录, 和一个名为 `Easy_Install-V2.bat` 的批处理文件
+   You will see a folder `toolkit`, and a batch file named `Easy_Install-V2.bat`.
 
    ![folder_unzip](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/Installation_cn.assets/folder_unzip.png)
 
-3. **右键 Easy_Install-V2.bat, 选择"以管理员身份运行"**
+3. **Right-click Easy_Install-V2.bat, select "Run as administrator""**
 
-   当看到这些提示时, 说明已经获取到管理员权限, 按下回车键继续
+   When you see these prompts, it means that you have obtained the administrator permission, press Enter to continue
 
    ![install_admin](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/Installation_cn.assets/install_admin.png)
 
-   这下面这个界面,  输入 `gitee` , 也就是从选择码云(gitee)镜像下载, 然后按下回车键
+   In the interface below, type `start`, to start the installation, and then press Enter.
 
    ![install_batch](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/Installation_cn.assets/install_batch.png)
 
-   当看到如下信息时, 说明安装成功
+   When you see the following message, the installation is successful.
 
    ![install_batch_finish](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/Installation_cn.assets/install_batch_finish.png)
 
-   再次按下回车, 就会回到标题界面
+   Press enter again, it will return to the initial screen.
 
-   然后你就可以关掉这个窗口了
+   Then you can close this window.
 
-4. **运行 alas.bat**
+4. **Run alas.bat**
 
-   在安装完成后, 你会看到刚才的目录下多出很多文件和文件夹
+   After the installation is complete, you will see many files and folders in the directory.
 
    ![folder_install_finish](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/Installation_cn.assets/folder_install_finish.png)
 
-   现在右键点击 alas.bat, 选择 "**以管理员身份运行**"
+   Now right click on alas.bat and select "**Run as administrator**"
 
-   你将会看到一个黑色的命令行窗口
+   You will see a Prompt Command line
 
    ![alas_adb](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/Installation_cn.assets/alas_adb.png)
 
-   在第一次运行的时候, 要求输入模拟器的SERIAL
+   When running for the first time, it is required to enter the SERIAL (IP:PORT) of your Android Emulator.
 
-   以下是一些常见模拟器的默认SERIAL. (如果你有多个模拟器实例, 它们的serial可能不是这里列出的)
+   The following are the default SERIAL of some common emulators. (If you have multiple emulator instances, their serials may not be listed here), If 
+   your not in the list below, you may have to use google to try to figure out which adb port it uses, if not find, I suggest using some emulator from 
+   that list.
 
-   | 模拟器   | Emulator | serial          |
+   | Emulator   | Emulator | serial          |
    | ---------- | ---------- | --------------- |
    | 蓝叠模拟器 | BlueStacks  | 127.0.0.1:5555 |
    | 夜神模拟器 | NoxPlayer  | 127.0.0.1:62001 |
@@ -58,25 +60,25 @@
    | 逍遥模拟器 | MemuPlayer | 127.0.0.1:21503 |
    | 雷电模拟器 | LDPlayer   | emulator-5554   |
 
-   输入完成后, 按下回车
 
-   你会看到一些一闪而过的信息
+
+   After the input is complete, press Enter
+
+   You will see some flashing messages
 
    ![alas_u2_init](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/Installation_cn.assets/alas_u2_init.png)
 
-   接下来, 进入到主界面
-
    ![alas_main](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/Installation_cn.assets/alas_main.png)
 
-   按下数字2, 也就是选择国服, 然后回车
+   Press the number referring to the server you will play, then press Enter.
 
-   然后 Alas 的 GUI 就出来了
+   Then, ALAS GUI will show up.
 
    ![alas_gui](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/Installation_cn.assets/alas_gui.png)
    
-5. **检查模拟器连接**
+5. **Check the emulator connection**
 
-   点击左侧菜单的 `设备设置`,
+   Click in `Emulator` on the left menu.
 
    - 把修改`设备`修改成刚刚使用的SERIAL.
 
