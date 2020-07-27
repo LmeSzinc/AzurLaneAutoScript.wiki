@@ -28,15 +28,15 @@ module.map 主要由以下文件构成:
 - 所有的水平线的透视仍为水平线.
 - 所有的垂直线相交于一点, 称为 `灭点` . 灭点距离网格越远, 垂直线的透视越接近垂直.
 
-![vanish_point](perspective.assets/vanish_point.png)
+![vanish_point](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/perspective.assets/vanish_point.png)
 
 - 所有的对角线相交于一点, 称为 `距点` . 距点离灭点越远, 网格越扁长. 距点和灭点在同一水平线上. 距点其实有两个, 它们关于灭点对称, 图中画出的是位于灭点左边的距点.
 
-![distant_point](perspective.assets/distant_point.png)
+![distant_point](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/perspective.assets/distant_point.png)
 
 ## 截图预处理
 
-![preprocess](perspective.assets/preprocess.png)
+![preprocess](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/perspective.assets/preprocess.png)
 
 拿到一张截图之后, `load_image` 函数会进行以下处理
 
@@ -66,13 +66,13 @@ FIND_PEAKS_PARAMETERS = {
 }
 ```
 
-![find_peaks](perspective.assets/find_peaks.png)
+![find_peaks](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/perspective.assets/find_peaks.png)
 
 可以看出, 有一些被遮挡的没有识别出来, 还有很多识别错误, 不过问题不大. 
 
 然后扫描每一行, 绘制出图像. (出于性能优化, 实际中会把图像展平至一维再识别, 这将缩短时间消耗至约 1/4.)
 
-![peaks](perspective.assets/peaks.png)
+![peaks](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/perspective.assets/peaks.png)
 
 至此, 我们得到了四幅图像, 分别对应 `垂直的网格内线` `水平的网格内线` `垂直的网格边线` `水平的网格边线` . 这一过程在 `I7-8700k` 上需要花费约 0.13 s, 整个海图识别流程将花费约 0.15 s.
 
@@ -82,7 +82,7 @@ FIND_PEAKS_PARAMETERS = {
 
 `hough_lines` 函数使用了 `cv2.HoughLines` 来识别直线, 可以得到四组直线.
 
-![hough_lines_1](perspective.assets/hough_lines_1.png)
+![hough_lines_1](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/perspective.assets/hough_lines_1.png)
 
 以 `垂直的网格内线` 为例, 可以看到, 识别结果有一些歪的线.
 
@@ -94,7 +94,7 @@ FIND_PEAKS_PARAMETERS = {
 
 `_vanish_point_value` 函数用于计算, 某一点到所有垂直线的距离, 并用 `scipy.optimize.brute` 暴力解出离直线组最近的点, 它就是 `灭点` . 这个曲面描绘了点到垂直线的距离和. 为了在求解是能大胆抛弃距离较远的线, 在求距离是加了 `log` 函数.
 
-![vanish_point_distance](perspective.assets/vanish_point_distance.png)
+![vanish_point_distance](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/perspective.assets/vanish_point_distance.png)
 
 得到灭点后, 还记得之前的 `mid` 吗, 将它们连接至灭点, 作为垂直线. 这是对结果的第二次修正.
 
@@ -104,13 +104,13 @@ FIND_PEAKS_PARAMETERS = {
 
 如果将斜线绘制出来, 会有这样的图像, 虽然有很多错误的斜线, 但确实求出了正确的距点.
 
-![diatant_point_links](perspective.assets/diatant_point_links.png)
+![diatant_point_links](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/perspective.assets/diatant_point_links.png)
 
 ## 网格线清洗
 
 经过以上步骤, 我们得到了以下网格线, 大体正确, 但是有错误.
 
-![mid_cleanse_before](perspective.assets/mid_cleanse_before.png)
+![mid_cleanse_before](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/perspective.assets/mid_cleanse_before.png)
 
 取垂直线的 `mid` , 
 
@@ -124,7 +124,7 @@ FIND_PEAKS_PARAMETERS = {
 
 接下来, 把表达式改写为 `b = -x * a + y` , 其中 `x ∈ [n - 10, n + 10]` . 如果把`a`当作自变量, 把`b`当作因变量, 那么这是一组直线, 它有 11 * 21 条. 把它们描绘出来:
 
-![mid_cleanse_lines_with_circle](perspective.assets/mid_cleanse_lines_with_circle.png)
+![mid_cleanse_lines_with_circle](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/perspective.assets/mid_cleanse_lines_with_circle.png)
 
 可以发现, 用橙色圈起来的地方有多条直线重合, 我们称为 `重合点` (`coincident_point`). 那些错误的 `mid` 产生的直线无法与其他直线交于重合点, 自然被剔除.
 
@@ -143,25 +143,25 @@ FIND_PEAKS_PARAMETERS = {
 > ```
 > 这个函数将削弱距离较远的直线的影响, 鼓励优化器选择局部最优解.
 >
-> ![mid_cleanse_function](perspective.assets/mid_cleanse_function.png)
+> ![mid_cleanse_function](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/perspective.assets/mid_cleanse_function.png)
 
 >如何处理水平线?
 >
 >过`距点`作任意一条直线, 与水平线相交. 将得到的交点与`灭点`连接, 就完成了水平线到垂直线的映射. 处理完再映射回水平线即可.
 >
->![mid_cleanse_convert](perspective.assets/mid_cleanse_convert.png)
+>![mid_cleanse_convert](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/perspective.assets/mid_cleanse_convert.png)
 
 最后, 以海图或者屏幕为边界生成 `mid` , 此时缺失的 `mid` 也得到了填充. 重新连接至灭点, 完成了垂直线的清洗.
 
 绘制出网格识别的结果:
 
-![mid_cleanse_after](perspective.assets/mid_cleanse_after-1584008112022.png)
+![mid_cleanse_after](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/perspective.assets/mid_cleanse_after-1584008112022.png)
 
 # 网格裁切
 
 事实上, 海域中的舰娘, 敌人, 问号等, 都是固定在网格中心的图片, 只不过这些图片会因为透视产生缩放而已. 注意, 仅仅是缩放, 图片不会因为透视产生变形, 产生变形的只有地面的红框和黄框.
 
-![crop_basic](perspective.assets/crop_basic.png)
+![crop_basic](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/perspective.assets/crop_basic.png)
 
 `grid_predictor.py` 中提供了 `get_relative_image` 函数, 它可以根据透视, 裁切出关于网格中心相对位置的图片, 统一缩放到特定大小, 这样就可以愉快地使用模板匹配了.
 
@@ -178,7 +178,7 @@ for loca, grid in grids.grids.items():
 out
 ```
 
-![crop_scale](perspective.assets/crop_scale.png)
+![crop_scale](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/perspective.assets/crop_scale.png)
 
 ## 海域信息解析
 
