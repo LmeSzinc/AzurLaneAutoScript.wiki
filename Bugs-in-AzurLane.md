@@ -60,7 +60,7 @@ I found this, because the OCR for the level of exercises opponents don't work we
 >
 > 搜了一下, 2019-07-03 1661楼提过这个问题了, 两个月过去了, 并没有解决....
 
-![2019-09-20_已婚彩科研框遮挡等级数字](bugs_in_azurlane_en.assets/bug_on_married_PRY_ship.png)
+![2019-09-20_已婚彩科研框遮挡等级数字](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/bugs_in_azurlane_en.assets/bug_on_married_PRY_ship.png)
 
 ## Fleet ammo icon position bug
 
@@ -74,7 +74,7 @@ When fleet get caught by siren, the fleet ammo icon goes to the right.
 
 > 被精英抓住后, 弹药图标会漂移到右边
 
-![fleet_ammo_bug](bugs_in_azurlane_en.assets/fleet_ammo_bug.png)
+![fleet_ammo_bug](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/bugs_in_azurlane_en.assets/fleet_ammo_bug.png)
 
 ## Cats buying button bug
 
@@ -89,7 +89,7 @@ When adding cats, only clicking the high-lighted area is valid.
 > 指挥喵购买界面的加减按钮, 实际范围比显示的要小, 经常点半天没反应
 > 只有点图中高亮的范围才有效
 
-![cat_button_bug](bugs_in_azurlane_en.assets/cat_button_bug.jpg)
+![cat_button_bug](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/bugs_in_azurlane_en.assets/cat_button_bug.jpg)
 
 ## Submarine zone icon bug
 
@@ -103,7 +103,7 @@ When switching the submarine zone, the icon in the strategy don't change.
 
 > 显示或隐藏潜艇狩猎范围, 图标都不会改变
 
-![submarine_bug](bugs_in_azurlane_en.assets/submarine_bug.png)
+![submarine_bug](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/bugs_in_azurlane_en.assets/submarine_bug.png)
 
 ## Submarine call icon not loaded in battle
 
@@ -115,4 +115,4 @@ When switching the submarine zone, the icon in the strategy don't change.
 
 After a few battle the icon for calling submarine may not be loaded correctly. If you click on it, it back to normal, if you don't, this bug will still appear in next battle.
 
-![combat_submarine_icon_bug](bugs_in_azurlane_en.assets/combat_submarine_icon_bug.png)
+![combat_submarine_icon_bug](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/bugs_in_azurlane_en.assets/combat_submarine_icon_bug.png)
