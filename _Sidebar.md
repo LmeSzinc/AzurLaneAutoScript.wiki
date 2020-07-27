@@ -21,3 +21,4 @@
 **MISC**
 
 * [Bugs in AzurLane [EN]](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Bugs-in-AzurLane)
+* * test
