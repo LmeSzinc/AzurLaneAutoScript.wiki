@@ -5,7 +5,7 @@
 * [FAQ [EN/CN]](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/FAQ-EN-CN)
 * [Configuration [EN]](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Configuration-EN)
 * [How Update](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/How-update)
-* [Research Filter String](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Research-Filter-String-EN-CN)
+* [Research Filter String [EN/CN](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Research-Filter-String-EN-CN)
 
 
 **Development**
