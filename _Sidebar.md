@@ -16,7 +16,7 @@
 * [Perspective [EN]](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Perspective-EN)
 * [Debug perspective [EN]](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/How-to-debug-a-perspective-error)
 * [Item Statistics [EN]](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/How-to-do-statistics-on-item-drop-rate)
-* [Future plan [EN[](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Future-plan)
+* [Future plan [EN]](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Future-plan)
 
 **MISC**
 
