@@ -1,6 +1,6 @@
 **Getting Started**
 
-* [Install [CN]](Installation_cn.md)
+* [Install [CN]](Installation_cn)
 * [FAQ [EN/CN]](FAQ_en_cn.md)
 * [Install [EN]](Installation_en.md)
 * [Configuration [EN]](Getting_Started.md)
