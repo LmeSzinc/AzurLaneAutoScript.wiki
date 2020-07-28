@@ -1,13 +1,11 @@
 **Getting Started**
 
-* [Install [CN]](Installation_cn)
+* [Installation [CN]](Installation_cn)
 * [FAQ [EN/CN]](FAQ_en_cn)
 * [Troubleshooting [EN]](Troubleshooting)
-* [Install [EN]](Installation_en)
-* [Another install guide](Quick_guide)
-* [Configuration [EN]](Getting_Started)
+* [Installation [EN]](Installation_en)
+* [Another Installation guide](Quick_guide)
 * [Research Filter String [EN/CN]](filter_string_en_cn)
-
 
 **Development**
 
