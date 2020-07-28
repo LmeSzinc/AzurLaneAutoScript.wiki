@@ -4,7 +4,6 @@
 * [FAQ [EN/CN]](FAQ_en_cn)
 * [Install [EN]](Installation_en)
 * [Configuration [EN]](Getting_Started)
-* [How Update](How_to_update)
 * [Research Filter String [EN/CN]](filter_string_en_cn)
 
 
