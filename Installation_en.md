@@ -162,12 +162,12 @@ pip install -r requirements.txt
 ### Install emulator
 
 | Device     | Emulator version | Android version | adb screenshot | u2 screenshot | adb click | u2 click |
-| ---------- | ---------- | ---------- | -------- | ------- | ------ | ------- | ------ |
+| ---------- | ---------- | -------- | ------- | ------ | ------- | ------ |
 | MemuPlayer | 7.1.3      | 5.1.1    | 0.308   | 0.275  | 0.294   | 0.146  |
 | LDPlayer   | 3.83       | 5.1.1    | 0.329   | 0.313  | 0.291   | 0.146  |
 | NoxPlayer  | 6.6.0.0    | 5.1.1    | 0.339   | 0.313  | 0.505   | 0.141  |
 | MuMuPlayer | 2.3.1.0    | 6.0.1    | 0.368   | 0.701  | 0.358   | 0.148  |
-| Oneplus5   |            | 7.1.1    | 1.211   | 0.285  | 0.447   | 0.160  |
+|| Oneplus5   |            | 7.1.1    | 1.211   | 0.285  | 0.447   | 0.160  |
 
 Here are the performance test results of some common emulators. Test platform Windows 10, I7-8700k, 1080ti, nvme SSD, emulator resolution 1280x720, Azur Lane at 60fps, enter map 7-2, execute 100 times and calculate the average.
 
