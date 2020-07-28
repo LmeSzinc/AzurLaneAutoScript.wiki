@@ -1,23 +1,23 @@
 **Getting Started**
 
-* [Install [CN]](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Installation-for-dummys)
-* [FAQ [EN/CN]](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/FAQ-EN-CN)
-* [Install [EN]](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Install-EN)
-* [Configuration [EN]](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Configuration-EN)
-* [How Update](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/How-update)
-* [Research Filter String [EN/CN]](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Research-Filter-String-EN-CN)
+* [Install [CN]](Installation_cn.md)
+* [FAQ [EN/CN]](FAQ_en_cn.md)
+* [Install [EN]](Installation_en.md)
+* [Configuration [EN]](Getting_Started.md)
+* [How Update](How_to_update.md)
+* [Research Filter String [EN/CN]](filter_string_en_cn.md)
 
 
 **Development**
 
-* [Development [CN]](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Development-CN)
-* [Perspective [CN]](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Perspective-CN)
-* [Development [EN]](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Development-EN)
-* [Perspective [EN]](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Perspective-EN)
-* [Debug perspective [EN]](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/How-to-debug-a-perspective-error)
-* [Item Statistics [EN]](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/How-to-do-statistics-on-item-drop-rate)
-* [Future plan [EN]](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Future-plan)
+* [Development [CN]](development.md)
+* [Perspective [CN]](perspective.md)
+* [Development [EN]](development_en.md)
+* [Perspective [EN]](perspective_en.md)
+* [Debug perspective [EN]](debug_perspective_en.md)
+* [Item Statistics [EN]](item_statistics_en.md)
+* [Future plan [EN]](future_plan.md)
 
 **MISC**
 
-* [Bugs in AzurLane [EN]](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Bugs-in-AzurLane)
+* [Bugs in AzurLane [EN]](bugs_in_azurlane_en.md)

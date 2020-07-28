@@ -1,4 +1,4 @@
-# How to Update
+﻿# How to Update
 
 Step 1. Run alas.bat
 

@@ -12,7 +12,7 @@ Assets are stored in `./asset` directory, and is defined in each module `asset.p
 
 For example, the button `BATTLE_PREPARATION`
 
-![BATTLE_PREPARATION](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/development.assets/BATTLE_PREPARATION_en.png)
+![BATTLE_PREPARATION](development.assets/BATTLE_PREPARATION_en.png)
 
 In `asset.py` it is this:
 
@@ -26,7 +26,7 @@ Suppose we want to add a `CONFIRM` button, which appears in the submarine signal
 
 1. **Screenshot**
 
-   ![screenshot](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/development.assets/ss.png)
+   ![screenshot](development.assets/ss.png)
    
    the best way to take screenshots its using `adb exec-out screencap -p > screenshot.png`
    
@@ -168,7 +168,7 @@ The following example is adapted to the simple version of 7-2. The complete logi
 
    In Azur Lane WIKI you can see the map data, if it is a new map, WIKI may take 1 day or 2 to update...
 
-   ![wiki_7_2](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/doc/development.assets/wiki_7_2.jpg)
+   ![wiki_7_2](development.assets/wiki_7_2.jpg)
 
    ```
    MAP.map_data = '''
