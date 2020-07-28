@@ -129,7 +129,7 @@ Paste the image under  `dev_tools/relative_crop.py` , filename should start with
 
 
 
-## How to adapt to a new map
+## How to adapt to a new map --deprecated--
 
 > The following content is out-dated, but you can still create a map file according to this.
 >

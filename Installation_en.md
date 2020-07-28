@@ -112,7 +112,7 @@ Here will ask how to update.
 
 Generally select 1, which means to overwrite the existing files (user settings will be maintained). If you manually modify some files, such as writing your own map logic, and want to keep it, select 2.
 
-Enter the selected number, and then press the Enter key.
+Enter the selected number, and then press Enter.
 
 ![alas_update](Installation_cn.assets/alas_update.png)
 
