@@ -9,7 +9,6 @@ Use these sources first, it's very likely that your issue is covered already.
    - Video tutorial: https://www.youtube.com/watch?v=bp4kd8P1qT4
    - Research filter string guide: https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/filter_string_en_cn
    - Other guides and info: https://github.com/LmeSzinc/AzurLaneAutoScript/wiki
-- Search on Discord. It's almost a certainty that we covered your issue already, don't forget to check the pinned messages
 
 
 ```
