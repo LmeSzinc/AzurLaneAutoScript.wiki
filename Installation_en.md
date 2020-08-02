@@ -1,3 +1,14 @@
+
+- [Easy Install Method](#easy-install-method)
+- [Easy Update Tutorial](#easy-update-tutorial)
+- [Advanced installation method](#advanced-installation-method)
+    - [Create a virtual environment](#create-a-virtual-environment)
+    - [Install emulator](#install-emulator)
+    - [Configure ADB](#configure-adb)
+    - [uiautomator2 install](#uiautomator2-install)
+    - [start up](#start-up)
+- [Getting Started](#getting-started)
+
 # Easy Install Method
 
 You can check that video too:
