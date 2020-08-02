@@ -1,3 +1,5 @@
+[![](https://img.shields.io/discord/720789890354249748?logo=discord)](https://discord.gg/c3WwYWf)
+
 ```
 Self-help
 ```
