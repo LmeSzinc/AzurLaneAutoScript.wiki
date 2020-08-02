@@ -3,6 +3,7 @@
 - [Easy Update Tutorial](#easy-update-tutorial)
 - [Advanced installation method](#advanced-installation-method)
     - [Create a virtual environment](#create-a-virtual-environment)
+    - [Levenshtein installation workaround](#levenshtein-installation-workaround)
     - [Install emulator](#install-emulator)
     - [Configure ADB](#configure-adb)
     - [uiautomator2 install](#uiautomator2-install)
@@ -167,6 +168,8 @@ Activate the virtual environment and install dependencies
 ```
 pip install -r requirements.txt
 ```
+
+### Levenshtein installation workaround
 
 > If you get a Microsoft Visual C++ 14.0 is required when installing Python-Levenshtein, you can click here [here](https://www.lfd.uci.edu/~gohlke/pythonlibs/) Download this wheel file and install it with pip
 >
