@@ -1,21 +1,19 @@
 # How to do statistics on item drop rate
 
 
-> **DEPRECATED**
->
-> This document uses cnocr==1.0.0, need old versions of Alas to run it.
-
-
 This document will show how to use `dev_tools/item_statistics.py`
 
 ## Enable statistics in alas
 
 In alas GUI, 
 
-- set `enable_drop_screenshot` to `yes`, if enabled, alas will add a 1s sleep before screenshot, to avoid capture the flash. There's a flash light when item shows up.
-- set `drop_screenshot_folder` to be the folder you want to save. It is recommended to save it in SSD.
+1. set `enable_drop_screenshot` to `yes`, if enabled, alas will add a 1s sleep before screenshot, to avoid capture the flash. There's a flash light when item shows up.
 
-After few hours or few days of running, you will get a folder structure like:
+2. set `drop_screenshot_folder` to be the folder you want to save. It is recommended to save it in SSD.
+
+3. Run Alas few hours or few days, and you will get a folder structure like:
+
+   (Screenshots are named after millisecond timestamp.)
 
 ```
 <your_folder>
@@ -40,51 +38,65 @@ After few hours or few days of running, you will get a folder structure like:
         status
 ```
 
-Screenshot are named after millesecond timestamp.
+
 
 ## Prepare a new environment
 
-- Prepare another virtual environment, accoring to `requirements.txt`. But use the GPU version of `mxnet`.
+1. Prepare another virtual environment, accoring to `requirements.txt`. But use the GPU version of `mxnet`.
 
-   I am using GTX1080Ti, and I installed `mxnet-cu80==1.4.1`, `CUDA8.0`, `cuDNN`. Google  `mxnet gpu install`, and see how to do in details. You may intall other version of CUDA, and mxnet for that CUDA, because you are using another graphic card.
+   I am using GTX1080Ti, and I installed `mxnet-cu101==1.6.0`, `CUDA10.1`, `cuDNN`. Google  `mxnet gpu install`, and see how to do in details. You may intall other version of CUDA, and mxnet for that CUDA, because you are using another graphic card.
 
-- Look for the cnocr in your virtual environment. Replace site-packages\cnocr\cn_ocr.py line 89
-
-```
-mod = mx.mod.Module(symbol=sym, context=mx.cpu(), data_names=data_names, label_names=None)
-```
-
-​	to be:
+2. Goto module/ocr/al_ocr.py line 21, replace
 
 ```
-mod = mx.mod.Module(symbol=sym, context=mx.gpu(), data_names=data_names, label_names=None)
+context='cpu',
 ```
 
-​	Now cnocr will run on GPU.
-
-​	You can skip these anyway, and use the same environment as alas, but the OCR will run really slow.
-
-- Install tqdm, a package to show progressbar.
+to be:
 
 ```
-pip install tqdm
+context='gpu',
 ```
 
-## Extract item_template
+Now cnocr will run on GPU.
 
-Copy folder `dev_tools\item_template` to the map folder such as `<your_folder>\campaign_7_2`.
+You can skip this procedure anyway, and use the same environment as alas, but the OCR will run really slow.
 
-Change the folder in line 24
 
-These template are named in chinese, rename them in English.
 
->**How to a name template image**
->
->You should use their full name, such as "138.6mm单装炮Mle1929T3", instead of short name or nickname, such as "DD_gun".
->
->If you have same item with different image, use names like `torpedo_part.png`, `torpedo_part_2.png`, they will a classified as torpedo_part
+## First Run
 
-Uncomment the part for item extract in dev_tools/item_statistics.py, and run, you will have some new item templates. Here's an example log:
+Before any actual statistics, you need to extract templates first.
+
+1. Change your server in line 8:
+
+```
+server.server = 'cn'  # Edit your server here.
+```
+
+
+2. Set your `FOLDER` and `CSV_FILE` at the bottom of the file.
+
+```
+"""
+Args:
+    FOLDER:   Alas drop screenshot folder.
+              Examples: '<your_drop_screenshot_folder>/campaign_7_2'
+    CSV_FILE: Csv file to save.
+              Examples: 'c72.csv'
+"""
+FOLDER = ''
+CSV_FILE = ''
+drop = DropStatistics(FOLDER)
+```
+
+3. Uncomment the this and run. 
+
+```
+# drop.extract_template()
+```
+
+You will get some new templates named in number under folder `item_template`. Here's an example log:
 
 ```
   1%|          | 107/12668 [00:05<10:24, 20.10it/s]2020-06-03 10:39:42.609 | INFO | New item template: 50
@@ -94,15 +106,36 @@ Uncomment the part for item extract in dev_tools/item_statistics.py, and run, yo
 100%|██████████| 12668/12668 [10:33<00:00, 19.99it/s]
 ```
 
-Rename those new templates.
+4. Rename new templates with Camel-Case, such as `PlateGeneralT3`. Suffix in name will be ignore.
 
-If you find some items haven't been extracted,  try use line 140, instead of 141.
+   For example, `Javelin` and `Javelin_2` are different templates, but have same output name 'Javelin'.
 
-## Final statistic
+>**Why extract templates before every stats, why not provide ready-made templates**
+>
+>- There are too many items in game, can't collect them all.
+>- If it find new templates during actual run, may give unexpected result.
+>- If some of your accounts used All-Skin, ship icons will be different.
+>- Too many templates will make it slow.
 
-Uncomment the part for final statistic, configure the csv file you wang to save.
 
-The ocr model may not works fine in EN.
+
+## Second Run
+
+1. Comment the code in first run.
+
+```
+drop.extract_template()
+```
+
+2. uncomment this, and run.
+
+```
+import csv
+with open(CSV_FILE, 'a', newline='') as csv_file:
+    writer = csv.writer(csv_file)
+    for d in drop.generate_data():
+        writer.writerows(d)
+```
 
 Here's an example log:
 
@@ -118,10 +151,10 @@ Here's an example log:
 100%|██████████| 14919/14919 [20:33<00:00, 12.10it/s]
 ```
 
-Now you got a csv file, formated to be:
+Now you have a csv file, formated to be:
 
 ```
-<get_item_timestamp>, <battle_status_timestamp>, <enemy_genre>, <item_name>, <item_amount>
+<get_item_timestamp>, <battle_status_timestamp>, <enemy_name>, <item_name>, <item_amount>
 ```
 
 like this:
@@ -144,4 +177,4 @@ You can open it in Excel or load it into database.
 
 ## Improvement
 
-These code is running on single thread, you can try adding multiprocess to speed up. I didn't do that because it's still acceptable (20it/s without ocr, 12it/s with ocr)
+These code is running on single thread, you can try adding multiprocess to speed up. I didn't do that because it's still acceptable (25it/s without ocr, 15it/s with ocr)
