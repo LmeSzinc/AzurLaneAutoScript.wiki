@@ -5,7 +5,8 @@
 * [Troubleshooting [EN]](Troubleshooting)
 * [Installation [EN]](Installation_en)
 * [Another Installation guide](Quick_guide)
-* [Research Filter String [EN/CN]](filter_string_en_cn)
+* [Research Filter String [EN]](filter_string_en)
+* [Research Filter String [CN]](filter_string_cn)
 
 **Development**
 
