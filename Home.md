@@ -10,7 +10,7 @@ Use these sources first, it's very likely that your issue is covered already.
    - Installation: https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Installation_en
    - FAQ: https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/FAQ_en_cn
    - Video tutorial: https://www.youtube.com/watch?v=bp4kd8P1qT4
-   - Research filter string guide: https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/filter_string_en_cn
+   - Research filter string guide: https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/filter_string_en
    - Other guides and info: https://github.com/LmeSzinc/AzurLaneAutoScript/wiki
 
 
