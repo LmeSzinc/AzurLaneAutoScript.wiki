@@ -15,7 +15,7 @@
 
 * [Video tutorial](https://www.youtube.com/watch?v=bp4kd8P1qT4)
 * Download the zip [AzurLaneAutoScript.zip
-](https://github.com/whoamikyo/AzurLaneAutoScript/releases) (right-click, save)
+](https://github.com/LmeSzinc/AzurLaneAutoScript/releases) (right-click, save)
 * Extract and run **Easy_Install-V2.bat** (ex. `C:\`, or `D:\`, any will work). The installer will create the nessesary folders.
 * **Do not run the installer in a folder that contains spaces in the name, this will make the scripts not work correctly, create a folder at the root of some drive like `C:\ALAS\` or `D:\ALAS\`, then place Easy_Install-V2.bat in that folder and run if you must run it inside of a folder.**
 * To Run ALAS, just click in `alas.bat` inside the installation folder and follow the instructions located below in the `How to use Use` section.

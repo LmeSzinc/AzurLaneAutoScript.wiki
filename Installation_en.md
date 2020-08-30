@@ -20,7 +20,7 @@ The following guide describes how to install ALAS using the easy install method
 
 1. **Download** the easy install package
 
-   Click [here](https://github.com/whoamikyo/AzurLaneAutoScript/releases), to find the latest installation package.
+   Click [here](https://github.com/LmeSzinc/AzurLaneAutoScript/releases), to find the latest installation package.
 
    Download `AzurLaneAutoScript.zip`, don't download `Source code`.
 

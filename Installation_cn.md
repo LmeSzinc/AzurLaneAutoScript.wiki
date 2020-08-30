@@ -4,7 +4,7 @@
 
 1. **下载** 傻瓜式安装包
 
-   点击 [这里](https://github.com/whoamikyo/AzurLaneAutoScript/releases) , 找到最新的傻瓜式安装包
+   点击 [这里](https://github.com/LmeSzinc/AzurLaneAutoScript/releases) , 找到最新的傻瓜式安装包
 
    下载 `AzurLaneAutoScript.zip`, 不要下载 `Source code`.
 
