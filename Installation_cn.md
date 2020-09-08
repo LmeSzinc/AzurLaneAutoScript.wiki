@@ -12,11 +12,11 @@
 
 2. **解压** 解压到目录, 比如解压到 `D:\AzurLaneAutoScript`, 请确保有至少 1.5 GB 的空间.
 
-   你会看到有一个名为 `toolkit` 的目录, 和一个名为 `Alas-Deploy-Tool-V4.bat` 的批处理文件
+   你会看到有一个名为 `toolkit` 的目录, 和一个名为 `Easy_Install-V2.bat` 的批处理文件
 
    ![folder_unzip](Installation_cn.assets/folder_unzip.png)
 
-3. **右键 Alas-Deploy-Tool-V4.bat, 选择"以管理员身份运行"**
+3. **右键 Easy_Install-V2.bat, 选择"以管理员身份运行"**
 
    当看到这些提示时, 说明已经获取到管理员权限, 按下回车键继续
 
@@ -145,7 +145,7 @@
 >
 > [PortableGit](https://git-scm.com/download/win)
 >
-> Alas-Deploy-Tool-V4.bat, 用来执行 git pull
+> Easy_Install-V2.bat, 用来执行 git pull
 
 - Clone 本项目
 
