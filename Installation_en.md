@@ -17,6 +17,7 @@
 You can check that video too:
 
 [![Youtube](http://img.youtube.com/vi/bp4kd8P1qT4/0.jpg)](http://www.youtube.com/watch?v=bp4kd8P1qT4 "Alas: A new Dawn")
+(**Outdated but can still serve as a reference.**)
 
 The following guide describes how to install ALAS using the easy install method
 
