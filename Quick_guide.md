@@ -16,8 +16,8 @@
 * [Video tutorial](https://www.youtube.com/watch?v=bp4kd8P1qT4)
 * Download the zip [AzurLaneAutoScript.zip
 ](https://github.com/LmeSzinc/AzurLaneAutoScript/releases) (right-click, save)
-* Extract and run **Alas-Deploy-Tool-V4.bat** (ex. `C:\`, or `D:\`, any will work). The installer will create the nessesary folders.
-* **Do not run the installer in a folder that contains spaces in the name, this will make the scripts not work correctly, create a folder at the root of some drive like `C:\ALAS\` or `D:\ALAS\`, then place Alas-Deploy-Tool-V4.bat in that folder and run if you must run it inside of a folder.**
+* Extract and run **Easy_Install-V2.bat** (ex. `C:\`, or `D:\`, any will work). The installer will create the nessesary folders.
+* **Do not run the installer in a folder that contains spaces in the name, this will make the scripts not work correctly, create a folder at the root of some drive like `C:\ALAS\` or `D:\ALAS\`, then place Easy_Install-V2.bat in that folder and run if you must run it inside of a folder.**
 * To Run ALAS, just click in `alas.bat` inside the installation folder and follow the instructions located below in the `How to use Use` section.
 * To avoid connection errors it's recommended to configure your emulator port correctly, in `alas.bat` first start will be prompt to enter your HOST:PORT, below you have more information on how to find your emulator PORT, READ ALL.
 
@@ -112,7 +112,7 @@ If are not running, you cannot use U2 and will get error.
 
 ## How to use Use
 
-If you installed with `Alas-Deploy-Tool-V4.bat` you can just double-click `alas.bat` located in your `AzurLaneAutoScript` folder. It will ask you for your emulator connection information (located in the table above). Once you've entered the serial information, choose your preferred language.
+If you installed with `Easy_Install-V2.bat` you can just double-click `alas.bat` located in your `AzurLaneAutoScript` folder. It will ask you for your emulator connection information (located in the table above). Once you've entered the serial information, choose your preferred language.
 
 If not you can call `py alas_en.pyw` from command line to open the GUI
 

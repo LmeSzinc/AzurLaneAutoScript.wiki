@@ -15,7 +15,6 @@
 You can check that video too:
 
 [![Youtube](http://img.youtube.com/vi/bp4kd8P1qT4/0.jpg)](http://www.youtube.com/watch?v=bp4kd8P1qT4 "Alas: A new Dawn")
-(**Outdated but can still serve as a reference.**)
 
 The following guide describes how to install ALAS using the easy install method
 
@@ -29,18 +28,27 @@ The following guide describes how to install ALAS using the easy install method
 
 2. **Unzip** Unzip to a directory, such as `D:\AzurLaneAutoScript`, make sure there is at least 1.5 GB of space.
 
-   You will see a file named `Alas-Deploy-Tool-V4.bat`.
+   You will see a folder `toolkit`, and a batch file named `Easy_Install-V2.bat`.
 
    ![folder_unzip](Installation_cn.assets/folder_unzip.png)
 
-3. **Click Alas-Deploy-Tool-V4.bat**
+3. **Right-click Easy_Install-V2.bat, select "Run as administrator""**
+
+   When you see these prompts, it means that you have obtained the administrator permission, press Enter to continue
+
+   ![install_admin](Installation_cn.assets/install_admin.png)
 
    In the interface below, type `start`, to start the installation, and then press Enter.
 
-   ![start_gif](gifs/start.gif)
+   ![install_batch](Installation_cn.assets/install_batch.png)
 
+   When you see the following message, the installation is successful.
 
-   Follow the instructions
+   ![install_batch_finish](Installation_cn.assets/install_batch_finish.png)
+
+   Press enter again, it will return to the initial screen.
+
+   Then you can close this window.
 
 4. **Run alas.bat**
 
@@ -48,11 +56,11 @@ The following guide describes how to install ALAS using the easy install method
 
    ![folder_install_finish](Installation_cn.assets/folder_install_finish.png)
 
-   Now click on alas.bat.
+   Now right click on alas.bat and select "**Run as administrator**"
 
-   Follow instructions
+   You will see a Prompt Command line
 
-   ![ADB_Setup](gifs/adb_setup.gif)
+   ![alas_adb](Installation_cn.assets/alas_adb.png)
 
    When running for the first time, it is required to enter the SERIAL (IP:PORT) of your Android Emulator.
 
@@ -70,14 +78,19 @@ The following guide describes how to install ALAS using the easy install method
 
 
 
-   After the input is complete, close window and re-opening.
+   After the input is complete, press Enter
 
-   ![First_Run](gifs/first_run.gif)
+   You will see some flashing messages
 
+   ![alas_u2_init](Installation_cn.assets/alas_u2_init.png)
+
+   ![alas_main](Installation_cn.assets/alas_main.png)
+
+   Press the number referring to the server you will play, then press Enter.
 
    Then, ALAS GUI will show up.
 
-   ![Alas](gifs/alas.gif)
+   ![alas_gui](Installation_en.assets/alas_gui.png)
    
 5. **Check the emulator connection**
 
@@ -99,9 +112,35 @@ The following guide describes how to install ALAS using the easy install method
 
 # Easy Update Tutorial
 
-Click on alas.bat to enter in the main interface of alas.bat and follow instructions:
+Right-click on alas.bat, select "**Run as administrator**" to enter in the main interface of alas.bat.
 
-![alas_main](gifs/update.gif)
+![alas_main](Installation_cn.assets/alas_main.png)
+
+Press the number 4, which is to update, and then press Enter.
+
+Here will ask how to update.
+
+![alas_update_method](Installation_cn.assets/alas_update_method.png)
+
+Generally select 1, which means to overwrite the existing files (user settings will be maintained). If you manually modify some files, such as writing your own map logic, and want to keep it, select 2.
+
+Enter the selected number, and then press Enter.
+
+![alas_update](Installation_cn.assets/alas_update.png)
+
+Enter the number 1 and choose to update from the default mirror. If Alas has a major update, it may be necessary to update some dependencies, enter the number 5 to update environment.
+
+Then press enter
+
+When you see the following message, the update is complete
+
+![alas_update_finish](Installation_cn.assets/alas_update_finish.png)
+
+Press enter again, it will return to the main interface
+
+Then you can close this window
+
+
 
 
 # Advanced installation method
@@ -116,7 +155,7 @@ Click on alas.bat to enter in the main interface of alas.bat and follow instruct
 >
 > [PortableGit](https://git-scm.com/download/win)
 >
-> Alas-Deploy-Tool-V4.bat, Used to execute git pull
+> Easy_Install-V2.bat, Used to execute git pull
 
 - Clone This project
 
