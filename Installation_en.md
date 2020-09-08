@@ -2,12 +2,14 @@
 - [Easy Install Method](#easy-install-method)
 - [Easy Update Tutorial](#easy-update-tutorial)
 - [Advanced installation method](#advanced-installation-method)
+    - [Clone this repo](#clone-this-repo)
     - [Create a virtual environment](#create-a-virtual-environment)
     - [Levenshtein installation workaround](#levenshtein-installation-workaround)
     - [Install emulator](#install-emulator)
     - [Configure ADB](#configure-adb)
     - [uiautomator2 install](#uiautomator2-install)
     - [start up](#start-up)
+    - [Check the emulator connection](#check-the-emulator-connection)
 - [Getting Started](#getting-started)
 
 # Easy Install Method
@@ -36,11 +38,9 @@ The following guide describes how to install ALAS using the easy install method
 
    When you see this, type `start`, then press Enter.
 
-   ![install_batch](Installation_cn.assets/install_batch.png)
+   ![install_batch](gifs/start.gif)
 
    When you see this, Alas has been installed successfully.
-
-   ![install_batch_finish](Installation_cn.assets/install_batch_2.png)
 
    Press ENTER to continue, then it will install python and requirements.
 
@@ -60,15 +60,9 @@ The following guide describes how to install ALAS using the easy install method
 
    You will see a Prompt Command line. Alas needs to initialize in the first run.
 
-   ![alas_adb](Installation_cn.assets/alas_adb.png)
+   ![alas_adb](gifs/adb_setup.gif)
 
    Type 1 and press ENTER.
-
-   ![alas_adb_2](Installation_cn.assets/alas_adb_2.png)
-   
-   Type Y and press ENTER, confirm to edit.
-
-   ![alas_adb_3](Installation_cn.assets/alas_adb_3.png)
    
    Now you need to type your SERIAL, please don't miss-type.
    
@@ -89,25 +83,17 @@ The following guide describes how to install ALAS using the easy install method
 
    After the input is complete, press Enter
 
-  You should see messages like this.
-
-![alas_adb_4](Installation_cn.assets/alas_adb_4.png)
-
   Close this window, and re-open `alas.bat`
 
-![alas_update_check](Installation_cn.assets/alas_update_check.png)
-
-Press ENTER to continue.
-
-![alas_main](Installation_cn.assets/alas_main.png)
+![alas_main](gifs/first_run.gif)
 
    Press the number referring to the server you will play, then press Enter.
 
    Then, ALAS GUI will show up.
 
-   ![alas_gui](Installation_en.assets/alas_gui.png)
+   ![alas_gui](gifs/alas.gif)
 
-5. **Check the emulator connection**
+1. **Check the emulator connection**
 
    Click in `Emulator` on the left menu.
 
@@ -129,24 +115,13 @@ Press ENTER to continue.
 
 Double-click on `alas.bat`. If there's an update, it will show an pop-up.
 
-![alas_update](Installation_cn.assets/alas_update.png)
+![alas_update](gifs/update.gif)
 
 Here's asking if you want to update, type Y to update, type N to skip.
 
-![alas_update_2](Installation_cn.assets/alas_update_2.png)
-
 Here's asking if you want to update to the master brunch. Type Y and press ENTER
 
-![alas_update_3](Installation_cn.assets/alas_update_3.png)
-
-Press ENTER here.
-
-![alas_update_4](Installation_cn.assets/alas_update_4.png)
-
 Update complete. Press enter again, it will return to the main interface.
-
-![alas_update_5](Installation_cn.assets/alas_update_5.png)
-
 
 
 
