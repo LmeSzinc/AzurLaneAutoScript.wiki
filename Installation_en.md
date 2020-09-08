@@ -26,48 +26,57 @@ The following guide describes how to install ALAS using the easy install method
 
    ![install_release](Installation_cn.assets/install_release.png)
 
-2. **Unzip** Unzip to a directory, such as `D:\AzurLaneAutoScript`, make sure there is at least 1.5 GB of space.
+2. **Unzip** Unzip to a directory, such as `D:\AzurLaneAutoScript`, make sure there is at least 1.5 GB of disk space.
 
-   You will see a folder `toolkit`, and a batch file named `Easy_Install-V2.bat`.
+   You will see some folders, and a batch file named `Alas-Deploy-Tool-V4.bat`.
 
    ![folder_unzip](Installation_cn.assets/folder_unzip.png)
 
-3. **Right-click Easy_Install-V2.bat, select "Run as administrator""**
+3. **Double-click Alas-Deploy-Tool-V4.bat**
 
-   When you see these prompts, it means that you have obtained the administrator permission, press Enter to continue
-
-   ![install_admin](Installation_cn.assets/install_admin.png)
-
-   In the interface below, type `start`, to start the installation, and then press Enter.
+   When you see this, type `start`, then press Enter.
 
    ![install_batch](Installation_cn.assets/install_batch.png)
 
-   When you see the following message, the installation is successful.
+   When you see this, Alas has been installed successfully.
+
+   ![install_batch_finish](Installation_cn.assets/install_batch_2.png)
+
+   Press ENTER to continue, then it will install python and requirements.
+
+   When you see this, python has been installed successfully.
 
    ![install_batch_finish](Installation_cn.assets/install_batch_finish.png)
-
-   Press enter again, it will return to the initial screen.
 
    Then you can close this window.
 
 4. **Run alas.bat**
 
-   After the installation is complete, you will see many files and folders in the directory.
+   After the installation, you will see many files and folders in the directory.
 
    ![folder_install_finish](Installation_cn.assets/folder_install_finish.png)
 
-   Now right click on alas.bat and select "**Run as administrator**"
+   Now double-click on `alas.bat`
 
-   You will see a Prompt Command line
+   You will see a Prompt Command line. Alas needs to initialize in the first run.
 
    ![alas_adb](Installation_cn.assets/alas_adb.png)
 
+   Type 1 and press ENTER.
+
+   ![alas_adb_2](Installation_cn.assets/alas_adb_2.png)
+   
+   Type Y and press ENTER, confirm to edit.
+
+   ![alas_adb_3](Installation_cn.assets/alas_adb_3.png)
+   
+   Now you need to type your SERIAL, please don't miss-type.
+   
    When running for the first time, it is required to enter the SERIAL (IP:PORT) of your Android Emulator.
-
+   
    The following are the default SERIAL of some common emulators. (If you have multiple emulator instances, their serials may not be listed here), If 
-   your not in the list below, you may have to use google to try to figure out which adb port it uses, if not find, I suggest using some emulator from 
-   that list.
-
+   your not in the list below, you may have to use google to try to figure out which adb port it uses, if not find, I suggest using some emulator from that list.
+   
    | Emulator   | Emulator | serial          |
    | ---------- | ---------- | --------------- |
    | 蓝叠模拟器 | BlueStacks  | 127.0.0.1:5555 |
@@ -80,18 +89,24 @@ The following guide describes how to install ALAS using the easy install method
 
    After the input is complete, press Enter
 
-   You will see some flashing messages
+  You should see messages like this.
 
-   ![alas_u2_init](Installation_cn.assets/alas_u2_init.png)
+![alas_adb_4](Installation_cn.assets/alas_adb_4.png)
 
-   ![alas_main](Installation_cn.assets/alas_main.png)
+  Close this window, and re-open `alas.bat`
+
+![alas_update_check](Installation_cn.assets/alas_update_check.png)
+
+Press ENTER to continue.
+
+![alas_main](Installation_cn.assets/alas_main.png)
 
    Press the number referring to the server you will play, then press Enter.
 
    Then, ALAS GUI will show up.
 
    ![alas_gui](Installation_en.assets/alas_gui.png)
-   
+
 5. **Check the emulator connection**
 
    Click in `Emulator` on the left menu.
@@ -112,52 +127,32 @@ The following guide describes how to install ALAS using the easy install method
 
 # Easy Update Tutorial
 
-Right-click on alas.bat, select "**Run as administrator**" to enter in the main interface of alas.bat.
-
-![alas_main](Installation_cn.assets/alas_main.png)
-
-Press the number 4, which is to update, and then press Enter.
-
-Here will ask how to update.
-
-![alas_update_method](Installation_cn.assets/alas_update_method.png)
-
-Generally select 1, which means to overwrite the existing files (user settings will be maintained). If you manually modify some files, such as writing your own map logic, and want to keep it, select 2.
-
-Enter the selected number, and then press Enter.
+Double-click on `alas.bat`. If there's an update, it will show an pop-up.
 
 ![alas_update](Installation_cn.assets/alas_update.png)
 
-Enter the number 1 and choose to update from the default mirror. If Alas has a major update, it may be necessary to update some dependencies, enter the number 5 to update environment.
+Here's asking if you want to update, type Y to update, type N to skip.
 
-Then press enter
+![alas_update_2](Installation_cn.assets/alas_update_2.png)
 
-When you see the following message, the update is complete
+Here's asking if you want to update to the master brunch. Type Y and press ENTER
 
-![alas_update_finish](Installation_cn.assets/alas_update_finish.png)
+![alas_update_3](Installation_cn.assets/alas_update_3.png)
 
-Press enter again, it will return to the main interface
+Press ENTER here.
 
-Then you can close this window
+![alas_update_4](Installation_cn.assets/alas_update_4.png)
+
+Update complete. Press enter again, it will return to the main interface.
+
+![alas_update_5](Installation_cn.assets/alas_update_5.png)
 
 
 
 
 # Advanced installation method
 
-> Advanced users here refer to people who have a certain understanding of python and can use search engines to solve problems independently.
-
-> What's in the easy installation package?
->
-> [WinPython](https://winpython.github.io/) Winpython64-3.7.6.0dot
->
-> Pre-installed dependencies
->
-> [PortableGit](https://git-scm.com/download/win)
->
-> Easy_Install-V2.bat, Used to execute git pull
-
-- Clone This project
+### Clone this repo
 
 ### Create a virtual environment
 
@@ -178,6 +173,9 @@ pip install -r requirements.txt
 > ```
 
 ### Install emulator
+
+- Install an Android emulator. If you are using BlueStacks, goto the settings in emulator and enable ADB.
+- The emulator resolution is set to `1280x720`.
 
 | Device     | Emulator version | Android version | adb screenshot | u2 screenshot | adb click | u2 click |
 | ---------- | ---------- | -------- | ------- | ------ | ------- | ------ |
@@ -204,9 +202,6 @@ Here are the performance test results of some common emulators. Test platform Wi
 
 > Since the recognition module has high requirements for the quality of screenshots, `AzurLaneAutoScript` does not support officially mobile phones for the time being, and an emulator must be used. (Alas actually supports mobile phones, and the ancient version of Alas was also tested on mobile phones, but for a long time is not recommended and we do not support it.
 
-- Install an Android emulator
-- The emulator resolution is set to `1280x720`.
-
 ### Configure ADB
 
 - Download [ADB](https://developer.android.com/studio/releases/platform-tools)
@@ -227,32 +222,8 @@ adb devices
 python -m uiautomator2 init
 ```
 
-This will install [uiautomator-server](https://github.com/openatx/android-uiautomator-server/releases), [atx-agent](https://github.com/openatx/ 
+This will install [uiautomator-server](https://github.com/openatx/android-uiautomator-server/releases), [atx-agent](https://github.com/openatx/) 
 
-- Check if uiautomator2 is installed successfully
-
-Modify `SERIAL` in `emulator_test.py` under `module/dev_tools`, and execute it in a virtual environment.
-
-  ```
-  python -m dev_tools.emulator_test
-  ```
-
-  一 The default serial of some simulators:
-
-If you have multiple simulators, you need to execute `adb devices` to view the corresponding serial
-  
-  | Emulator   | serial          |
-  | ---------- | --------------- |
-  | BlueStacks | 127.0.0.1:5555  |
-  | NoxPlayer  | 127.0.0.1:62001 |
-  | MuMuPlayer | 127.0.0.1:7555  |
-  | MemuPlayer | 127.0.0.1:21503 |
-  | LDPlayer   | emulator-5554   |
-  
-  Upon runtime, it will print the average time of the current screenshot method.
-  
-  After printing for a few seconds, it means no problem, and you can end it.
-  
   > **The difference between different screenshot methods**
   >
   > aScreenCap is much faster than uiautomator2 and ADB. But the CPU usage is high, and it will get errors when running in some emulators, if you get any errors, we don't support it, just use another method.
@@ -262,12 +233,14 @@ If you have multiple simulators, you need to execute `adb devices` to view the c
   > ADB has the best compatibility.
   >
   > Alas uses ADB screenshots by default, and if aScreenCap is available, it is recommended.
-  
+
   > **The difference between different click methods**
   >
-  > The minitouch used by uiautomator2 crushes ADB in terms of click speed and gesture operation.
+  > Uiautomator2 crushes ADB in terms of click speed and gesture operation.
   >
-  > Alas uses uiautomator2 to click by default, and uiautomator2 is also recommended.
+  > Minitouch is in almost zero latency, and support all kinds of gesture.
+  >
+  > Alas uses uiautomator2 to click by default, and use minitouch for faster.
 
 ### start up
 
@@ -299,6 +272,12 @@ If you have multiple simulators, you need to execute `adb devices` to view the c
 
   - Run through the command line. Although Alas uses [Gooey](https://github.com/chriskiehl/Gooey), a library that converts the command line to a GUI, Alas does not have a command line method to run first and then use gooey 
   - Modify the configuration file `config/alas.ini` and call related functions in `alas.py`
+
+### Check the emulator connection
+
+Follow the instruction "Check the emulator connection" in Easy Install Method
+
+
 
 
 # Getting Started

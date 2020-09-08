@@ -12,25 +12,27 @@
 
 2. **解压** 解压到目录, 比如解压到 `D:\AzurLaneAutoScript`, 请确保有至少 1.5 GB 的空间.
 
-   你会看到有一个名为 `toolkit` 的目录, 和一个名为 `Easy_Install-V2.bat` 的批处理文件
+   你会看到有一些目录, 和一个名为 `Alas-Deploy-Tool-V4.bat` 的批处理文件
 
    ![folder_unzip](Installation_cn.assets/folder_unzip.png)
 
-3. **右键 Easy_Install-V2.bat, 选择"以管理员身份运行"**
+3. **双击 Alas-Deploy-Tool-V4.bat**
 
-   当看到这些提示时, 说明已经获取到管理员权限, 按下回车键继续
+   这下面这个界面,  输入 `start` , 然后按下回车键
 
-   ![install_admin](Installation_cn.assets/install_admin.png)
-
-   这下面这个界面,  输入 `gitee` , 也就是从选择码云(gitee)镜像下载, 然后按下回车键
+   (国内用户会自动选择从 [码云镜像](https://gitee.com/lmeszinc/AzurLaneAutoScript) 下载)
 
    ![install_batch](Installation_cn.assets/install_batch.png)
 
-   当看到如下信息时, 说明安装成功
+   当看到如下信息时, 说明下载成功
+
+   ![install_batch_finish](Installation_cn.assets/install_batch_2.png)
+
+   按下回车继续, 这将安装python运行环境和相关依赖.
+
+   当看到如下信息时, 说明安装完成
 
    ![install_batch_finish](Installation_cn.assets/install_batch_finish.png)
-
-   再次按下回车, 就会回到标题界面
 
    然后你就可以关掉这个窗口了
 
@@ -40,38 +42,50 @@
 
    ![folder_install_finish](Installation_cn.assets/folder_install_finish.png)
 
-   现在右键点击 alas.bat, 选择 "**以管理员身份运行**"
+   现在双击 `alas.bat`
 
-   你将会看到一个黑色的命令行窗口
+   你将会看到一个黑色的命令行窗口, 在第一次运行的时候, 需要进行初始化
 
    ![alas_adb](Installation_cn.assets/alas_adb.png)
 
-   在第一次运行的时候, 要求输入模拟器的SERIAL
+   按下 1 , 然后回车
 
+   ![alas_adb_2](Installation_cn.assets/alas_adb_2.png)
+
+   按 Y 然后回车, 确认进行修改
+   
+   ![alas_adb_3](Installation_cn.assets/alas_adb_3.png)
+   
+   现在输入 SERIAL, 注意不要打错字
+   
    以下是一些常见模拟器的默认SERIAL. (如果你有多个模拟器实例, 它们的serial可能不是这里列出的)
 
    | 模拟器   | Emulator | serial          |
-   | ---------- | ---------- | --------------- |
+| ---------- | ---------- | --------------- |
    | 蓝叠模拟器 | BlueStacks  | 127.0.0.1:5555 |
-   | 夜神模拟器 | NoxPlayer  | 127.0.0.1:62001 |
+| 夜神模拟器 | NoxPlayer  | 127.0.0.1:62001 |
    | MuMu模拟器 | MuMuPlayer | 127.0.0.1:7555  |
-   | 逍遥模拟器 | MemuPlayer | 127.0.0.1:21503 |
+| 逍遥模拟器 | MemuPlayer | 127.0.0.1:21503 |
    | 雷电模拟器 | LDPlayer   | emulator-5554   |
 
    输入完成后, 按下回车
 
-   你会看到一些一闪而过的信息
+   当看到如下信息时, 设置已经保存, 并且成功连接至模拟器
 
-   ![alas_u2_init](Installation_cn.assets/alas_u2_init.png)
+   ![alas_adb_4](Installation_cn.assets/alas_adb_4.png)
 
-   接下来, 进入到主界面
-
+   接下来, 关掉这个窗口, 然后重新打开 `alas.bat`
+   
+   ![alas_update_check](Installation_cn.assets/alas_update_check.png)
+   
+   按回车继续, 这是在检查更新
+   
    ![alas_main](Installation_cn.assets/alas_main.png)
-
+   
    按下数字2, 也就是选择国服, 然后回车
-
+   
    然后 Alas 的 GUI 就出来了
-
+   
    ![alas_gui](Installation_cn.assets/alas_gui.png)
    
 5. **检查模拟器连接**
@@ -100,54 +114,32 @@
 
 # 傻瓜式更新教程
 
-右键点击 alas.bat, 选择 "**以管理员身份运行**", 进入 Alas.bat 的主界面.
-
-![alas_main](Installation_cn.assets/alas_main.png)
-
-按下数字4, 也就是更新, 再按下回车键.
-
-这里会询问更新的方式.
-
-![alas_update_method](Installation_cn.assets/alas_update_method.png)
-
-一般选 1 , 也就是覆盖已有文件(会保留用户设置). 如果你手动修改了一些文件, 比如编写了自己的地图逻辑, 并且希望保留, 就选 2.
-
-输入选择的数字, 然后按下回车键.
-
-进入到选择界面
+双击点击 `alas.bat`, 有更新的时候, 会提示
 
 ![alas_update](Installation_cn.assets/alas_update.png)
 
-输入数字4, 选择从gitee镜像更新. 如果 Alas 有大版本更新需要更新, 就输入数字 5, 更新运行环境.
+这里会询问是否更新, 按 Y 进行更新, 按 N 不更新直接打开.
 
-然后按下回车键
+![alas_update_2](Installation_cn.assets/alas_update_2.png)
 
-看到以下信息时, 说明更新完成
+这里询问是否更新到 master 分支, 按 Y
 
-![alas_update_finish](Installation_cn.assets/alas_update_finish.png)
+![alas_update_3](Installation_cn.assets/alas_update_3.png)
 
-再次按下回车, 就会回到标题界面
+这里回车
 
-然后你就可以关掉这个窗口了
+![alas_update_4](Installation_cn.assets/alas_update_4.png)
+
+这里更新完成, 按回车回到主界面
+
+![alas_update_5](Installation_cn.assets/alas_update_5.png)
 
 
 
 
-# 高级用户安装教程
+# 手动安装教程
 
-> 这里的高级用户, 指对python有一定了解, 能使用搜索引擎独立解决问题的人.
-
-> 傻瓜式安装包里有什么?
->
-> [WinPython](https://winpython.github.io/) Winpython64-3.7.6.0dot
->
-> 预安装的依赖
->
-> [PortableGit](https://git-scm.com/download/win)
->
-> Easy_Install-V2.bat, 用来执行 git pull
-
-- Clone 本项目
+### Clone 本项目
 
 ### 创建虚拟环境
 
@@ -166,6 +158,12 @@ pip install -r requirements.txt
 > ```
 
 ### 安装模拟器
+
+- 安装一款安卓模拟器. 
+
+  如果你使用的是蓝叠模拟器, 需要在模拟器设置里把ADB连接打开
+
+- 模拟器分辨率设置为 `1280x720` .
 
 | 设备       | Device     | 模拟器版本 | 安卓版本 | adb截图 | u2截图 | adb点击 | u2点击 |
 | ---------- | ---------- | ---------- | -------- | ------- | ------ | ------- | ------ |
@@ -192,9 +190,6 @@ pip install -r requirements.txt
 
 > 由于海图识别模块对截图质量有很高的要求, `AzurLaneAutoScript` 暂时不支持手机, 必须使用模拟器. (Alas其实是支持手机的, 远古版本的Alas也是在手机上测试的, 但是长时间运行会发热和假死, 就放弃了)
 
-- 安装一款安卓模拟器
-- 模拟器分辨率设置为 `1280x720` .
-
 ### 配置ADB
 
 - 获取 [ADB](https://developer.android.com/studio/releases/platform-tools)
@@ -207,55 +202,33 @@ adb devices
 
 ### 安装 uiautomator2
 
-> [uiautomator2](https://github.com/openatx/uiautomator2), 是一个自动化测试的库, 可以加快截图和点击的速度.  `AzurLaneAutoScript` 也可以使用ADB来执行截图和点击, 就是慢一点而已. 
-
 - 执行
 
 ```
 python -m uiautomator2 init
 ```
 
-  这会在所有连接的设备上安装 [uiautomator-server](https://github.com/openatx/android-uiautomator-server/releases) , [atx-agent](https://github.com/openatx/atx-agent), [minicap](https://github.com/openstf/minicap), [minitouch](https://github.com/openstf/minitouch) . 如果设备是模拟器, uiautomator2 将跳过 minicap 的安装.
+  这会在所有连接的设备上安装  , [atx-agent](https://github.com/openatx/atx-agent), [minicap](https://github.com/openstf/minicap), [minitouch](https://github.com/openstf/minitouch) . 如果设备是模拟器, uiautomator2 将跳过 minicap 的安装.
 
-- 检查 uiautomator2 是否安装成功
+> [uiautomator2](https://github.com/openatx/uiautomator2), 是一个自动化测试的库, 可以加快截图和点击的速度.  `AzurLaneAutoScript` 也可以使用ADB来执行截图和点击, 就是慢一点而已. 
 
-  修改 `module.dev_tools` 下的 `emulator_test.py` 中的 `SERIAL`, 并在虚拟环境下执行
+> **不同截图方式的差别**
+>
+> aScreenCap 远快于 uiautomator2 和 ADB. 但是cpu占用高, 在少部分模拟器上运行会报错.
+>
+> uiautomator2 在 VirtualBox 内核的模拟器上 (夜神模拟器, 逍遥模拟器, 雷电模拟器), 快于ADB, 但是在 BlueStacks 内核的模拟器上 (蓝叠模拟器, MuMu模拟器), 慢于 ADB.
+>
+> ADB 兼容性最好.
+>
+> Alas 默认使用 ADB 截图, 如果 aScreenCap 可用, 则推荐使用.
 
-  ```
-  python -m dev_tools.emulator_test
-  ```
-
-  一些模拟器的默认 serial:
-
-  如果你有多个模拟器, 需要执行 `adb devices` 查看对应的 serial
-  
-  | 设备       | Emulator   | serial          |
-  | ---------- | ---------- | --------------- |
-  | 蓝叠模拟器 | BlueStacks | 127.0.0.1:5555  |
-  | 夜神模拟器 | NoxPlayer  | 127.0.0.1:62001 |
-  | MuMu模拟器 | MuMuPlayer | 127.0.0.1:7555  |
-  | 逍遥模拟器 | MemuPlayer | 127.0.0.1:21503 |
-  | 雷电模拟器 | LDPlayer   | emulator-5554   |
-  
-  在运行时, 会打印当前截图方式的平均耗时和耗时标准差.
-  
-  打印几个之后, 就说明没问题, 你可以结束它.
-  
-  > **不同截图方式的差别**
-  >
-  > aScreenCap 远快于 uiautomator2 和 ADB. 但是cpu占用高, 在少部分模拟器上运行会报错.
-  >
-  > uiautomator2 在 VirtualBox 内核的模拟器上 (夜神模拟器, 逍遥模拟器, 雷电模拟器), 快于ADB, 但是在 BlueStacks 内核的模拟器上 (蓝叠模拟器, MuMu模拟器), 慢于 ADB.
-  >
-  > ADB 兼容性最好.
-  >
-  > Alas 默认使用 ADB 截图, 如果 aScreenCap 可用, 则推荐使用.
-  
-  > **不同点击方式的差别**
-  >
-  > uiautomator2 使用的 minitouch 在点击速度, 手势操作等方面碾压 ADB.
-  >
-  > Alas 默认使用 uiautomator2 点击, 也推荐使用 uiautomator2.
+> **不同点击方式的差别**
+>
+> uiautomator2 在点击速度, 手势操作等方面碾压 ADB.
+>
+> minitouch 几乎零延迟, 且支持所有的操作
+>
+> Alas 默认使用 uiautomator2 点击, 追求速度推荐使用 minitouch
 
 ### 启动
 
@@ -287,3 +260,7 @@ python -m uiautomator2 init
 
   - 通过命令行运行. 虽然alas使用了 [Gooey](https://github.com/chriskiehl/Gooey), 一个将命令行转为GUI的库, 但是Alas并不是先有命令行方法运行再用gooey的, Alas是为了使用gooey快速编写GUI而去拼凑命令行参数的. 因此使用命令行会很难受.
   - 修改配置文件 `config/alas.ini` , 在 `alas.py` 中调用相关函数
+
+### 检查模拟器连接
+
+按照傻瓜式安装教程中的 "检查模拟器连接" 一节操作
