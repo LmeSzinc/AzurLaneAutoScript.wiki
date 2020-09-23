@@ -116,7 +116,7 @@ If you installed with `Easy_Install-V2.bat` you can just double-click `alas.bat`
 
 If not you can call `py alas_en.pyw` from command line to open the GUI
 
-Multi-usage: copy alas.pyw, and rename, double-click run on it. The settings of template.ini are copied when the first run runs. The script runtime uses the ini profile of the same name.
+Multi-usage: copy alas_en.pyw, and rename, double-click run on it. The settings of template.ini are copied when the first run runs. The script runtime uses the ini profile of the same name.
 
 
 

@@ -234,7 +234,7 @@ python -m uiautomator2 init
 
 - 快捷方式运行
 
-  右键点击 `alas.pyw`, 创建快捷方式
+  右键点击 `alas_cn.pyw`, 创建快捷方式
 
   右键点击刚刚创建快捷方式, 点击`属性`, 将`目标` 更改为
 
@@ -252,9 +252,9 @@ python -m uiautomator2 init
 
 - 多开运行
 
-  复制 alas.pyw, 并重命名. 首次运行时会复制template.ini的设置. 脚本运行时会使用同名的ini配置文件.
+  复制 alas_cn.pyw, 并重命名. 首次运行时会复制template.ini的设置. 脚本运行时会使用同名的ini配置文件.
 
-  比如, 将`alas.pyw`复制为`alas2.pyw`, 创建快捷方式运行, 在运行时就会使用`config\alas2.ini`
+  比如, 将`alas_cn.pyw`复制为`alas2.pyw`, 创建快捷方式运行, 在运行时就会使用`config\alas2.ini`
 
 - 其他运行方式 (不推荐)
 

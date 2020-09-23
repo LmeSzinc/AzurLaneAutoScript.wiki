@@ -222,7 +222,7 @@ This will install [uiautomator-server](https://github.com/openatx/android-uiauto
 
 - How to create a shortcut to run
 
-  Right click on `alas.pyw` to create a shortcut
+  Right click on `alas_en.pyw` to create a shortcut
 
   Right-click the shortcut you just created, click `Properties`, and change the `Target` to
 
@@ -240,9 +240,9 @@ This will install [uiautomator-server](https://github.com/openatx/android-uiauto
 
 - Multi-instance support
 
-  Copy alas.pyw and rename it. The template.ini settings will be copied the first time it is run. The script will run with the same name ini configuration file.
+  Copy alas_en.pyw and rename it. The template.ini settings will be copied the first time it is run. The script will run with the same name ini configuration file.
 
-  For example, copy `alas.pyw` to `alas2.pyw`, create a shortcut to run, and use `config\alas2.ini`.
+  For example, copy `alas_en.pyw` to `alas2.pyw`, create a shortcut to run, and use `config\alas2.ini`.
 
 - Other operating modes (not recommended)
 
