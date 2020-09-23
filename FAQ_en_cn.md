@@ -113,34 +113,24 @@ Alas可以自动切换到需要的游戏界面, 但是只允许在这些界面�
 
 ## Why Alas lost connection when I start another emulator 为什么我打开另一个模拟器时Alas会断开连接
 
+## adb server version (36) doesn't match this client (41); killing...
+
 Because you have 2 ADB in different versions.
 
-Different version of ADB will kill each other when starting. Chinese emulators (NoxPlayer, LDPlayer, MemuPlayer, MuMuPlayer) use their own adb, instead of the one in system PATH, so when they start they kill the adb.exe Alas is using. There are 2 ways to solve this:
-
-- Update both your emulator and your ADB to the latest.
-
-  If you install Alas by Easy_install, update the ADB in `<your_alas_install_folder>\python-3.7.6.amd64\Lib\site-packages\adbutils\binaries` to the latest.
-
-  If you install Alas in the advanced way, update the ADB in your system PATH.
+Different version of ADB will kill each other when starting. Chinese emulators (NoxPlayer, LDPlayer, MemuPlayer, MuMuPlayer) use their own adb, instead of the one in system PATH, so when they start they kill the adb.exe Alas is using. To solve this:
 
 - Replace the ADB in your emulator with the one Alas is using.
 
-  If you install Alas by Easy_install, find your ADB in `<your_alas_install_folder>\python-3.7.6.amd64\Lib\site-packages\adbutils\binaries` . If you install Alas in the advanced way, find your ADB in system PATH. Then goto you emulator installation folder, replace them.
+  If you install Alas by Easy_install, find your ADB in `<your_alas_install_folder>\python-3.7.6.amd64\Lib\site-packages\adbutils\binaries` . If you install Alas in the advanced way, find your ADB in system PATH. Then goto you emulator installation folder, replace `adb.exe` with yours.
 
   Take NoxPlayer as an example. There are 2 ADB in nox install folder, `adb.exe` and `nox_adb.exe`. Make backup for these 2 files and delete them. Copy two `adb.exe` to your nox install folder, and rename them to `adb.exe` and `nox_adb.exe`.
 
 因为你有两个不同版本的ADB
 
-不同版本的ADB之间会互相结束对方. 国产模拟器 (夜神模拟器, 雷电模拟器, 逍遥模拟器, MuMu模拟器) 都会使用自己的ADB, 而不会使用配置在环境变量中的ADB. 所以当它们启动时, 就会结束Alas正在使用的 adb.exe. 有两个方法解决这个问题:
-
-- 将你的模拟器和你的ADB都更新到最新.
-
-  如果你使用傻瓜式安装包安装的Alas, 更新位于 `<你的Alas安装目录>\python-3.7.6.amd64\Lib\site-packages\adbutils\binaries` 下的ADB.
-
-  如果你使用的高级方法安装的Alas, 更新位于环境变量中的ADB.
+不同版本的ADB之间会互相结束对方. 国产模拟器 (夜神模拟器, 雷电模拟器, 逍遥模拟器, MuMu模拟器) 都会使用自己的ADB, 而不会使用配置在环境变量中的ADB. 所以当它们启动时, 就会结束Alas正在使用的 adb.exe. 解决这个问题:
 
 - 将模拟器中的ADB替换为Alas使用的ADB.
 
-  如果你使用傻瓜式安装包安装的Alas, 找到位于 `<你的Alas安装目录>\python-3.7.6.amd64\Lib\site-packages\adbutils\binaries` 下的ADB. 如果你使用的高级方法安装的Alas, 找到位于环境变量中的ADB.
+  如果你使用傻瓜式安装包安装的Alas, 找到位于 `<你的Alas安装目录>\python-3.7.6.amd64\Lib\site-packages\adbutils\binaries` 下的ADB. 如果你使用的高级方法安装的Alas, 找到位于环境变量中的ADB, 把它替换为你自己的.
 
   以夜神模拟器为例, 夜神模拟器安装目录下有两个ADB,  `adb.exe` 和 `nox_adb.exe` 备份它们并删除. 复制两份 `adb.exe` 到夜神模拟器安装目录, 重命名为 `adb.exe` 和 `nox_adb.exe`.
