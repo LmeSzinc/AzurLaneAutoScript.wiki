@@ -64,6 +64,7 @@ The following guide describes how to install ALAS using the easy install method
    ![alas_adb](gifs/adb_setup.gif)
 
    Type 1 and press ENTER.
+
    **DONT FORGET TO ENABLE ADB ON YOUR EMULATOR**
    
    Now you need to type your SERIAL, please don't miss-type.
