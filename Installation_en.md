@@ -95,6 +95,8 @@ The following guide describes how to install ALAS using the easy install method
    ![alas_gui](gifs/alas.gif)
 
 1. **Check the emulator connection**
+** DONT FORGET TO ENABLE ADB ON YOUR EMULATOR**
+
 
    Click in `Emulator` on the left menu.
 
