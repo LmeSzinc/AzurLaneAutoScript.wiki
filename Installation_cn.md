@@ -1,6 +1,6 @@
 # 傻瓜式安装教程
 
-下面讲述如何使用傻瓜式安装包, 安装 Alas
+下面讲述如何使用傻瓜式安装包, 安装 Alas. 每一个步骤都配有图片, 如果图片加载失败, 请使用代理.
 
 1. **下载** 傻瓜式安装包
 
@@ -44,36 +44,40 @@
 
    现在双击 `alas.bat`
 
-   你将会看到一个黑色的命令行窗口, 在第一次运行的时候, 需要进行初始化
+   你将会看到一个黑色的命令行窗口, 在第一次运行的时候, 需要进行初始化.
+
+   这里, 你需要启动你的模拟器. 如果你使用的是蓝叠模拟器, 需要在模拟器设置里打开 ADB.
 
    ![alas_adb](Installation_cn.assets/alas_adb.png)
 
    按下 1 , 然后回车
 
    ![alas_adb_2](Installation_cn.assets/alas_adb_2.png)
-
+   
    按 Y 然后回车, 确认进行修改
    
    ![alas_adb_3](Installation_cn.assets/alas_adb_3.png)
    
    现在输入 SERIAL, 注意不要打错字
-   
-   以下是一些常见模拟器的默认SERIAL. (如果你有多个模拟器实例, 它们的serial可能不是这里列出的)
 
+   以下是一些常见模拟器的默认SERIAL. (如果你有多个模拟器实例, 它们的serial可能不是这里列出的)
+   
+   再重复一次: 这里, 你需要启动你的模拟器. 如果你使用的是蓝叠模拟器, 需要在模拟器设置里打开 ADB.
+   
    | 模拟器   | Emulator | serial          |
-| ---------- | ---------- | --------------- |
+   | ---------- | ---------- | --------------- |
    | 蓝叠模拟器 | BlueStacks  | 127.0.0.1:5555 |
-| 夜神模拟器 | NoxPlayer  | 127.0.0.1:62001 |
+   | 夜神模拟器 | NoxPlayer  | 127.0.0.1:62001 |
    | MuMu模拟器 | MuMuPlayer | 127.0.0.1:7555  |
-| 逍遥模拟器 | MemuPlayer | 127.0.0.1:21503 |
+   | 逍遥模拟器 | MemuPlayer | 127.0.0.1:21503 |
    | 雷电模拟器 | LDPlayer   | emulator-5554   |
 
    输入完成后, 按下回车
 
    当看到如下信息时, 设置已经保存, 并且成功连接至模拟器
-
+   
    ![alas_adb_4](Installation_cn.assets/alas_adb_4.png)
-
+   
    接下来, 关掉这个窗口, 然后重新打开 `alas.bat`
    
    ![alas_update_check](Installation_cn.assets/alas_update_check.png)
@@ -143,7 +147,7 @@
 
 ### 创建虚拟环境
 
-虚拟环境中的 python 版本必须为 3.7.6
+虚拟环境中的 python 版本至少为 3.7.6
 
 激活虚拟环境, 并安装依赖
 
