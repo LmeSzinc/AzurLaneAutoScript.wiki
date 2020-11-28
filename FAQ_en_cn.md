@@ -121,7 +121,7 @@ Different version of ADB will kill each other when starting. Chinese emulators (
 
 - Replace the ADB in your emulator with the one Alas is using.
 
-  If you install Alas by Easy_install, find your ADB in `<your_alas_install_folder>\python-3.7.6.amd64\Lib\site-packages\adbutils\binaries` . If you install Alas in the advanced way, find your ADB in system PATH. Then goto you emulator installation folder, replace `adb.exe` with yours.
+  If you install Alas by Easy_install, find your ADB in `<your_alas_install_folder>\toolkit\Lib\site-packages\adbutils\binaries` . If you install Alas in the advanced way, find your ADB in system PATH. Then goto you emulator installation folder, replace `adb.exe` with yours.
 
   Take NoxPlayer as an example. There are 2 ADB in nox install folder, `adb.exe` and `nox_adb.exe`. Make backup for these 2 files and delete them. Copy two `adb.exe` to your nox install folder, and rename them to `adb.exe` and `nox_adb.exe`.
 
@@ -131,6 +131,6 @@ Different version of ADB will kill each other when starting. Chinese emulators (
 
 - 将模拟器中的ADB替换为Alas使用的ADB.
 
-  如果你使用傻瓜式安装包安装的Alas, 找到位于 `<你的Alas安装目录>\python-3.7.6.amd64\Lib\site-packages\adbutils\binaries` 下的ADB. 如果你使用的高级方法安装的Alas, 找到位于环境变量中的ADB, 把它替换为你自己的.
+  如果你使用傻瓜式安装包安装的Alas, 找到位于 `<你的Alas安装目录>\toolkit\Lib\site-packages\adbutils\binaries` 下的ADB. 如果你使用的高级方法安装的Alas, 找到位于环境变量中的ADB, 把它替换为你自己的.
 
   以夜神模拟器为例, 夜神模拟器安装目录下有两个ADB,  `adb.exe` 和 `nox_adb.exe` 备份它们并删除. 复制两份 `adb.exe` 到夜神模拟器安装目录, 重命名为 `adb.exe` 和 `nox_adb.exe`.
