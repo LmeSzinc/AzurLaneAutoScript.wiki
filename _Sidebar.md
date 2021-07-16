@@ -1,6 +1,7 @@
 **Getting Started**
 
 * [Installation [CN]](Installation_cn)
+* [Installation Manual [CN]](Installation_cn_manual)
 * [FAQ [EN/CN]](FAQ_en_cn)
 * [Troubleshooting [EN]](Troubleshooting)
 * [Installation [EN]](Installation_en)
