@@ -228,6 +228,18 @@ python alas_cn.pyw
 
 
 
+## 更新 Alas
+
+执行这个命令，然后重新打开 Alas ，即可更新：
+
+```
+git pull
+```
+
+Alas 仍在积极开发中，每天都可能会有 commit，请保持更新。
+
+
+
 ## 最后
 
 如果你在安装过程中有疑问，可以加入 Alas 的 Discord 或 QQ 群询问，链接在 README.md 中。
