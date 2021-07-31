@@ -9,6 +9,7 @@
 | S1         | research series 1 | 一期科研 |
 | S2         | research series 2 | 二期科研 |
 | S3         | research series 3 | 三期科研 |
+| S4         | research series 4 | 四期科研 |
 
 ## Select project type 选择科研类型
 
@@ -41,6 +42,11 @@
 | Drake      | Drake                          | 德雷克     |
 | Mainz      | Mainz                          | 美因茨     |
 | Odin       | Odin                           | 奥丁       |
+| Anchorage  | Anchorage                      | 安克雷奇   |
+| Hakuryu    | Hakuryu                        | 白龙       |
+| Agir       | Agir                           | 埃吉尔     |
+| August     | August                         | 奥古斯特·冯·帕塞瓦尔 |
+| Marcopolo  | Marcopolo                      | 马可·波罗  |
 
 ## Select research duration 选择科研耗时
 
@@ -93,6 +99,12 @@ research_filter_string = S3-DR-0.5 > S3-0.5 > Q0.5 > cheapest
 
 
 ## Some pre-written filter string 一些预制的过滤字符串
+
+- `series_4` Do series 4, need gears, use cubes and coins.
+
+```
+S4-DR0.5 > S4-0.5 > Q0.5 > S4-DR8 > S4-DR5 > S4-DR2.5 > S4-H4 > S4-H2 > S4-H1 > S4-Q1 > S4-Q2 > S4-PRY8 > S4-PRY5 > S4-PRY2.5 > S4-G1.5 > S4-G2.5 > reset > shortest
+```
 
 - `series_3_fastest` Do series 3 ASAP, whatever it costs. 快速完成三期科研, 不惜一切代价.
 
