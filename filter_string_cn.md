@@ -23,8 +23,8 @@
 | H          | cube research                  | 魔方科研   |
 | Q          | plate research                 | 部件分解   |
 | T          | commission research            | 委托科研   |
-| DR         | Azuma + Friedrich + Drake face | 彩科研定向 |
-| PRY        | other ships face               | 其余定向   |
+| DR         | ultra rare face                | 彩科研定向 |
+| PRY        | super rare face                | 金科研定向 |
 | Neptune    | Neptune                        | 海王星     |
 | Monarch    | Monarch                        | 君主       |
 | Ibuki      | Ibuki                          | 伊吹       |
@@ -43,10 +43,10 @@
 | Mainz      | Mainz                          | 美因茨     |
 | Odin       | Odin                           | 奥丁       |
 | Anchorage  | Anchorage                      | 安克雷奇   |
-| Hakuryu    | Hakuryu                        | 白龙       |
-| Agir       | Agir                           | 埃吉尔     |
-| August     | August                         | 奥古斯特·冯·帕塞瓦尔 |
-| Marcopolo  | Marcopolo                      | 马可·波罗  |
+| Hakuryu    | Hakuryū                        | 白龙       |
+| Agir       | Ägir                           | 埃吉尔     |
+| August     | August von Parseval            | 奥古斯特·冯·帕塞瓦尔 |
+| Marcopolo  | Marco Polo                     | 马可·波罗  |
 
 ## Select research duration 选择科研耗时
 
