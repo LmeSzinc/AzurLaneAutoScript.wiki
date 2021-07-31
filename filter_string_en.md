@@ -9,6 +9,7 @@ This doc will show how to write "filter string" to choose research projects.
 | S1         | research series 1 | 一期科研 |
 | S2         | research series 2 | 二期科研 |
 | S3         | research series 3 | 三期科研 |
+| S4         | research series 4 | 四期科研 |
 
 ## Select project type
 
@@ -22,8 +23,8 @@ This doc will show how to write "filter string" to choose research projects.
 | H          | cube research                  | 魔方科研   |
 | Q          | plate research                 | 部件分解   |
 | T          | commission research            | 委托科研   |
-| DR         | Azuma + Friedrich + Drake face | 彩科研定向 |
-| PRY        | other ships face               | 其余定向   |
+| DR         | ultra rare face                | 彩科研定向 |
+| PRY        | super rare face                | 金科研定向 |
 | Neptune    | Neptune                        | 海王星     |
 | Monarch    | Monarch                        | 君主       |
 | Ibuki      | Ibuki                          | 伊吹       |
@@ -41,6 +42,11 @@ This doc will show how to write "filter string" to choose research projects.
 | Drake      | Drake                          | 德雷克     |
 | Mainz      | Mainz                          | 美因茨     |
 | Odin       | Odin                           | 奥丁       |
+| Anchorage  | Anchorage                      | 安克雷奇   |
+| Hakuryu    | Hakuryū                        | 白龙       |
+| Agir       | Ägir                           | 埃吉尔     |
+| August     | August von Parseval            | 奥古斯特·冯·帕塞瓦尔 |
+| Marcopolo  | Marco Polo                     | 马可·波罗  |
 
 ## Select research duration
 
@@ -93,6 +99,12 @@ research_filter_string = S3-DR-0.5 > S3-0.5 > Q0.5 > cheapest
 
 
 ## Some pre-written filter string
+
+- `series_4` Do series 4, need gears, use cubes and coins.
+
+```
+S4-DR0.5 > S4-0.5 > Q0.5 > S4-DR8 > S4-DR5 > S4-DR2.5 > S4-H4 > S4-H2 > S4-H1 > S4-Q1 > S4-Q2 > S4-PRY8 > S4-PRY5 > S4-PRY2.5 > S4-G1.5 > S4-G2.5 > reset > shortest
+```
 
 - `series_3_fastest` Do series 3 ASAP, whatever it costs. 
 
