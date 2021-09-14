@@ -1,138 +1,237 @@
-# Write filter string in research
+# 过滤器
 
-本文档将阐述如何编写"过滤字符串"来选择科研项目.
+你可以使用 Alas 中的过滤器（filter）选择游戏内容，例如使用 `Q-0.5 > Drake-0.5 > D-2.5 > reset > shortest`  来选择科研项目。过滤器给予用户极大的自由来设置 Alas，同时在面对复杂情况时会比权重（weight）和优先级（priority）更直观和更便于理解。
 
-## Select research series 选择科研期数
+### 过滤器规则
 
-| Expression | Description       | 描述     |
-| ---------- | ----------------- | -------- |
-| S1         | research series 1 | 一期科研 |
-| S2         | research series 2 | 二期科研 |
-| S3         | research series 3 | 三期科研 |
-| S4         | research series 4 | 四期科研 |
+- 用大于号 `>` 连接每一个选择（selection），`>` 两端的空格是可选的。例如 `selection1 > selection2 > selection3`。
 
-## Select project type 选择科研类型
+  Alas 将从前到后地查找符合选择要求的项目，一旦找到符合要求的项目，停止向后查找。当查找至末端时，仍未有符合要求的项目，Alas 什么也不会选择。
 
-| Expression | Description                    | 描述       |
-| ---------- | ------------------------------ | ---------- |
-| B          | clear main chapter             | 打主线图   |
-| C          | free research project          | 白嫖科研   |
-| D          | face research                  | 定向科研   |
-| E          | disassemble gear               | 装备分解   |
-| G          | coins research                 | 金币科研   |
-| H          | cube research                  | 魔方科研   |
-| Q          | plate research                 | 部件分解   |
-| T          | commission research            | 委托科研   |
-| DR         | ultra rare face                | 彩科研定向 |
-| PRY        | super rare face                | 金科研定向 |
-| Neptune    | Neptune                        | 海王星     |
-| Monarch    | Monarch                        | 君主       |
-| Ibuki      | Ibuki                          | 伊吹       |
-| Izumo      | Izumo                          | 出云       |
-| Roon       | Roon                           | 罗恩       |
-| SaintLouis | Saint Louis                    | 路易九世   |
-| Seattle    | Seattle                        | 西雅图     |
-| Georgia    | Georgia                        | 佐治亚     |
-| Kitakaze   | Kitakaze                       | 北风       |
-| Azuma      | Azuma                          | 吾妻       |
-| Friedrich  | Friedrich der Große            | 腓特烈大帝 |
-| Gascogne   | Gascogne                       | 加斯科涅   |
-| Champagne  | Champagne                      | 香槟       |
-| Cheshire   | Cheshire                       | 柴郡       |
-| Drake      | Drake                          | 德雷克     |
-| Mainz      | Mainz                          | 美因茨     |
-| Odin       | Odin                           | 奥丁       |
-| Anchorage  | Anchorage                      | 安克雷奇   |
-| Hakuryu    | Hakuryū                        | 白龙       |
-| Agir       | Ägir                           | 埃吉尔     |
-| August     | August von Parseval            | 奥古斯特·冯·帕塞瓦尔 |
-| Marcopolo  | Marco Polo                     | 马可·波罗  |
+- 每个选择（selection）内用横杠 `-` 连接需要选择的属性（property）。`-` 是可选的，属性不区分大小写，属性也是可选的，并且可以自由组合，但你需要选择至少一项属性。例如 `Property1-Property2-Property3`，`property1property3`。
 
-## Select research duration 选择科研耗时
+  横杠、大小写和大于号两端的空格的作用只是方便阅读，换行也是允许的。Alas 使用正则表达式解析用户编写的过滤器，如果某个选择解析失败，将跳过这个选择。
 
-使用按小时计算的时间, 比如 `0.5`, `6`, `12`.
+- 存在一些内置名称（build-in names）可作为选择（selection）使用。例如科研过滤器中内置的 `shortest` 代表时长最短的科研。
 
-## Create filter string 创建过滤字符串
+- 当过滤器和其他设置一起工作时，Alas 会寻找同时满足所有用户设置的项目。例如，你设置科研过滤器是 `H1 > D2.5 > shortest` （包含消耗魔方的科研），但又设置了不允许消耗魔方，最终的结果是 Alas 不会选择消耗魔方的科研。
+
+  当你突然想切魔方的时候，只需打开消耗魔方，而不需要修改过滤器，这是比较方便的。
+
+### 例子
+
+- 在科研项目中选择任意 0.5 小时舰装解析，0.5 小时德雷克定向研发，任意 2.5 小时定向研发，刷新科研列表，时长最短的科研。`Q-0.5 > Drake-0.5 > D-2.5 > reset > shortest`
+- 在委托列表选择 8 小时钻石委托，6 小时装备委托，任意每日委托，8 小时夜间石油委托，任意额外石油委托。`gem-8 > box-6 > daily > night-oil-8 > extra-oil`
 
 
-使用横杠`-`连接选择, 比如 `S3-DR-0.5`, `S3-Q-0.5`,  `Q-1`.
 
-- 所有的选择都不是必须的
-- 可以不用横杠连接, 比如 `S3DR0.5` and `Q1`.
-- 可以用小写, 大写小写都无所谓.
+## 科研过滤器
 
-用大于号`>`连接科研项目, 比如
+### 属性
 
 ```
-S3-DR-0.5 > Q-0.5 > S3-H-1 > S3-DR-2.5 > Q-1 > shortest
+{series}-{genre}-{duration}
 ```
 
-Alas 会从左到右地选择科研项目. 如果没有科研符合要求, 什么都不做. B (打主线图) 和 E (装备分解) 不会被选中.
+### Series
 
-一些内置的字符串:
-
-- `shortest`, 选择时间最短的科研项目. 相当于:
-
+科研期数
 
 ```
-0.5 > 1 > 1.5 > 2 > 2.5 > 3 > 4 > 5 > 6 > 8 > 10 > 12
+S[1234]
 ```
 
-- `cheapest`, 选择消耗最少的科研项目. 相当于:
+### Genre
+
+以下三种格式中的一种：
+
+- 科研类型
 
 ```
-Q1 > Q2 > T3 > T4 > Q4 > C6 > T6 > C8 > C12 > G1.5 > D2.5 > G2.5 > D5 > Q0.5 > G4 > D8 > H1 > H2 > H0.5 > D0.5 > H4
+[BCDEGHQT]
 ```
 
-- `reset`, 举例 `x-xx > reset > x-xx`. 当查找到此处时, Alas 会刷新科研列表. 如果今天的刷新已经用过了, 什么都不做.
-
-## Use your filter string in Alas 在Alas中使用过滤字符串
-
-打开  config/alas.ini , 找到 `research_filter_string`, 并在那粘贴过滤字符串, 像这样:
-
-在 Alas GUI 中把 "科研项目选择预设" 设置为 "自定义", 并点击 "运行" 保存设置.
+- 定向研发中的舰船稀有度，DR 表示彩科研船，PRY 表示金科研船。
 
 ```
-research_filter_string = S3-DR-0.5 > S3-0.5 > Q0.5 > cheapest
+DR|PRY
+```
+
+- 定向研发中的舰船名称
+
+```
+Neptune|Monarch|Ibuki|Izumo|Roon|SaintLouis
+|Seattle|Georgia|Kitakaze|Azuma|Friedrich
+|Gascogne|Champagne|Cheshire|Drake|Mainz|Odin
+|Anchorage|Hakuryu|Agir|August|MarcoPolo
+```
+
+### Duration
+
+科研项目的时长，单位小时，整数或是小数
+
+```
+\d.\d|\d\d?
+```
+
+### 内置名称
+
+- `reset` 刷新科研列表。刷新后 Alas 将重新识别科研项目，并返回过滤器的头部重新查找。如果当天的刷新次数耗尽， Alas 将跳过 `reset`。
+- `shortest` 时长最短的科研，相当于 `0.5 > 1 > 1.5 > 2 > 2.5 > 3 > 4 > 5 > 6 > 8 > 10 > 12`
+- `cheapest` 消耗最低的科研，相当于 `Q1 > Q2 > T3 > T4 > Q4 > C6 > T6 > C8 > C12 > G1.5 > D2.5 > G2.5 > D5 > Q0.5 > G4 > D8 > H1 > H2 > H0.5 > D0.5 > H4`
+
+注意：shortest 和 cheapest 必然会选择一个科研项目，在它们之后的内容将不会被执行。因此，建议科研过滤器以 `> reset > shortest ` 或 `> reset > cheapest  ` 结尾，以保证充分利用刷新和防止空选。
+
+### 例子
+
+- 四期科研
+
+
+
+## 委托过滤器
+
+### 属性
+
+```
+{category}-{genre}-{duration}
+```
+
+### Category
+
+这里指的是委托的总类别，主要委托（1000油/1200油），每日委托，额外委托（10个每日做完之后出现的），紧急委托，夜间委托
+
+```
+Major|Daily|Extra|Urgent|Night
+```
+
+### Genre
+
+委托类型
+
+```
+Resource|Chip|Event|Drill|Part|Cube|Oil|Book|Retrofit|Box|Gem|Ship
+```
+
+**Major** 主要委托（1000油/1200油）
+
+**Daily** 每日委托
+
+- Resource 日常资源开发
+- Chip 高阶战术研发
+- Event 活动委托（某些活动期间才有的委托，不占用同时进行委托的上限）
+
+**Extra** 额外委托（10个每日做完之后出现的）
+
+- Part 部件类
+- Drill 钻头类
+- Book 教材类
+- Oil 石油类
+- Cube 魔方类
+
+**Urgent** 紧急委托
+
+- Part 部件类
+- Drill 钻头类
+- Book 教材类
+- Box 装备箱类
+- Cube 魔方类
+- Gem 钻石类
+- Ship 观舰类
+
+**Night** 夜间委托
+
+- Part 部件类
+- Drill 钻头类
+- Book 教材类
+- Oil 石油类
+- Cube 魔方类
+
+### Duration
+
+委托时长，以下两种格式中的一种：
+
+- 单位小时，整数或者小数。时长除不尽的时候，仅取前两位，例如时长 `1:10:00` 就是 `1.16`，时长 `2:40:00` 就是 `2:66`，时长 `1:30:00` 就是 `1.5`。，时长 `12:00:00` 就是 `12`。
+
+```
+\d\d?.\d\d?|\d\d?
+```
+
+- `{hh}:{mm}`。例如时长 `1:10:00` 就是 `1:10`，时长 `2:40:00` 就是 `2:40`。
+
+```
+\d\d?:\d\d
+```
+
+### 内置名称
+
+- `shortest` 每日委托列表中，时长最短的委托。注意，是 **每日** 的列表，因为只有每日列表才会无限刷新。对于紧急列表中未被过滤器选择的委托，Alas 会任由它们过期。 
+
+```
+0:30
+> 1 > 1:10 > 1:20 > 1:30 > 1:40 > 1:45
+> 2 > 2:15 > 2:30 > 2:40
+> 3 > 3:20
+> 4 > 5 > 5:20
+> 6 > 7 > 8 > 9 > 10 > 12
+```
+
+### 例子
+
+- 默认的委托过滤器
+
+```
+DailyEvent
+> Gem-8 > Gem-4 > Gem-2
+> Box-6 > Box-3 > Box-1
+> DailyCube-0:30 > UrgentCube-1:30 > DailyCube-1:30 > UrgentCube-1:40 > UrgentCube-2:15
+> UrgentCube-3 > DailyCube-3 > UrgentCube-4 > UrgentCube-6
+> Major
+> DailyRescource > DailyChip
+> UrgentBook-2:30 > UrgentBook-2 > UrgentBook-1:20 > UrgentBook-1:40
+> Daily-0:20 > Daily-0:30 > Daily-1:00 > Daily-1:30 > Daily-2:00
+> NightOil > NightCube
+> shortest
 ```
 
 
 
-## Some pre-written filter string 一些预制的过滤字符串
+## 战术学院过滤器
 
-- `series_4` Do series 4, need gears, use cubes and coins.
-
-```
-S4-DR0.5 > S4-0.5 > Q0.5 > S4-DR8 > S4-DR5 > S4-DR2.5 > S4-H4 > S4-H2 > S4-H1 > S4-Q1 > S4-Q2 > S4-PRY8 > S4-PRY5 > S4-PRY2.5 > S4-G1.5 > S4-G2.5 > reset > shortest
-```
-
-- `series_3_fastest` Do series 3 ASAP, whatever it costs. 快速完成三期科研, 不惜一切代价.
+### 属性
 
 ```
-S3-DR-0.5 > S3-0.5 > S3-DR-2.5 > S3-H-1 > S3-H-4 > S3-H-2 > S3-DR-8 > S3-DR-5 > Q1 > Q2 > reset > shortest
+{genre}-{tier}
 ```
 
-- `series_3` Do series 3, need gears, use cubes and coins.
+### Genre
+
+技能书类型。`same` 表示与要学的技能的类型相同的教材（使用可获得 150% 的技能经验）。
 
 ```
-S3-DR-0.5 > S3-0.5 > Q0.5 > S3-DR-2.5 > S3-DR-8 > S3-DR-5 > S3-H-1 > S3-H-4 > S3-H-2 > Q1 > Q2 > Q4 > reset > G1.5 > G2.5 > cheapest
+Red|Blue|Yellow|Same
 ```
 
-- `series_3_than_2` Do series 3, also consider series 2, need gears, use cubes and coins. 做三期科研兼顾二期, 需要装备, 使用魔方和金币.
+### Tier
+
+技能书等级
 
 ```
-S3-DR-0.5 > S3-0.5 > S2-DR-0.5 > Q0.5 > S3-DR-2.5 > S3-DR-8 > S3-DR-5 > S3-H-1 > S3-H-4 > S3-H-2 > S2-DR-2.5 > S2-DR-8 > S2-DR-5 > Q1 > Q2 > Q4 > reset > G1.5 > G2.5 > cheapest
+T[123]
 ```
 
-- `free_research_only` 只做白嫖科研.
+### 内置名称
+
+- `first` 第一本教材。
+
+### 例子
+
+- 默认的战术学院过滤器
 
 ```
-C12 > C8 > C6 > Q1 > Q2 > Q4 > T3 > T4 > T6 > reset > cheapest
-```
-
-- `cubes_to_chips` 切魔方换心智单元, 需要装备.
-
-```
-Q0.5 > H0.5 > H1 > H2 > H4 > Q1 > Q2 > Q4 > reset > G1.5 > G2.5 > cheapest
+SameT3 > SameT2 > SameT1
+> BlueT2 > YellowT2 > RedT2
+> BlueT3 > YellowT3 > RedT3
+> BlueT1 > YellowT1 > RedT1
+> first
 ```
 
