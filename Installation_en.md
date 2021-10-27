@@ -1,6 +1,6 @@
 > **Asking For Help**
 >
-> If you have any problems during the installation, create a new ISSUE or join Discord ALAS Dev.
+> If you have any problems during the installation, create a new ISSUE or join Discord ALAS Dev. Link is in README.md.
 >
 > Notice:
 >
