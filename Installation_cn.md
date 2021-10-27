@@ -26,7 +26,7 @@ PypiMirror: 'http://pypi.douban.com/simple/'
 
 双击打开 `Alas.exe`，自动安装程序将完成从拉取项目，安装环境到准备 ADB 的步骤。自动安装通常需要花费 2 - 3 分钟，期间请耐心等待。安装完成后，Alas 桌面端将自动打开。
 
-<img src="Installation_cn.assets/install.png" alt="install" style="zoom:50%;" />
+<img src="Installation_cn.assets/install.png" alt="install" height="360" />
 
 <img src="Installation_cn.assets/install_finish.png" alt="install_finish" style="zoom: 50%;" />
 
@@ -40,21 +40,21 @@ PypiMirror: 'http://pypi.douban.com/simple/'
 
 >**我在安装过程中遇到了问题**
 >
-><img src="Installation_cn.assets/install_error.png" alt="install_error" style="zoom:50%;" />
+><img src="Installation_cn.assets/install_error.png" alt="install_error" height="360" />
 >
 >正如安装器所提示的，你需要检查安装配置文件 `config/deploy.yaml` 是否设置正确，然后重新打开 Alas.exe。对于国内用户而言，通常是由于没有按照 “编辑安装设置” 一节，修改为国内源，而导致的。
 
 > **我的 Alas 启动后是白屏**
 >
-> <img src="Installation_cn.assets/install_white.png" alt="install_white" style="zoom:50%;" />
+> <img src="Installation_cn.assets/install_white.png" alt="install_white" height="360" />
 >
 > 你可以尝试使用 `CTRL+R` 刷新页面。
 >
 > 如果问题仍未解决，使用 `CTRL+SHIFT+I` 打开控制台，再 `CTRL+R` 刷新页面，将 `Network` 和 `Console` 两个标签页截图上报给开发者。
 >
-> <img src="Installation_cn.assets/install_network.png" alt="install_network" style="zoom:50%;" />
+> <img src="Installation_cn.assets/install_network.png" alt="install_network" height="360" />
 >
-> <img src="Installation_cn.assets/install_console.png" alt="install_console" style="zoom:50%;" />
+> <img src="Installation_cn.assets/install_console.png" alt="install_console" height="360" />
 
 
 
@@ -80,11 +80,11 @@ taskkill /f /im python.exe
 
 1. 进入你的模拟器的设置，将分辨率设置为 `1280x720` 和 `平板模式` 。
 
-   <img src="Installation_cn.assets/emulator_1.png" alt="emulator_1" style="zoom: 67%;" />
+   <img src="Installation_cn.assets/emulator_1.png" alt="emulator_1" height="360" />
 
 2. 如果你使用的是蓝叠模拟器或雷电模拟器，你还需要在模拟器设置中打开 ADB。
 
-   <img src="Installation_cn.assets/emulator_2.png" alt="emulator_2" style="zoom: 67%;" />
+   <img src="Installation_cn.assets/emulator_2.png" alt="emulator_2" height="360" />
 
 ### 进入 Alas
 
@@ -144,7 +144,7 @@ Alas 启动时，将自动检查更新，你不需要进行其他操作。绝大
 
 ## 从网页远程控制 Alas
 
-<img src="Installation_cn.assets/alas_remote.png" alt="alas_remote" style="zoom:25%;" />
+<img src="Installation_cn.assets/alas_remote.png" alt="alas_remote" height="640" />
 
 Alas 客户端的本质，或者说 Electron 的本质，是 Node.js 服务器 + Chromium 浏览器。因此，你只需要以一下方式中的一种，启动 Alas 的 web server：
 

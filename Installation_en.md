@@ -20,7 +20,7 @@ Double click to open `Alas.exe`. It will do staffs from pulling repositories, in
 
 If you encountered any trouble, check your deploy settings and re-open.
 
-<img src="Installation_cn.assets/install.png" alt="install" style="zoom:50%;" />
+<img src="Installation_cn.assets/install.png" alt="install" height="360" />
 
 <img src="Installation_cn.assets/install_finish.png" alt="install_finish" style="zoom: 50%;" />
 
@@ -32,21 +32,21 @@ If you encountered any trouble, check your deploy settings and re-open.
 
 > **I have problems during the installation**
 >
-> <img src="Installation_cn.assets/install_error.png" alt="install_error" style="zoom:50%;" />
+> <img src="Installation_cn.assets/install_error.png" alt="install_error" height="360" />
 >
 > Just as the installer said, you need to check your settings in  `config/deploy.yaml`  and re-open `Alas.exe`. If you encountered network issues, just re-open to retry.
 
 > **I got a white screen in Alas**
 >
-> <img src="Installation_cn.assets/install_white.png" alt="install_white" style="zoom:50%;" />
+> <img src="Installation_cn.assets/install_white.png" alt="install_white" height="360" />
 >
 > Try `CTRL+R` to refresh.
 >
 > If that doesn't help, open console with `CTRL+SHIFT+I`,  then `CTRL+R` to refresh. Take screen shots of both `Network` and `Console` tabs, report to developers.
 >
-> <img src="Installation_cn.assets/install_network.png" alt="install_network" style="zoom:50%;" />
+> <img src="Installation_cn.assets/install_network.png" alt="install_network" height="360" />
 >
-> <img src="Installation_cn.assets/install_console.png" alt="install_console" style="zoom:50%;" />
+> <img src="Installation_cn.assets/install_console.png" alt="install_console" height="360" />
 
 
 
@@ -72,11 +72,11 @@ Install an emulator, and have Azur Lane installed.
 
 1. Goto the settings of your emulator. Set resolution to `1280x720` and use `Tablet Mode`.
 
-   <img src="Installation_cn.assets/emulator_1.png" alt="emulator_1" style="zoom: 67%;" />
+   <img src="Installation_cn.assets/emulator_1.png" alt="emulator_1" height="360" />
 
 2. If you are using BlueStacks or LDPlayer, enable ADB too.
 
-   <img src="Installation_cn.assets/emulator_2.png" alt="emulator_2" style="zoom: 67%;" />
+   <img src="Installation_cn.assets/emulator_2.png" alt="emulator_2" height="360" />
 
 ### Enter Alas
 
@@ -136,7 +136,7 @@ Notice: Using the shortcut will bypass the Alas launcher, causing you to manuall
 
 ## Control Alas Remotely via Web
 
-<img src="Installation_cn.assets/alas_remote.png" alt="alas_remote" style="zoom:25%;" />
+<img src="Installation_cn.assets/alas_remote.png" alt="alas_remote" height="640" />
 
 The essence of Alas App or the essence of Electron is Node.js server + Chromium browser. So you will need one of the following ways to start the web server of Alas.
 
