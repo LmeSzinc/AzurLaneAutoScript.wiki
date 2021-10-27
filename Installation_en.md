@@ -1,271 +1,292 @@
-
-- [Easy Install Method](#easy-install-method)
-- [Easy Update Tutorial](#easy-update-tutorial)
-- [Advanced installation method](#advanced-installation-method)
-    - [Clone this repo](#clone-this-repo)
-    - [Create a virtual environment](#create-a-virtual-environment)
-    - [Levenshtein installation workaround](#levenshtein-installation-workaround)
-    - [Install emulator](#install-emulator)
-    - [Configure ADB](#configure-adb)
-    - [uiautomator2 install](#uiautomator2-install)
-    - [start up](#start-up)
-    - [Check the emulator connection](#check-the-emulator-connection)
-- [Getting Started](#getting-started)
-
 # Easy Install Method
 
-You can check that video too:
+Easy installer is only available for Windows. Mac and Linux need to follow the manual installation tutorial.
 
-[![Youtube](http://img.youtube.com/vi/bp4kd8P1qT4/0.jpg)](http://www.youtube.com/watch?v=bp4kd8P1qT4 "Alas: A new Dawn")
-(**Outdated but can still serve as a reference.**)
+### Download Installer
 
-The following guide describes how to install ALAS using the easy install method
+Get the latest easy installer on [Github Releases](https://github.com/LmeSzinc/AzurLaneAutoScript/releases), but do not download source code in zip.
 
-1. **Download** the easy install package
+Unzip installer. Alas requires about 1.5 GB for full installation.
 
-   Click [here](https://github.com/LmeSzinc/AzurLaneAutoScript/releases), to find the latest installation package.
+### Edit Installer Settings
 
-   Download `AzurLaneAutoScript.zip`, don't download `Source code`.
+Read the comments in `config/deploy.yaml`, and modify it according to yourself. This is considered as the use threshold of Alas.
 
-   ![install_release](Installation_cn.assets/install_release.png)
+For EN users, no need to modify, keep them as default.
 
-2. **Unzip** Unzip to a directory, such as `D:\AzurLaneAutoScript`, make sure there is at least 1.5 GB of disk space.
+### Use Installer
 
-   You will see some folders, and a batch file named `Alas-Deploy-Tool-V4.bat`.
+Double click to open `Alas.exe`. It will do staffs from pulling repositories, install environments, to preparing ADB. Wait A few minutes, Alas Desktop App will be opened.
 
-   ![folder_unzip](Installation_cn.assets/folder_unzip.png)
+If you encountered any trouble, check your deploy settings and re-open.
 
-3. **Double-click Alas-Deploy-Tool-V4.bat**
+<img src="Installation_cn.assets/install.png" alt="install" style="zoom:50%;" />
 
-   When you see this, type `start`, then press Enter.
+<img src="Installation_cn.assets/install_finish.png" alt="install_finish" style="zoom: 50%;" />
 
-   ![install_batch](gifs/start.gif)
+### Frequently Asked Questions (FAQ)
 
-   When you see this, Alas has been installed successfully.
+> **My anti-virus software says Alas.exe is a virus**
+>
+> Add it to white list. Alas.exe is a bat file converted to exe file, might have false positives on some anti-virus software. If you are still worrying, replace `Alas.exe` with `deploy/install/Alas.bat`, which does the same thing.
 
-   Press ENTER to continue, then it will install python and requirements.
+> **I have problems during the installation**
+>
+> <img src="Installation_cn.assets/install_error.png" alt="install_error" style="zoom:50%;" />
+>
+> Just as the installer said, you need to check your settings in  `config/deploy.yaml`  and re-open `Alas.exe`. If you encountered network issues, just re-open to retry.
 
-   When you see this, python has been installed successfully.
-
-   ![install_batch_finish](Installation_cn.assets/install_batch_finish.png)
-
-   Then you can close this window.
-
-4. **Run alas.bat**
-
-   After the installation, you will see many files and folders in the directory.
-
-   ![folder_install_finish](Installation_cn.assets/folder_install_finish.png)
-
-   Now double-click on `alas.bat`
-
-   You will see a Prompt Command line. Alas needs to initialize in the first run.
-
-   ![alas_adb](gifs/adb_setup.gif)
-
-   Type 1 and press ENTER.
-
-   **DONT FORGET TO ENABLE ADB ON YOUR EMULATOR**
-   
-   Now you need to type your SERIAL, please don't miss-type.
-   
-   When running for the first time, it is required to enter the SERIAL (IP:PORT) of your Android Emulator.
-   
-   The following are the default SERIAL of some common emulators. (If you have multiple emulator instances, their serials may not be listed here), If 
-   your not in the list below, you may have to use google to try to figure out which adb port it uses, if not find, I suggest using some emulator from that list.
-   
-   | Emulator   | Emulator | serial          |
-   | ---------- | ---------- | --------------- |
-   | 蓝叠模拟器 | BlueStacks  | 127.0.0.1:5555 |
-   | 夜神模拟器 | NoxPlayer  | 127.0.0.1:62001 |
-   | MuMu模拟器 | MuMuPlayer | 127.0.0.1:7555  |
-   | 逍遥模拟器 | MemuPlayer | 127.0.0.1:21503 |
-   | 雷电模拟器 | LDPlayer   | emulator-5554   |
+> **I got a white screen in Alas**
+>
+> <img src="Installation_cn.assets/install_white.png" alt="install_white" style="zoom:50%;" />
+>
+> Try `CTRL+R` to refresh.
+>
+> If that doesn't help, open console with `CTRL+SHIFT+I`,  then `CTRL+R` to refresh. Take screen shots of both `Network` and `Console` tabs, report to developers.
+>
+> <img src="Installation_cn.assets/install_network.png" alt="install_network" style="zoom:50%;" />
+>
+> <img src="Installation_cn.assets/install_console.png" alt="install_console" style="zoom:50%;" />
 
 
 
-   After the input is complete, press Enter
+## Uninstall Alas
 
-  Close this window, and re-open `alas.bat`
+Everything in the installer are portable. Just delete them to uninstall. You can also copy an installed Alas to another computer, making use of this feature.
 
-![alas_main](gifs/first_run.gif)
-
-   Press the number referring to the server you will play, then press Enter.
-
-   Then, ALAS GUI will show up.
-
-   ![alas_gui](gifs/alas.gif)
-
-1. **Check the emulator connection**
-
-   Click in `Emulator` on the left menu.
-
-   - Check if the SERIAL is correct, if it is not set up correctly
-
-   - Click in `Start`, this will save the options and check the ADB connection, then click `Edit` to return to the main interface
-
-   ![alas_emulator_settings](Installation_en.assets/alas_emulator_settings.png)
-
-   When you see the following message, everything is normal.
-
-   ![alas_emulator_save](Installation_en.assets/alas_emulator_save.png)
-
-   Now you can click `Edit` to return to the main interface and start using Alas.
-
-
-
-# Easy Update Tutorial
-
-Double-click on `alas.bat`. If there's an update, it will show an pop-up.
-
-![alas_update](gifs/update.gif)
-
-Here's asking if you want to update, type Y to update, type N to skip.
-
-Here's asking if you want to update to the master brunch. Type Y and press ENTER
-
-Update complete. Press enter again, it will return to the main interface.
-
-
-
-# Advanced installation method
-
-### Clone this repo
-
-### Create a virtual environment
-
-The python version in the virtual environment must be 3.7.6
-
-Activate the virtual environment and install dependencies
+If files are occupied during the delete, open `console.bat` and try these commands.
 
 ```
-pip install -r requirements.txt
+adb kill-server
+taskkill /f /im alas.exe
+taskkill /f /im python.exe
 ```
 
-### Levenshtein installation workaround
 
-> If you get a Microsoft Visual C++ 14.0 is required when installing Python-Levenshtein, you can click here [here](https://www.lfd.uci.edu/~gohlke/pythonlibs/) Download this wheel file and install it with pip
+
+## Start Using Alas
+
+### Configure Emulator
+
+Install an emulator, and have Azur Lane installed.
+
+1. Goto the settings of your emulator. Set resolution to `1280x720` and use `Tablet Mode`.
+
+   <img src="Installation_cn.assets/emulator_1.png" alt="emulator_1" style="zoom: 67%;" />
+
+2. If you are using BlueStacks or LDPlayer, enable ADB too.
+
+   <img src="Installation_cn.assets/emulator_2.png" alt="emulator_2" style="zoom: 67%;" />
+
+### Enter Alas
+
+Double click `Alas.exe` to start Alas.
+
+When Alas starts, it will update automatically, you don't need to do anything. In most situation, Alas is able to update itself by this way. But if there are big changes on Alas App, you will need to re-download and re-install.
+
+1. Choose your language.
+2. Select your first Alas instance.
+
+<img src="Installation_cn.assets/usage_1.png" alt="usage_1" style="zoom:50%;" />
+
+### Configure Alas
+
+1. Enter the `Alas` on sidebar.
+2. Configure your `Serial`, `Package Name` and `Game Server`, according to the help text.
+
+![usage_2](Installation_cn.assets/usage_2.png)
+
+### Enable Tasks
+
+1. Choose the task you would like to run. You could have multiple tasks enabled. Alas will schedule them automatically.
+2. Enable the task.
+3. Edit the settings below.
+
+![usage_3](Installation_cn.assets/usage_3.png)
+
+## Start Running
+
+1. Goto `Overview`.
+2. Tasks you enabled are shown in scheduler queue.
+3. Click `Start`, and Alas scheduler will start running.
+
+![usage_4](Installation_cn.assets/usage_4.png)
+
+
+
+## Immigrate from Old Alas App
+
+Before re-installation, find deploy settings `config/deploy.yaml` and user setting `config/alas.json`. If you have multiple Alas running,  `config/*.json` are required, such as ``config/alas2.json``.
+
+Copy them to the `config` folder of new installer, and install as usual.
+
+
+
+## Immigrate from Manual Alas Installation
+
+If you are developing or going to develop Alas, you've probably have cloned the repository of Alas, created a virtual environment, installed the dependencies, and deployed ADB. There's no need to install them again.
+
+1. Copy the deploy settings `config/deploy.yaml` to the `config` folder of the Alas you've cloned. Edit  `GitExecutable`, `PythonExecutable`,  `AdbExecutable` in it.
+2. Find `toolkit/WebApp/alas.exe`, create a shortcut for it. Right click the shortcut, click `Properties`, change `Start at` to the folder of your Alas clone.
+3. Double click shortcut to run.
+
+Notice: Using the shortcut will bypass the Alas launcher, causing you to manually update Alas. This approach is for developers only.
+
+
+
+## Control Alas Remotely via Web
+
+<img src="Installation_cn.assets/alas_remote.png" alt="alas_remote" style="zoom:25%;" />
+
+The essence of Alas App or the essence of Electron is Node.js server + Chromium browser. So you will need one of the following ways to start the web server of Alas.
+
+- Open Alas App Client
+- Open `console.bat` and run `python gui.py`
+
+And you will be able to access Alas on `http://127.0.0.1:{port}` , port is 22267 by default.
+
+If you have a static public IP, you can access Alas on `http://{ip}:{port}` from other devices. If don't you will need a reverse proxy to expose a local server behind a NAT, such as [frp](https://github.com/fatedier/frp).
+
+Notice: It's dangerous to expose Alas to the public network. Everyone is able to stop your Alas or edit your settings. What's worse, Alas can't defend injects and attacks.
+
+
+
+## Manual Installation Tutorial
+
+Manual installation tutorial is for developers only, requiring basic programing knowledge. If you are not developing nor going to develop Alas, please use easy installer and ignore this part. Mac and Linux users need to install manually too.
+
+### Get Alas
+
+1. Use Git to clone, do not download from source.
+
+   Suppose you are going to install in `D:/AzurLaneAutoScript`, then execute this in `D:/`.
+
+```
+git clone https://github.com/LmeSzinc/AzurLaneAutoScript
+```
+
+	2. Enter the directory.
+
+```
+cd AzurLaneAutoScript
+```
+
+### Prepare Environment
+
+Create a new virtual environment instead of an existing one on your computer, because Alas is using old Python and dependencies. Let's take Anaconda as an example to create a virtual environment. Of course, you could use others like venv.
+
+1. Create a virtual environment named `alas` (Any other name is OK). Python version must be 3.7.6. To avoid troubles, don't use 3.8 or higher.
+
+```
+conda create -n alas python==3.7.6 -y
+```
+
+2. Activate the environment you have just created.
+
+```
+conda activate alas
+```
+
+3. Install dependencies.
+
+```
+pip install -r D:\AzurLaneAutoScript\requirements.txt
+```
+
+> If pip says it need to be updated, like this.
+>
+> ```
+> WARNING: You are using pip version 21.0.1; however, version 21.1.3 is available.
+> ```
+>
+> Execute this, or just ignore.
+>
+> ```
+> python -m pip install --upgrade pip
+> ```
+
+> If you failed to install `Python-Levenshtein` because `Microsoft Visual C++ 14.0 is required`, download its wheel file [here](https://www.lfd.uci.edu/~gohlke/pythonlibs/) and install.
 >
 > ```
 > pip install python_Levenshtein-0.12.0-cp37-cp37m-win_amd64.whl
 > ```
 
-### Install emulator
+### Prepare Emulator
 
-- Install an Android emulator. If you are using BlueStacks, goto the settings in emulator and enable ADB.
-- The emulator resolution is set to `1280x720`.
+1. Install an emulator, and have Azur Lane installed.
 
-| Device     | Emulator version | Android version | adb screenshot | u2 screenshot | adb click | u2 click |
-| ---------- | ---------- | -------- | ------- | ------ | ------- | ------ |
-| MemuPlayer | 7.1.3      | 5.1.1    | 0.308   | 0.275  | 0.294   | 0.146  |
-| LDPlayer   | 3.83       | 5.1.1    | 0.329   | 0.313  | 0.291   | 0.146  |
-| NoxPlayer  | 6.6.0.0    | 5.1.1    | 0.339   | 0.313  | 0.505   | 0.141  |
-| MuMuPlayer | 2.3.1.0    | 6.0.1    | 0.368   | 0.701  | 0.358   | 0.148  |
-|| Oneplus5   |            | 7.1.1    | 1.211   | 0.285  | 0.447   | 0.160  |
+   Goto the settings of your emulator. Set resolution to `1280x720` and use `Tablet Mode`.
 
-Here are the performance test results of some common emulators. Test platform Windows 10, I7-8700k, 1080ti, nvme SSD, emulator resolution 1280x720, Azur Lane at 60fps, enter map 7-2, execute 100 times and calculate the average.
+   If you are using BlueStacks or LDPlayer, enable ADB too.
 
-2020.06, additional tests for [aScreenCap](https://github.com/ClnViewer/Android-fast-screen-capture) and BlueStacks emulator (BlueStacks).
+2. Get ADB.
 
-| Device          | Emulator version   | Android version | aScreenCap screenshot | adb screenshot | u2 screenshot | adb click | u2 click |
-| --------------- | ------------ | -------- | -------------- | ------- | ------ | ------- | ------ |
-| NoxPlayer       | 6.6.0.0      | 5.1.1    | 0.242          | 0.408   | 0.368  | 0.532   | 0.142  |
-| BlueStacks (TW) | 4.205.0.1006 | 5.1.1    | 0.129          | 0.280   | 0.458  | 0.234   | 0.151  |
+   Get the latest ADB [here](https://developer.android.com/studio/releases/platform-tools), set it in your environ variables.
 
->  **Conclusion**
->
->  It is recommended to use the International Version of BlueStacks Emulator
->
->  It is recommended to use aScreenCap to take screenshots, uiautomator2 click
+3. Replace the ADB of emulator
 
-> Since the recognition module has high requirements for the quality of screenshots, `AzurLaneAutoScript` does not support officially mobile phones for the time being, and an emulator must be used. (Alas actually supports mobile phones, and the ancient version of Alas was also tested on mobile phones, but for a long time is not recommended and we do not support it.
+   Different version of ADB will kill each other when starting. Chinese emulators (NoxPlayer, LDPlayer, MemuPlayer, MuMuPlayer) use their own adb, instead of the one in system PATH, so when they start they kill the adb.exe Alas is using.
 
-### Configure ADB
+   Replace the ADB in your emulator with the latest one.
 
-- Download [ADB](https://developer.android.com/studio/releases/platform-tools)
+   Take NoxPlayer as an example. There are 2 ADB in nox install folder, `adb.exe` and `nox_adb.exe`. Make backups for these 2 files and delete them. Copy two `adb.exe` to your nox install folder, and rename them to `adb.exe` and `nox_adb.exe`.
 
-- Configure ADB in the system environment variables (PATH), and test whether the configuration is successful.
+   After that, run this command to test.
 
 ```
 adb devices
 ```
 
-### uiautomator2 install
+​	If you see output like this, it means the replacement success.
 
-> [uiautomator2](https://github.com/openatx/uiautomator2), is a library for automated testing, which can speed up screenshots and clicks. `AzurLaneAutoScript` can also use ADB to perform screenshots and clicks, which is just slower 
+```
+List of devices attached
+127.0.0.1:59865 device
+```
 
-- Just
+​	If you have output like this, it means the replacement failed. There may be files that haven't been replaced.
+
+```
+adb server version (36) doesn't match this client (41); killing...
+```
+
+	4. Install [uiautomator2](https://github.com/openatx/uiautomator2), an auto-testing library. Before installation, open your emulator.
 
 ```
 python -m uiautomator2 init
 ```
 
-This will install [uiautomator-server](https://github.com/openatx/android-uiautomator-server/releases), [atx-agent](https://github.com/openatx/) 
+​	After the installation, there will be an app called `ATX` on your emulator.
 
-  > **The difference between different screenshot methods**
-  >
-  > aScreenCap is much faster than uiautomator2 and ADB. But the CPU usage is high, and it will get errors when running in some emulators, if you get any errors, we don't support it, just use another method.
-  >
-  > uiautomator2 is faster than ADB on Emulators that use VirtualBox kernel (Night God Emulator, Xiaoyao Emulator, lightning Emulator), but slower than ADB on Emulators that use BlueStacks kernel (BlueStacks Emulator, MuMu Emulator).
-  >
-  > ADB has the best compatibility.
-  >
-  > Alas uses ADB screenshots by default, and if aScreenCap is available, it is recommended.
+### Run Alas
 
-  > **The difference between different click methods**
-  >
-  > Uiautomator2 crushes ADB in terms of click speed and gesture operation.
-  >
-  > Minitouch is in almost zero latency, and support all kinds of gesture.
-  >
-  > Alas uses uiautomator2 to click by default, and use minitouch for faster.
+1. Activate virtual environment and execute:
 
-### start up
+```
+python gui.py
+```
 
-- How to create a shortcut to run
+​	Then Alas is available on `http://127.0.0.1:{port}`. Port is default to 22267.
 
-  Right click on `alas_en.pyw` to create a shortcut
+2. Configure Alas, referring to "Start Using Alas" part.
 
-  Right-click the shortcut you just created, click `Properties`, and change the `Target` to
+### Use Alas Desktop App
 
-  ```
-  "<absolute path of your virtual environment>\pythonw.exe" "<absolute path of your Alas installation directory>\alas_en.pyw"
-  ```
+Desktop App cross-platform, can be build in Windows, Mac and Linux.
 
-  Click `OK`
+1. Enter `webapp` directory, install the dependencies.
 
-  Now, you can move this shortcut to any place, such as the desktop
+```
+yarn
+```
 
-  > This startup method is the best, it will not appear as a command line window like using alas.bat, just double-click to run
-  >
-  > But if there is an error during GUI startup, no window will appear, and there will be no error message
+2. Build Desktop App.
 
-- Multi-instance support
+```
+yarn run compile
+```
 
-  Copy alas_en.pyw and rename it. The template.ini settings will be copied the first time it is run. The script will run with the same name ini configuration file.
+​	Then, desktop app will be available in `webapp/dist/{platform}`.
 
-  For example, copy `alas_en.pyw` to `alas2.pyw`, create a shortcut to run, and use `config\alas2.ini`.
+3. Start using it. Create a short cut, referring to "Immigrate from Manual Alas Installation" part.
 
-- Other operating modes (not recommended)
-
-  - Run through the command line. Although Alas uses [Gooey](https://github.com/chriskiehl/Gooey), a library that converts the command line to a GUI, Alas does not have a command line method to run first and then use gooey 
-  - Modify the configuration file `config/alas.ini` and call related functions in `alas.py`
-
-### Check the emulator connection
-
-Follow the instruction "Check the emulator connection" in Easy Install Method
-
-
-
-
-# Getting Started
-
-* When opening the ALAS GUI you will see a number of different functions on the left side. `Setting` and `Reward` are where you can configure how the script runs. In `Setting` you can choose which fleet is the mob fleet or the boss fleet, retirement and enhancing preferences and you even choose what level of ship morale you would like to farm with. In `Reward` you set when the script will collect oil and coins from your canteen and market and mission rewards. You can also tell the script what commissions you would like to run and what tactical training to do. All of the settings here will be used when you select a `function` to farm. Before choosing a `function` to farm, please press `start` to save your `settings`, so if you go to `function` `setting` and modify some things and dont click in `start` nothing there you change will be write on `alas.ini`, and not run ALAS with `alas.ini` opened, this can cause issues when saving changes to the file.
-
- * The current functions are `Daily` where the script will run your daily missions and hard mode maps of your choice. `Main Campaign` where the script will complete story stages. `Event` where it will run event maps. `7-2 Mystery Farming` will run 7-2 to farm for gold. `12-2 and 12-4 Levelling` will run those maps for exp.
-
-* After you have tweaked your settings and saved them, select a function and press start again and the script will run. For example if you select the `event` function, then press start it will farm an event map of your choice.
-
-* Dont use submarines, When switching the submarine zone, the icon in the strategy don't change because a in-game bug, it's not just to checking `do_not_use` in ALAS, dont have any submarine fleet mounted while using the ALAS.
-
-* Do not try any trick to use only 1 Fleet, the logic is hardcoded, to avoid errors use mob fleet and boss fleet
