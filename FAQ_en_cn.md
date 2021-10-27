@@ -7,38 +7,22 @@ Here list some frequently asked questions (FAQ).
 ## Why Alas is not running 为什么Alas不运行
 
 ```
-retire_method = one_click_retire
-retire_amount = retire_all
-enhance_favourite = no
-enable_exception = yes
-scout_hp_weights = 1000,1000,1000
-INFO | <<< SETTINGS SAVED >>>
+INFO | No task pending
+INFO | Wait until 2021-10-27 21:10:54 for task `Commission`
 ```
 
-Please run other funtions.
+Because Alas has finished all the tasks, has nothing to do now, can only wait for commission, research, etc.
 
-The function you are running is the "Setting", is used to save settings. You see this because settings save is succeed. You can choose other functions to run, such as "Main_chapter" and "Event".
-
-请运行其他功能.
-
-你运行的功能是"设置", 是用来保存设置的. 你看见这个是因为设置保存成功了, 你可以运行其他功能比如"主线图"和"活动图".
-
-
-
-## Why Alas get stuck in reward loop 为什么Alas卡在收获里
+因为 Alas 已经完成了所有任务，现在无事可干，只能等待委托科研等结束。
 
 ```
-INFO | Reward loop wait
-INFO | [Reward_loop_wait] 20 min
+CRITICAL | No task waiting or pending
+CRITICAL | Please enable at least one task
 ```
 
-Please check your settings of "stop conditions".
+Just as the log said, you need to enable at least one task before running.
 
-You see this because Alas triggered a stop condition, all task you gave to Alas have finished. Alas go into reward loop to prevent player get nothing for a whole day. If you don't want Alas to stop, don't set any stop conditions.
-
-请检查你的"停止条件"设置.
-
-你看见这个是因为Alas触发了停止条件, 你给Alas的所有任务已经完成. Alas进入收获循环来避免玩家一天什么都没有得到. 如果你不希望Alas停下, 不要设置任何停止条件.
+正如 log 里描述的，你需要开启至少一项任务才能开始运行。
 
 
 
@@ -54,41 +38,23 @@ INFO | [Emotion recovered] 2020-06-26 23:42:00
 
 Because Alas is waiting for mood recovered.
 
-If you think this is not what you expected, please check your setting in "Mood control". If you want to continue even if it's red face, turn off "enable_emotion_reduce" and turn on "ignore_low_emotion_warn". If you changed your fleet by hand, update `EmotionRecord` in `config/alas.ini`.
+If you think this is not what you expected, please check your setting in "Mood control". If you want to continue even if it's red face, turn off "enable_emotion_reduce" and turn on "ignore_low_emotion_warn". If you changed your fleet by hand, update `Emotion Value` in `Emotion Settings`.
 
 因为Alas正在等待心情回复.
 
-如果你认为这不是你希望的, 请检查你的"心情设置". 如果你希望红脸出击, 关掉"启用心情消耗", 并开启"无视红脸出击警告". 如果你手动调整了队伍, 在 `config/alas.ini` 中更新 `EmotionRecord`.
+如果你认为这不是你希望的, 请检查你的"心情设置". 如果你希望红脸出击, 关掉"启用心情消耗", 并开启"无视红脸出击警告". 如果你手动调整了队伍, 在 `心情设置` 中更新 `心情值`.
 
-## How to run Reward + Main module 怎样同时运行主线图出击和收获
+## How to Run Both Reward and Main 怎样同时运行主线图出击和收获
 
 You don't need to do anything, This is automatic.
 
-When you running "Main_chapter", "Event", "Raid", Alas will check reward from time to time according to your settings.
+When you running "Main", "Event", "Raid", Alas will check reward from time to time according to your settings.
 
 你不需要做任何操作, 这是自动的
 
 当你运行"主线图", "活动图", "共斗活动"的时候, Alas会根据设置, 时不时地检查收获.
 
-## How to use only one fleet 怎样只使用一支舰队
 
-```
-WARNING | Mob fleet 1 and boss fleet 1 is the same
-WARNING | They should to be set to different fleets
-```
-
-```
-WARNING | You should use 2 fleets from chapter 7 to 13
-WARNING | Current: mob fleet 1, boss fleet 0
-```
-
-Please use 2 fleets.
-
-Don't try to edit the code to bypass these checks, because logics in every maps are hardcoded in 2 fleets. Use only one fleet will cause error. Using 2 fleets helps reducing the posibility of BOSS fleet get stuck by mob enemies from chapter 7 to chapter 9.
-
-请使用两队.
-
-不要试图修改代码来绕过这些检查, 因为每张地图的逻辑都是按两队写死在代码里的. 只使用一队会导致报错. 在第七章到第九章, 使用两队有助于降低BOSS队被道中怪堵住的概率.
 
 ## Starting from current page is not supported 不支持从当前界面启动
 
