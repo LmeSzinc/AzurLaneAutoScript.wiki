@@ -1,3 +1,11 @@
+> **Asking For Help**
+>
+> If you have any problems during the installation, create a new ISSUE or join Discord ALAS Dev.
+>
+> Notice:
+>
+> - Feel free to join Discord channel, ALAS Dev, but you have to react with TICK in rules channel to unlock all the channels. To avoid bot spam, you need to be a member for at least 5 minutes to speak.
+
 # Easy Install Method
 
 Easy installer is only available for Windows. Mac and Linux need to follow the manual installation tutorial.
