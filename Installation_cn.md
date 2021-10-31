@@ -43,17 +43,28 @@ PypiMirror: 'http://pypi.douban.com/simple/'
 
 ### 自动安装器常见问题
 
-> **我的杀毒软件称 Alas.exe 是病毒**
+> #### 我的杀毒软件称 Alas.exe 是病毒
 >
 > 添加至白名单即可。Alas.exe 是一个由 bat 打包而成的 exe，可能会有杀毒软件误报。如果你不放心，可以使用 `deploy/install/Alas.bat` 替换 `Alas.exe`，它们的功能是一样的。
 
->**我在安装过程中遇到了问题**
+>#### 我在安装过程中遇到了问题
 >
 ><img src="Installation_cn.assets/install_error.png" alt="install_error" height="360" />
 >
 >正如安装器所提示的，你需要检查安装配置文件 `config/deploy.yaml` 是否设置正确，然后重新打开 Alas.exe。对于国内用户而言，通常是由于没有按照 “编辑安装设置” 一节，修改为国内源，而导致的。
 
-> **我的 Alas 启动后是白屏**
+> #### ERROR: Could not finda version that satisfies the requirement XXX
+>
+> #### ERROR: No matching distribution found for XXX
+>
+> 这是因为国内的 pypi 镜像不稳定，你可以尝试重新打开 `Alas.exe`。如果问题未能解决，可以尝试其他国内镜像。
+>
+> - 清华源：`https://pypi.tuna.tsinghua.edu.cn/simple`
+> - 豆瓣源：`https://pypi.douban.com/simple/`
+> - 阿里源：`https://mirrors.aliyun.com/pypi/simple/`
+> - 通过搜索引擎获得更多的国内 pypi 镜像
+
+> #### 我的 Alas 启动后是白屏
 >
 > <img src="Installation_cn.assets/install_white.png" alt="install_white" height="360" />
 >

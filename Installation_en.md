@@ -258,7 +258,7 @@ List of devices attached
 adb server version (36) doesn't match this client (41); killing...
 ```
 
-	4. Install [uiautomator2](https://github.com/openatx/uiautomator2), an auto-testing library. Before installation, open your emulator.
+4. Install [uiautomator2](https://github.com/openatx/uiautomator2), an auto-testing library. Before installation, open your emulator.
 
 ```
 python -m uiautomator2 init
