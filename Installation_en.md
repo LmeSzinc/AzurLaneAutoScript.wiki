@@ -34,17 +34,17 @@ If you encountered any trouble, check your deploy settings and re-open.
 
 ### Frequently Asked Questions (FAQ)
 
-> **My anti-virus software says Alas.exe is a virus**
+> #### My anti-virus software says Alas.exe is a virus
 >
 > Add it to white list. Alas.exe is a bat file converted to exe file, might have false positives on some anti-virus software. If you are still worrying, replace `Alas.exe` with `deploy/install/Alas.bat`, which does the same thing.
 
-> **I have problems during the installation**
+> #### I have problems during the installation
 >
 > <img src="Installation_cn.assets/install_error.png" alt="install_error" height="360" />
 >
 > Just as the installer said, you need to check your settings in  `config/deploy.yaml`  and re-open `Alas.exe`. If you encountered network issues, just re-open to retry.
 
-> **I got a white screen in Alas**
+> #### I got a white screen in Alas
 >
 > <img src="Installation_cn.assets/install_white.png" alt="install_white" height="360" />
 >
