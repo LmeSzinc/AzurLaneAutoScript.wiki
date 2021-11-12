@@ -35,9 +35,9 @@ PypiMirror: 'http://pypi.douban.com/simple/'
 
 双击打开 `Alas.exe`，自动安装程序将完成从拉取项目，安装环境到准备 ADB 的步骤。自动安装通常需要花费 2 - 3 分钟，期间请耐心等待。安装完成后，Alas 桌面端将自动打开。
 
-<img src="Installation_cn.assets/install.png" alt="install" height="360" />
+<img src="/Installation_cn.assets/install.png" alt="install" height="360" />
 
-<img src="Installation_cn.assets/install_finish.png" alt="install_finish" style="zoom: 50%;" />
+<img src="/Installation_cn.assets/install_finish.png" alt="install_finish" style="zoom: 50%;" />
 
 
 
@@ -49,7 +49,7 @@ PypiMirror: 'http://pypi.douban.com/simple/'
 
 >#### 我在安装过程中遇到了问题
 >
-><img src="Installation_cn.assets/install_error.png" alt="install_error" height="360" />
+><img src="/Installation_cn.assets/install_error.png" alt="install_error" height="360" />
 >
 >正如安装器所提示的，你需要检查安装配置文件 `config/deploy.yaml` 是否设置正确，然后重新打开 Alas.exe。对于国内用户而言，通常是由于没有按照 “编辑安装设置” 一节，修改为国内源，而导致的。
 
@@ -66,15 +66,15 @@ PypiMirror: 'http://pypi.douban.com/simple/'
 
 > #### 我的 Alas 启动后是白屏
 >
-> <img src="Installation_cn.assets/install_white.png" alt="install_white" height="360" />
+> <img src="/Installation_cn.assets/install_white.png" alt="install_white" height="360" />
 >
 > 你可以尝试使用 `CTRL+R` 刷新页面。
 >
 > 如果问题仍未解决，使用 `CTRL+SHIFT+I` 打开控制台，再 `CTRL+R` 刷新页面，将 `Network` 和 `Console` 两个标签页截图上报给开发者。
 >
-> <img src="Installation_cn.assets/install_network.png" alt="install_network" height="360" />
+> <img src="/Installation_cn.assets/install_network.png" alt="install_network" height="360" />
 >
-> <img src="Installation_cn.assets/install_console.png" alt="install_console" height="360" />
+> <img src="/Installation_cn.assets/install_console.png" alt="install_console" height="360" />
 
 
 
@@ -100,11 +100,11 @@ taskkill /f /im python.exe
 
 1. 进入你的模拟器的设置，将分辨率设置为 `1280x720` 和 `平板模式` 。
 
-   <img src="Installation_cn.assets/emulator_1.png" alt="emulator_1" height="360" />
+   <img src="/Installation_cn.assets/emulator_1.png" alt="emulator_1" height="360" />
 
 2. 如果你使用的是蓝叠模拟器或雷电模拟器，你还需要在模拟器设置中打开 ADB。
 
-   <img src="Installation_cn.assets/emulator_2.png" alt="emulator_2" height="360" />
+   <img src="/Installation_cn.assets/emulator_2.png" alt="emulator_2" height="360" />
 
 ### 进入 Alas
 
@@ -115,14 +115,14 @@ Alas 启动时，将自动检查更新，你不需要进行其他操作。绝大
 1. 选择你的语言。
 2. 进入你的第一个 Alas 实例。
 
-<img src="Installation_cn.assets/usage_1.png" alt="usage_1" style="zoom:50%;" />
+<img src="/Installation_cn.assets/usage_1.png" alt="usage_1" style="zoom:50%;" />
 
 ### 修改 Alas 设置
 
 1. 在侧边栏中，选择 `Alas设置`。
 2. 根据帮助文本，修改 `模拟器 Serial`，`游戏包名`，`游戏服务器`。
 
-![usage_2](Installation_cn.assets/usage_2.png)
+![usage_2](/Installation_cn.assets/usage_2.png)
 
 ### 启用任务
 
@@ -130,7 +130,7 @@ Alas 启动时，将自动检查更新，你不需要进行其他操作。绝大
 2. 启用这个任务。
 3. 修改下方的任务设置 。
 
-![usage_3](Installation_cn.assets/usage_3.png)
+![usage_3](/Installation_cn.assets/usage_3.png)
 
 ### 开始运行
 
@@ -138,7 +138,7 @@ Alas 启动时，将自动检查更新，你不需要进行其他操作。绝大
 2. 任务队列中会显示所有你开启的任务。
 3. 点击 `开始`，Alas 的任务调度器就会开始运行。
 
-![usage_4](Installation_cn.assets/usage_4.png)
+![usage_4](/Installation_cn.assets/usage_4.png)
 
 
 
@@ -164,7 +164,7 @@ Alas 启动时，将自动检查更新，你不需要进行其他操作。绝大
 
 ## 从网页远程控制 Alas
 
-<img src="Installation_cn.assets/alas_remote.png" alt="alas_remote" height="640" />
+<img src="/Installation_cn.assets/alas_remote.png" alt="alas_remote" height="640" />
 
 Alas 客户端的本质，或者说 Electron 的本质，是 Node.js 服务器 + Chromium 浏览器。因此，你只需要以一下方式中的一种，启动 Alas 的 web server：
 
@@ -244,6 +244,24 @@ pip install -r D:\AzurLaneAutoScript\requirements.txt -i https://pypi.douban.com
 > pip install python_Levenshtein-0.12.0-cp37-cp37m-win_amd64.whl
 > ```
 
+#### Mac版
+
+python 版本必须为 3.7.6，假设你刚才clone的目录为`/Users/你的用户名/Desktop`，（本文默认python3为python3.7, 因为你的mac可能不只有一个python3, 如果执行python3发现版本不为3.7.6时，将命令中python3换为python3.7, pip3换成pip3.7）
+
+```
+先进入文件夹
+cd AzurLaneAutoScript
+
+创建虚拟环境
+python3 -m venv alas_venv
+
+激活虚拟环境
+source alas_venv/bin/activate
+
+安装依赖(清华源)，遇到了 pip 需要更新的问题解决方法同上
+pip3 install -r requirements-in.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+```
+
 ### 准备模拟器
 
 1. 选择一款模拟器，并在上面安装碧蓝航线，模拟器分辨率设置为 `1280x720` 。
@@ -254,9 +272,23 @@ pip install -r D:\AzurLaneAutoScript\requirements.txt -i https://pypi.douban.com
 
    > 如果你使用的是雷电模拟器（LDPlayer）或者蓝叠模拟器（BlueStacks）等，需要在模拟器的设置中启用 ADB。
 
+   > Mac版Mumu的分辨率若设置为1280x720仍不成功需要按照它提示的内容进行等比例缩放
+   >
+   > ​	如：提示为1664x936，则1664/1280 = 1.3，1280/1.3 向上取整为985；720/1.3 向上取整为554，故须设置为985x554
+
 2. 配置 ADB。
 
    在 [这里](https://developer.android.com/studio/releases/platform-tools) 获取最新的 ADB，并把它配置于环境变量中。
+
+   > 由于新版macOS不支持直接将文件放入/usr/bin中，提供两种结局方案：
+   >
+   > ​	1、关闭SIP文件保护系统后再放进去（不推荐，故不进行教学）；
+   >
+   > ​	2、放入任意文件夹然后将该文件夹加入环境变量；
+   >
+   > ​			如：我在`/Users/你的用户名`下创建文件夹`bin`存放adb，则在环境变量文件中添加
+   >
+   > ​					`export PATH=$HOME/bin/:$PATH` 即可，篇幅有限故不做赘述，不明白上网搜索即可
 
 3. 替换模拟器的 ADB。
 
@@ -270,26 +302,81 @@ pip install -r D:\AzurLaneAutoScript\requirements.txt -i https://pypi.douban.com
 adb devices
 ```
 
-​	如果你看到像下面的内容，说明替换成功：
+	如果你看到像下面的内容，说明替换成功：
 
 ```
 List of devices attached
 127.0.0.1:59865 device
 ```
 
-​	如果你看到像这样的内容，说明替换失败，可能是有文件未替换：
+	如果你看到像这样的内容，说明替换失败，可能是有文件未替换：
 
 ```
 adb server version (36) doesn't match this client (41); killing...
 ```
 
-4. 安装 [uiautomator2](https://github.com/openatx/uiautomator2)，这是一个自动化测试的库。在安装前，需要先打开你要使用的模拟器。
+4. Mac替换模拟器的 ADB
+
+   以Mumu模拟器为例，它在Mac中的adb存储路径为
+
+   ```
+   /Applications/NemuPlayer.app/Contents/MacOS/adb
+   ```
+
+   将这个adb用上一步中的`/Users/你的用户名/bin`中的adb替换即可
+
+   替换完成后，关闭你所有的模拟器，再重新打开，执行
+
+   ```
+   adb devices
+   
+   如果你看到像下面的内容，说明替换成功：(内容不一定一样，结构一样即可)
+   
+   List of devices attached
+   emulator-5554	device
+   
+   如果你看到像这样的内容，说明替换失败，可能是有文件未替换：
+   adb server version (36) doesn't match this client (41); killing...
+   ```
+
+5. 安装 [uiautomator2](https://github.com/openatx/uiautomator2)，这是一个自动化测试的库。在安装前，需要先打开你要使用的模拟器。
 
 ```
 python -m uiautomator2 init
 ```
 
-​	安装完成后，你会在模拟器中看到一个小黄车图标的应用，名为 `ATX`。
+	安装完成后，你会在模拟器中看到一个小黄车图标的应用，名为 `ATX`。
+
+### 运行Alas前Mac还需要额外做的一步（如果你的adb是关闭SIP文件保护系统放进去的话则不需要执行）
+
+打开`AzurLaneAutoScript`目录下的`module/device/connection.py`，先进行备份
+
+然后
+
+```
+在第13行：
+adb_binary_list = [
+        r'.\adb\adb.exe',
+        r'.\toolkit\Lib\site-packages\adbutils\binaries\adb.exe',
+        r'.\python\Lib\site-packages\adbutils\binaries\adb.exe',
+        '/usr/bin/adb'
+    ]
+添加你在上面步骤里面添加的adb目录，如
+adb_binary_list = [
+        r'.\adb\adb.exe',
+        r'.\toolkit\Lib\site-packages\adbutils\binaries\adb.exe',
+        r'.\python\Lib\site-packages\adbutils\binaries\adb.exe',
+        '/usr/bin/adb',
+        '/Users/你的用户名/bin/adb',
+    ]
+    
+第142行：
+if self.adb_binary == '/usr/bin/adb':
+改成：
+if self.adb_binary == '/usr/bin/adb' or self.adb_binary == '/Users/你的用户名/bin/adb':
+```
+
+保存文件即可
 
 ### 运行 Alas
 
@@ -299,7 +386,7 @@ python -m uiautomator2 init
 python gui.py
 ```
 
-​	然后你就可以在 `http://127.0.0.1:{port}` 访问 Alas，port 默认是 22267。
+	然后你就可以在 `http://127.0.0.1:{port}` 访问 Alas，port 默认是 22267。
 
 2. 参照 “开始使用 Alas” 一节，进行设置。
 
@@ -319,7 +406,8 @@ yarn
 yarn run compile
 ```
 
-​	然后你可以在 `webapp/dist/{platform}` 下找到打包好的客户端
+	然后你可以在 `webapp/dist/{platform}` 下找到打包好的客户端
 
 3. 参照 “从手动安装的 Alas 迁移” 一节，创建快捷方式，开始使用。
+
 
