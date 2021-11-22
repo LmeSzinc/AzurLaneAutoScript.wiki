@@ -288,7 +288,7 @@ pip3 install -r requirements-in.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
    >
    > ​			如：我在`/Users/你的用户名`下创建文件夹`bin`存放adb，则在环境变量文件中添加
    >
-   > ​					`export PATH=$HOME/bin/:$PATH` 即可，篇幅有限故不做赘述，不明白上网搜索即可
+   > ​					`PATH=$HOME/bin/:$PATH` 即可，篇幅有限故不做赘述，不明白上网搜索即可
 
 3. 替换模拟器的 ADB。
 
