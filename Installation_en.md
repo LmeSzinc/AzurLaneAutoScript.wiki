@@ -128,9 +128,6 @@ Before re-installation, find deploy settings `config/deploy.yaml` and user setti
 
 Copy them to the `config` folder of new installer, and install as usual.
 
-## Install in Linux with Docker
-
-[See full article](installation_en_docker.md)
 
 ## Immigrate from Manual Alas Installation
 
@@ -159,7 +156,9 @@ If you have a static public IP, you can access Alas on `http://{ip}:{port}` from
 
 Notice: It's dangerous to expose Alas to the public network. Everyone is able to stop your Alas or edit your settings. What's worse, Alas can't defend injects and attacks.
 
+## Install in Linux with Docker
 
+[See full article](installation_en_docker.md)
 
 ## Manual Installation Tutorial
 
