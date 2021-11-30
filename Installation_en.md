@@ -158,7 +158,7 @@ Notice: It's dangerous to expose Alas to the public network. Everyone is able to
 
 ## Install in Linux with Docker
 
-[See full article](installation_en_docker.md)
+[See full article](Installation_en_docker.md)
 
 ## Manual Installation Tutorial
 
