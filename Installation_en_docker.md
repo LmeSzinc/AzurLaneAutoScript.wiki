@@ -25,21 +25,21 @@ feature parity, as this would require a larger codebase for a close-to-zero user
 
     * Install Android Studio (through your distribution's package manager)
     * After the first launch and setup, select the "SDK Manager"
-    ![](installation_en_docker.assets/avd01.png)
+    ![](Installation_en_docker.assets/avd01.png)
     * Now, to download an emulator for Android 11, you have to select "Show Package Details", and then select the "System Image Atom_64", "Google APIs Atom_64" and "Google Play Atom_64" packages, as shown in the image. Only Android >= 11 supports ARM translation layer ([source](https://android-developers.googleblog.com/2020/03/run-arm-apps-on-android-emulator.html)), and Android 12 was recently released (may have bugs). Coming from the future, feel free to experiment with newer Android versions.
-    ![](installation_en_docker.assets/avd02.png)
+    ![](Installation_en_docker.assets/avd02.png)
     * After that installation is done, go back to the AVD manager
-    ![](installation_en_docker.assets/avd03.png)
+    ![](Installation_en_docker.assets/avd03.png)
     * Start creating a new  Virtual Device, first by creating a Hardware Profile with `1280x720` screen resolution and enough RAM.
-    ![](installation_en_docker.assets/avd04.png)
+    ![](Installation_en_docker.assets/avd04.png)
     * In the next section, select the system image that we downloaded earlier, under the tab `x86 Images`. Make sure to pick the one with "Google APIs'.
-    ![](installation_en_docker.assets/avd05.png)
+    ![](Installation_en_docker.assets/avd05.png)
     * In the last configuration panel, make sure to enable enough storage to install Azur Lane, select the RAM and CPU cores and the device orientation to landscape.
-    ![](installation_en_docker.assets/avd06.png)
+    ![](Installation_en_docker.assets/avd06.png)
     * Finally, before launching the emulator, we have to enable the Play Store to install the game. Edit the file under `/home/<your user>/.android/avd/<AVD name>.avd/config.ini` and change the values:
       - `PlayStore.enable=false` > `PlayStore.enable=true`
       - `image.sysdir.1=system-images/android-<your version>/google_apis/x86_64/` > `image.sysdir.1=system-images/android-<your version>/google_apis_playstore/x86/`
-    ![](installation_en_docker.assets/avd07.png)
+    ![](Installation_en_docker.assets/avd07.png)
     * Close Android Studio, start it again and launch your emulator.
     * To know the emulator name for alas, type in a terminal `adb devices`, and the name show pup up in the list.
 
