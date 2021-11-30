@@ -128,7 +128,9 @@ Before re-installation, find deploy settings `config/deploy.yaml` and user setti
 
 Copy them to the `config` folder of new installer, and install as usual.
 
+## Install in Linux with Docker
 
+[See full article](installation_en_docker.md)
 
 ## Immigrate from Manual Alas Installation
 
