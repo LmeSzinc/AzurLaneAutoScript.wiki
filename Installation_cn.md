@@ -5,7 +5,7 @@
 > 注意（加群潜规则，雾）：
 >
 > - Discord server 可随意加入，但需要确认 Rules 频道中的规则才能解锁所有频道，且需要成为成员至少 5 分钟才能发言（为了防止 bot spam）。
-> - 加入 QQ 群需要提供你的 Github 用户名，且该帐号不能是一周内注册的（为了防止奇怪的人加群，以及防止群太水）。如果你确实没有 Github 帐号，或者不希望 Github 帐号与 QQ 号有所关联，在加群问题中填入任意有意义的内容即可，~~总之别填无~~。
+> - 加入 QQ 群需要提供你的 Github 用户名，且该帐号不能是一周内注册的（为了防止奇怪的人加群，以及防止群太水）。如果你确实没有 Github 帐号，或者不希望 Github 帐号与 QQ 号有所关联，在加群问题中填入任意有意义的内容即可，~~总之别填无~~。另外 QQ 号需要至少 16 级（有一个太阳，使用大约 1 年），因为低等级 QQ 号成分复杂。
 
 # 自动安装教程
 
@@ -28,7 +28,7 @@ Repository: 'https://gitee.com/LmeSzinc/AzurLaneAutoScript'
 ```
 
 ```
-PypiMirror: 'http://pypi.douban.com/simple/'
+PypiMirror: 'https://pypi.tuna.tsinghua.edu.cn/simple'
 ```
 
 ### 使用启动器
@@ -409,5 +409,4 @@ yarn run compile
 	然后你可以在 `webapp/dist/{platform}` 下找到打包好的客户端
 
 3. 参照 “从手动安装的 Alas 迁移” 一节，创建快捷方式，开始使用。
-
 
