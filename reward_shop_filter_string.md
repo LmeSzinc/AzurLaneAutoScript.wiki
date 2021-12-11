@@ -26,7 +26,7 @@
 | Retrofit   | Retrofit Blueprints | 改造图纸 |
 | PRBP       | PRY Research Blueprints | 金科研图纸 |
 | Cat        | Cat Boxes           | 喵箱     |
-| Chips      | Cognitive Chips     | 心智单元 | 
+| Chip       | Cognitive Chips     | 心智单元 | 
 
 ### Medal shop 兑换商店
 
@@ -159,7 +159,7 @@ Cubic > BookRedT3 > BookYellowT3 > FoodT6 > FoodT5 > PlateGeneralT3
 ### Guild shop 舰队商店
 
 ```
-PlateT4 > BookT3 > PRBP > CatT3 > Chips > Retrofit > FoodT6 > FoodT5 > CatT2 > BoxT4
+PlateT4 > BookT3 > PRBP > CatT3 > Chip > Retrofit > FoodT6 > FoodT5 > CatT2 > BoxT4
 ```
 
 ### Medal shop 兑换商店
