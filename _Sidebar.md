@@ -22,7 +22,7 @@
 * [3.2. Decorators](3.2.-Decorators)
 * [3.3. Log](3.3.-Log)
 * [3.4. Exception](3.4.-Exception)
-* [4.1. Detection objects](4.1.-Detection objects)
+* [4.1. Detection objects](4.1.-Detection-objects)
 * [4.2. UI control](4.2.-UI-control)
 * [4.3. OCR](4.3.-OCR)
 * [5.1. Local Map](5.1.-Local-Map)
