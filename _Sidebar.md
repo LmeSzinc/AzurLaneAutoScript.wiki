@@ -11,13 +11,23 @@
 
 **Development**
 
-* [Development [CN]](development)
 * [Perspective [CN]](perspective)
-* [Development [EN]](development_en)
 * [Perspective [EN]](perspective_en)
 * [Debug perspective [EN]](debug_perspective_en)
 * [Item Statistics [EN]](item_statistics_en)
-* [Future plans [EN]](future_plan)
+* [1. Start](1.-Start)
+* [2.1. Debugging](2.1.-Debugging)
+* [2.2. Multi-server support](2.2.-Multi-server-support)
+* [3.1. Utils](3.1.-Utils)
+* [3.2. Decorators](3.2.-Decorators)
+* [3.3. Log](3.3.-Log)
+* [3.4. Exception](3.4.-Exception)
+* [4.1. Detection objects](4.1.-Detection objects)
+* [4.2. UI control](4.2.-UI-control)
+* [4.3. OCR](4.3.-OCR)
+* [5.1. Local Map](5.1.-Local-Map)
+* [5.2. Create globe Map](5.2.-Create-globe-Map)
+* [5.3. Globe Map](5.3.-Globe-Map)
 
 **MISC**
 
