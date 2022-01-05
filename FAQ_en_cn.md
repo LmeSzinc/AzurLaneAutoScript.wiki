@@ -100,3 +100,7 @@ Different version of ADB will kill each other when starting. Chinese emulators (
   如果你使用傻瓜式安装包安装的Alas, 找到位于 `<你的Alas安装目录>\toolkit\Lib\site-packages\adbutils\binaries` 下的ADB. 如果你使用的高级方法安装的Alas, 找到位于环境变量中的ADB, 把它替换为你自己的.
 
   以夜神模拟器为例, 夜神模拟器安装目录下有两个ADB,  `adb.exe` 和 `nox_adb.exe` 备份它们并删除. 复制两份 `adb.exe` 到夜神模拟器安装目录, 重命名为 `adb.exe` 和 `nox_adb.exe`.
+
+
+## How to use Alas to control your phone 如何用Alas控制手机
+[see this document](https://mjjeduhk-my.sharepoint.com/:w:/g/personal/945444204_mjj_edu_hk/EUSaQz8IxBxClREgUrPl59sBvs2NYYaLqy1Ej4ci0xwJgw?e=1iM38j)
