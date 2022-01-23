@@ -12,33 +12,33 @@
 | Book       | Skill Books         | 舰艇教材 |
 | Food       | Foods               | 后宅食物 |
 | Plate      | Plates              | 强化部件 |
-| Cubic      | Cubic               | 魔方     |
+| Cube       | Cube                | 魔方     |
 | Drill      | Drill               | 快速完成工具 |
 
 ### Guild shop 舰队商店
 
-| Expression | Description         | 描述     |
-| ---------- | ------------------- | ------- |
-| Box        | Equipment Boxes     | 装备箱   |
-| Book       | Skill Books         | 舰艇教材 |
-| Food       | Foods               | 后宅食物 |
-| Plate      | Plates              | 强化部件 |
-| Retrofit   | Retrofit Blueprints | 改造图纸 |
-| PRBP       | PRY Research Blueprints | 金科研图纸 |
-| Cat        | Cat Boxes           | 喵箱     |
-| Chip       | Cognitive Chips     | 心智单元 | 
+| Expression | Description             | 描述     |
+| ---------- | ----------------------- | -------- |
+| Box        | Equipment Boxes         | 装备箱    |
+| Book       | Skill Books             | 舰艇教材  |
+| Food       | Foods                   | 后宅食物  |
+| Plate      | Plates                  | 强化部件  |
+| Retrofit   | Retrofit Blueprints     | 改造图纸  |
+| PR         | PRY Research Blueprints | 金科研图纸 |
+| Cat        | Cat Boxes               | 喵箱      |
+| Chip       | Cognitive Chips         | 心智单元  | 
 
 ### Medal shop 兑换商店
 
-| Expression | Description         | 描述     |
-| ---------- | ------------------- | ------- |
-| Book       | Skill Books         | 舰艇教材 |
-| Food       | Foods               | 后宅食物 |
-| Plate      | Plates              | 强化部件 |
-| Retrofit   | Retrofit Blueprints | 改造图纸 |
-| PRBP       | PRY Research Blueprints | 金科研图纸 |
-| DRBP       | DR Research Blueprints | 彩科研图纸 |
-| Bulin      | Bulin               | 布里     |
+| Expression | Description             | 描述     |
+| ---------- | ----------------------- | ------- |
+| Book       | Skill Books             | 舰艇教材 |
+| Food       | Foods                   | 后宅食物 |
+| Plate      | Plates                  | 强化部件 |
+| Retrofit   | Retrofit Blueprints     | 改造图纸 |
+| PR         | PRY Research Blueprints | 金科研图纸 |
+| DR         | DR Research Blueprints  | 彩科研图纸 |
+| Bulin      | Bulin                   | 布里     |
 
 ### Merit shop 军需商店
 
@@ -46,10 +46,15 @@
 | ---------- | ------------------- | ------- |
 | Box        | Equipment Boxes     | 装备箱   |
 | Bulin      | Bulin               | 布里     |
-| Cubic      | Cubic               | 魔方     |
+| Cube       | Cube                | 魔方     |
 
+### Core shop
+| Expression | Description         | 描述     |
+| ---------- | ------------------- | ------- |
+| Chip       | Equipment Boxes     | TBD   |
+| Array      | Bulin               | TBD    |
 
-## Select type/tire
+## Select type/tier
 
 ### Types 种类
 
@@ -87,7 +92,7 @@
 
 ### Tires
 
-Add `T[Tire]` after items can specify its tire.  
+Add `T[Tier]` after items can specify its tire.  
 在商品后添加 `T[Tire]` 可以指定稀有度。
 
 | Item       | Available tires 可用的稀有度         | Examples 示例                   |
@@ -109,32 +114,33 @@ Add `T[Tire]` after items can specify its tire.
 
 | Expression       | Description               | 描述       |
 | ---------------- | ------------------------- | ---------- |
-| `PRBP`           | PR blueprint              | 金定向蓝图 |
-| `DRBP`           | DR blueprint              | 彩定向蓝图 |
-| `PR1BP`          | series 1 PRY blueprint    | 一期金定向蓝图 |
-| `PR2BP`          | series 2 PRY blueprint    | 二期金定向蓝图 |
-| `PR3BP`          | series 3 PRY blueprint    | 三期金定向蓝图 |
-| `DR1BP`          | series 1 DR blueprint     | 一期彩定向蓝图 |
-| `DR2BP`          | series 2 DR blueprint     | 二期彩定向蓝图 |
-| `DR3BP`          | series 3 DR blueprint     | 三期彩定向蓝图 |
-| `PRNeptuneBP`    | Neptune                   | 海王星     |
-| `PRMonarchBP`    | Monarch                   | 君主       |
-| `PRIbukiBP`      | Ibuki                     | 伊吹       |
-| `PRIzumoBP`      | Izumo                     | 出云       |
-| `PRRoonBP`       | Roon                      | 罗恩       |
-| `PRSaintLouisBP` | Saint Louis               | 路易九世   |
-| `PRSeattleBP`    | Seattle                   | 西雅图     |
-| `PRGeorgiaBP`    | Georgia                   | 佐治亚     |
-| `PRKitakazeBP`   | Kitakaze                  | 北风       |
-| `DRAzumaBP`      | Azuma                     | 吾妻       |
-| `DRFriedrichBP`  | Friedrich der Große       | 腓特烈大帝 |
-| `PRGascogneBP`   | Gascogne                  | 加斯科涅   |
-| `PRChampagneBP`  | Champagne                 | 香槟       |
-| `PRCheshireBP`   | Cheshire                  | 柴郡       |
-| `DRDrakeBP`      | Drake                     | 德雷克     |
-| `PRMainzBP`      | Mainz                     | 美因茨     |
-| `PROdinBP`       | Odin                      | 奥丁       |
+| `PR`             | PR blueprint              | 金定向蓝图 |
+| `DR`             | DR blueprint              | 彩定向蓝图 |
+| `PRS1`           | series 1 PRY blueprint    | 一期金定向蓝图 |
+| `PRS2`           | series 2 PRY blueprint    | 二期金定向蓝图 |
+| `PRS3`           | series 3 PRY blueprint    | 三期金定向蓝图 |
+| `DRS1`           | series 1 DR blueprint     | 一期彩定向蓝图 |
+| `DRS2`           | series 2 DR blueprint     | 二期彩定向蓝图 |
+| `DRS3`           | series 3 DR blueprint     | 三期彩定向蓝图 |
+| `PRNeptuneS1`    | Neptune                   | 海王星     |
+| `PRMonarchS1`    | Monarch                   | 君主       |
+| `PRIbukiS1`      | Ibuki                     | 伊吹       |
+| `PRIzumoS1`      | Izumo                     | 出云       |
+| `PRRoonS1`       | Roon                      | 罗恩       |
+| `PRSaintLouisS1` | Saint Louis               | 路易九世   |
+| `PRSeattleS2`    | Seattle                   | 西雅图     |
+| `PRGeorgiaS2`    | Georgia                   | 佐治亚     |
+| `PRKitakazeS2`   | Kitakaze                  | 北风       |
+| `DRAzumaS2`      | Azuma                     | 吾妻       |
+| `DRFriedrichS2`  | Friedrich der Große       | 腓特烈大帝 |
+| `PRGascogneS2`   | Gascogne                  | 加斯科涅   |
+| `PRChampagneS3`  | Champagne                 | 香槟       |
+| `PRCheshireS3`   | Cheshire                  | 柴郡       |
+| `DRDrakeS3`      | Drake                     | 德雷克     |
+| `PRMainzS3`      | Mainz                     | 美因茨     |
+| `PROdinS3`       | Odin                      | 奥丁       |
 
+Can omit the `S#` notation for named blueprints `PRNeptuneS1 == PRNeptune`
 
 ## Create filter string 创建过滤字符串
 
@@ -142,7 +148,7 @@ Connect items with greater than symbol `>` , such as
 用大于号 `>` 连接商品, 比如
 
 ```
-Cubic > PlateGeneralT3 > PlateT3 > FoodT6 > Food > BoxT3
+Cube > PlateGeneralT3 > PlateT3 > FoodT6 > Food > BoxT3
 ```
 
 Alas 会从左到右地选择商品进行购买。如果没有商品符合要求，什么都不做。
@@ -153,7 +159,7 @@ Alas will select items from the left to the right. If no items matched, alas wil
 ### General shop 军火商
 
 ```
-Cubic > BookRedT3 > BookYellowT3 > FoodT6 > FoodT5 > PlateGeneralT3
+Cube > BookRedT3 > BookYellowT3 > FoodT6 > FoodT5 > PlateGeneralT3
 ```
 
 ### Guild shop 舰队商店
@@ -171,5 +177,11 @@ DRBP > PRBP > BookRed > BookYellow > Bulin > RetrofitT3 > PlateGeneralT3 > Food
 ### Merit shop 军需商店
 
 ```
-Cubic > Bulin > BoxT3
+Cube > Bulin > BoxT3
+```
+
+### Core shop
+
+```
+Chip > Array
 ```
