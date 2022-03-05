@@ -28,6 +28,7 @@
 * [5.1. Local Map](5.1.-Local-Map)
 * [5.2. Create globe Map](5.2.-Create-globe-Map)
 * [5.3. Globe Map](5.3.-Globe-Map)
+* [6.1. GUI Option](6.1.-GUI-Option)
 
 **MISC**
 
