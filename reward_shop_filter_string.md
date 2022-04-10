@@ -51,7 +51,7 @@
 ### Core shop
 | Expression | Description         | 描述     |
 | ---------- | ------------------- | ------- |
-| Chip       | Cognitive Chips Ⅰ  |心智单元Ⅰ|
+| Chip       | Cognitive Chips Ⅰ  |心智单元  |
 | Array      | Cognitive Chips Ⅱ  |心智单元Ⅱ|
 
 ## Select type/tier
