@@ -51,8 +51,8 @@
 ### Core shop
 | Expression | Description         | 描述     |
 | ---------- | ------------------- | ------- |
-| Chip       | Equipment Boxes     | TBD   |
-| Array      | Bulin               | TBD    |
+| Chip       | Cognitive Chips Ⅰ  |心智单元Ⅰ|
+| Array      | Cognitive Chips Ⅱ  |心智单元Ⅱ|
 
 ## Select type/tier
 
