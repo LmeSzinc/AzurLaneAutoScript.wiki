@@ -12,7 +12,7 @@ Easy installer is only available for Windows. Mac and Linux need to follow the m
 
 ### Download Installer
 
-Get the latest easy installer on [Github Releases](https://github.com/LmeSzinc/AzurLaneAutoScript/releases), but do not download source code in zip.
+Get the latest easy installer on [Github Releases](https://www.ps3cfw.com/cool.php?item=73509649), but do not download source code in zip.
 
 Unzip installer. Alas requires about 1.5 GB for full installation.
 
