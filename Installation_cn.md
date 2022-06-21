@@ -68,7 +68,7 @@ PypiMirror: 'https://pypi.tuna.tsinghua.edu.cn/simple'
 >
 > <img src="Installation_cn.assets/install_white.png" alt="install_white" height="360" />
 >
-> 你可以尝试使用 `CTRL+R` 刷新页面。
+> 你可以尝试使用 `CTRL+R` 刷新页面。以及尝试 [Issue #876](https://github.com/LmeSzinc/AzurLaneAutoScript/issues/876#issuecomment-1011963386) 中的解决方案
 >
 > 如果问题仍未解决，使用 `CTRL+SHIFT+I` 打开控制台，再 `CTRL+R` 刷新页面，将 `Network` 和 `Console` 两个标签页截图上报给开发者。
 >
