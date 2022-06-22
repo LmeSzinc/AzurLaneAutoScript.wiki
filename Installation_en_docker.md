@@ -1,4 +1,4 @@
-# (EXPERIMENTAL/UNSUPPORTED) Installation instructions for Linux w/ Docker
+# Installation instructions for Linux w/ Docker
 
 Because installing a specific version of python in Linux can be tricky, and
 conda can pollute your environment, this method uses Docker to build a container
@@ -10,7 +10,7 @@ platforms, although your mileage may vary (see Detailed usage).
 ## Disclaimer
 
 This method doesn't provide a one-click solution as the EasyInstaller with 1:1
-feature parity, as this would require a larger codebase for a close-to-zero userbase. If you encounter any problems, file a GitHub issue and ping me @viperML
+feature parity, as this would require a larger codebase for a close-to-zero userbase. If you encounter any problems, file a GitHub issue and ping @viperML or @n0k0m3
 
 
 
@@ -41,6 +41,8 @@ feature parity, as this would require a larger codebase for a close-to-zero user
       - `image.sysdir.1=system-images/android-<your version>/google_apis/x86_64/` > `image.sysdir.1=system-images/android-<your version>/google_apis_playstore/x86/`
     ![](Installation_en_docker.assets/avd07.png)
     * Close Android Studio, start it again and launch your emulator.
+    * (VERY IMPORTANT) AVD will lock adb auth to the first adb instance connected. To avoid this, go to emulator's Extended Control (3 dots) -> Settings -> (Turn off) Use detected ADB location and leave the field empty
+    * To enable emulator's developer option when `Build Number` is disabled, enter `adb shell` and use `settings put global development_settings_enabled 1`
     * To know the emulator name for alas, type in a terminal `adb devices`, and the name show pup up in the list.
 
     </details>
@@ -48,6 +50,8 @@ feature parity, as this would require a larger codebase for a close-to-zero user
   - [Genymotion](https://www.genymotion.com/)
 
 - [Docker](https://docs.docker.com/engine/install/). You also have to be able to run docker without sudo, by being part of the `docker` group (see [Docker postinstall](https://docs.docker.com/engine/install/linux-postinstall/)).
+
+- Docker Compose
 
 - Git
 
@@ -57,41 +61,38 @@ feature parity, as this would require a larger codebase for a close-to-zero user
 
 First, clone this repository into any folder (e.g. at your home directory):
 
-```
-~ $ git clone https://github.com/LmeSzinc/AzurLaneAutoScript
-~ $ cd AzurLaneAutoScript
-~/AzurLaneAutoScript $
+```sh
+git clone https://github.com/LmeSzinc/AzurLaneAutoScript
+cd AzurLaneAutoScript
 ```
 
-Along the Dockerfile, an initscript is provided to help build and launching the container. To run it:
+Refer to `config/deploy.template-docker.yaml` to update `config/deploy.yaml`. Then run the following command
 
-```
-~/AzurLaneAutoScript $ bash dev_tools/Docker-run.sh
+```sh
+docker compose up
 ```
 
 Shortly after, you should see the IP address to access the GUI in your web browser. Continue to the [standard installation guide](./Installation_en.md#enter-alas).
 
 
-
 ## Detailed usage
 
-The Dockerfile included in `dev_tools` pulls a base image with conda, and installs the required dependencies into the image. Then, the ALAS folder is mounted into the container and the python entrypoint is run inside.
+The Dockerfile included in `deploy/docker` pulls a base image with `mamba` (`conda` alternative), and installs the required dependencies into the image. Then, the ALAS folder is mounted into the container and the python entrypoint is run inside.
 
-To manually perform these operations, you can use:
+> The `network_mode: host` flag in `docker-compose.yml` is important, it allows the bundled ADB in the container can access the emulator directly. Otherwise you would have to manually set up the port forwarding. It is also important to kill any adb servers running on the host machine (`adb kill-server`)
 
+Equivalent `docker run` command:
+```sh
+docker build -t alas -f deploy/docker/Dockerfile deploy/docker
+docker run --net=host -it -v '.:/app/AzurLaneAutoScript:rw' -v '/etc/localtime:/etc/localtime:ro' --name alas alas
 ```
-~/AzurLaneAutoScript $ docker build -t azurlaneautoscrit -f dev_tools/Dockerfile .
-~/AzurLaneAutoScript $ docker run --net=host -it --volume=.:/app/AzurLaneAutoScript:rw --name azurlaneautoscript azurlaneautoscript
-```
-
-> The `--net=host` flag is important, it allows the bundled ADB in the container can access the emulator directly. Otherwise you would have to manually set up the port forwarding. It is also important to kill any adb servers running on the host machine (`adb kill-server`)
 
 
 ## Uninstall
 
-```
-$ docker rm azurlaneautoscript
-$ docker rmi azurlaneautoscript
+```sh
+$ docker rm alas
+$ docker rmi alas
 ```
 
 And remove the `AzurLaneAutoScript` folder.
