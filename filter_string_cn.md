@@ -64,6 +64,7 @@ Neptune|Monarch|Ibuki|Izumo|Roon|SaintLouis
 |Seattle|Georgia|Kitakaze|Azuma|Friedrich
 |Gascogne|Champagne|Cheshire|Drake|Mainz|Odin
 |Anchorage|Hakuryu|Agir|August|MarcoPolo
+|Plymouth|Rupprecht|Harbin|Chkalov|Brest
 ```
 
 ### Duration

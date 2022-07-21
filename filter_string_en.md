@@ -47,6 +47,11 @@ This doc will show how to write "filter string" to choose research projects.
 | Agir       | Ägir                           | 埃吉尔     |
 | August     | August von Parseval            | 奥古斯特·冯·帕塞瓦尔 |
 | Marcopolo  | Marco Polo                     | 马可·波罗  |
+| Plymouth | Plymouth | 普利茅斯 |
+| Rupprecht | Prinz Rupprecht | 鲁普雷希特亲王 |
+| Harbin | Harbin | 滨江 |
+| Chkalov | Chkalov | 契卡洛夫 |
+| Brest | Brest | 布雷斯特 |
 
 ## Select research duration
 

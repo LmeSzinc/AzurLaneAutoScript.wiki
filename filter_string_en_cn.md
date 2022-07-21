@@ -14,35 +14,40 @@ This doc will show how to write "filter string" to choose research projects.
 
 ## Select project type 选择科研类型
 
-| Expression | Description                    | 描述       |
-| ---------- | ------------------------------ | ---------- |
-| B          | clear main chapter             | 打主线图   |
-| C          | free research project          | 白嫖科研   |
-| D          | face research                  | 定向科研   |
-| E          | disassemble gear               | 装备分解   |
-| G          | coins research                 | 金币科研   |
-| H          | cube research                  | 魔方科研   |
-| Q          | plate research                 | 部件分解   |
-| T          | commission research            | 委托科研   |
-| DR         | Azuma + Friedrich + Drake face | 彩科研定向 |
-| PRY        | other ships face               | 其余定向   |
-| Neptune    | Neptune                        | 海王星     |
-| Monarch    | Monarch                        | 君主       |
-| Ibuki      | Ibuki                          | 伊吹       |
-| Izumo      | Izumo                          | 出云       |
-| Roon       | Roon                           | 罗恩       |
-| SaintLouis | Saint Louis                    | 路易九世   |
-| Seattle    | Seattle                        | 西雅图     |
-| Georgia    | Georgia                        | 佐治亚     |
-| Kitakaze   | Kitakaze                       | 北风       |
-| Azuma      | Azuma                          | 吾妻       |
-| Friedrich  | Friedrich der Große            | 腓特烈大帝 |
-| Gascogne   | Gascogne                       | 加斯科涅   |
-| Champagne  | Champagne                      | 香槟       |
-| Cheshire   | Cheshire                       | 柴郡       |
-| Drake      | Drake                          | 德雷克     |
-| Mainz      | Mainz                          | 美因茨     |
-| Odin       | Odin                           | 奥丁       |
+| Expression | Description                    | 描述           |
+| ---------- | ------------------------------ | -------------- |
+| B          | clear main chapter             | 打主线图       |
+| C          | free research project          | 白嫖科研       |
+| D          | face research                  | 定向科研       |
+| E          | disassemble gear               | 装备分解       |
+| G          | coins research                 | 金币科研       |
+| H          | cube research                  | 魔方科研       |
+| Q          | plate research                 | 部件分解       |
+| T          | commission research            | 委托科研       |
+| DR         | Azuma + Friedrich + Drake face | 彩科研定向     |
+| PRY        | other ships face               | 其余定向       |
+| Neptune    | Neptune                        | 海王星         |
+| Monarch    | Monarch                        | 君主           |
+| Ibuki      | Ibuki                          | 伊吹           |
+| Izumo      | Izumo                          | 出云           |
+| Roon       | Roon                           | 罗恩           |
+| SaintLouis | Saint Louis                    | 路易九世       |
+| Seattle    | Seattle                        | 西雅图         |
+| Georgia    | Georgia                        | 佐治亚         |
+| Kitakaze   | Kitakaze                       | 北风           |
+| Azuma      | Azuma                          | 吾妻           |
+| Friedrich  | Friedrich der Große            | 腓特烈大帝     |
+| Gascogne   | Gascogne                       | 加斯科涅       |
+| Champagne  | Champagne                      | 香槟           |
+| Cheshire   | Cheshire                       | 柴郡           |
+| Drake      | Drake                          | 德雷克         |
+| Mainz      | Mainz                          | 美因茨         |
+| Odin       | Odin                           | 奥丁           |
+| Plymouth   | Plymouth                       | 普利茅斯       |
+| Rupprecht  | Prinz Rupprecht                | 鲁普雷希特亲王 |
+| Harbin     | Harbin                         | 滨江           |
+| Chkalov    | Chkalov                        | 契卡洛夫       |
+| Brest      | Brest                          | 布雷斯特       |
 
 ## Select research duration 选择科研耗时
 
