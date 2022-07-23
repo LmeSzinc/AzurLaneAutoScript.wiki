@@ -6,7 +6,7 @@
 
     ```shell
     git clone url -b dev
-    `` `
+    ```
 
 4. read the [Alas development documentation](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/1.-Start)
 5. Here's your chance to become an honorable Alas contributor!
