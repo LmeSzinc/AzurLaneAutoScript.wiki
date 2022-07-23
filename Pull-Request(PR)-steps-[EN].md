@@ -8,7 +8,7 @@
     git clone url -b dev
     ```
 
-4. read the [Alas development documentation](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/1.-Start)
+4. Read the [Alas development documentation](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/1.-Start)
 5. Here's your chance to become an honorable Alas contributor!
 6. During development, it is recommended to submit `commit` after completing all functions/tasks, and don't forget to write `message` in the following `uniform format`
 
@@ -35,13 +35,13 @@
 
 
 9.  When there are changes to the original Alas repository (made by someone else), you need to fetch and merge changes to your onw repository first
-    1. add upstream of the original Alas repository
+    1. Add upstream of the original Alas repository
 
         ```shell
         git remote add upstream https://github.com/LmeSzinc/AzurLaneAutoScript.git
         ```
 
-    2. fetch updates from the original Alas repository
+    2. Fetch updates from the original Alas repository
 
         ```shell
         git fetch upstream
@@ -53,7 +53,7 @@
         git merge upstream/dev
         ```
 
-    4. handle branch conflicts
+    4. Handle branch conflicts
 
 
     5. Repeat the actions in steps 5, 6, 7, and 8
