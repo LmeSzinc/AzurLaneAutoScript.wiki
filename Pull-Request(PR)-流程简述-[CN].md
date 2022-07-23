@@ -1,4 +1,4 @@
-# Pull Request(PR) 流程简述 [CN]
+# Github Pull Request 流程
 
 1. 如果很久以前 fork 过，先在自己仓库的 `Settings` 里，翻到最下面，删除
 2. 打开 [Alas 主仓库](https://github.com/LmeSzinc/AzurLaneAutoScript.git)，点击右上角的 `Fork`，然后点击下面绿色的 `Create fork`
