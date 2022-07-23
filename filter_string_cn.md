@@ -38,7 +38,7 @@
 科研期数
 
 ```
-S[1234]
+S[12345]
 ```
 
 ### Genre
@@ -47,9 +47,16 @@ S[1234]
 
 - 科研类型
 
-```
-[BCDEGHQT]
-```
+| Genre         | 描述     |
+| ------------- | ------- |
+| Q     | 舰装解析   |
+| H     | 魔方解析(心智补全) |
+| D     | 定向研发 | 
+| G     | 资金募集 |
+| B     | 数据收集 |
+| C     | 基础研究 |
+| E     | 试验品募集 |
+| T     | 研究委托 |
 
 - 定向研发中的舰船稀有度，DR 表示彩科研船，PRY 表示金科研船。
 
@@ -59,13 +66,14 @@ DR|PRY
 
 - 定向研发中的舰船名称
 
-```
-Neptune|Monarch|Ibuki|Izumo|Roon|SaintLouis
-|Seattle|Georgia|Kitakaze|Azuma|Friedrich
-|Gascogne|Champagne|Cheshire|Drake|Mainz|Odin
-|Anchorage|Hakuryu|Agir|August|MarcoPolo
-|Plymouth|Rupprecht|Harbin|Chkalov|Brest
-```
+| S1Name          | 一期舰娘名称| S2Name      | 二期舰娘名称 | S3Name          | 三期舰娘名称| S4Name      | 四期舰娘名称 |S5Name      | 五期舰娘名称 |
+| ------------- | ------- | -------------|-------  | ------------- | ------- | ------    |-------  |  ------    |-------  |
+|Neptune        | 海王星   |Seattle        | 西雅图     |Champagne      | 香槟     |Anchorage      | 安克雷奇 |Plymouth       | 普利茅斯 |
+|Monarch        | 君主     |Georgia        | 佐治亚     |Cheshire       | 柴郡     |Hakuryu        | 白龙  |Rupprecht      | 普鲁雷希特  |
+|Ibuki          | 伊吹     |Kitakaze       | 北风       |Drake          | 德雷克   |Agir           | 埃吉尔   |Harbin         | 哈尔滨   | 
+|Izumo          | 出云     |Azuma          | 吾妻       |Mainz          | 美因茨   |August         | 奥古斯特 |Chkalov        | 契卡洛夫 |
+|Roon           | 罗恩     |Friedrich      | 腓特烈大帝 |Odin           | 奥丁     |MarcoPolo      | 马可波罗 |Brest          | 布雷斯特 |
+|SaintLouis     | 路易九世 |Gascogne       | 加斯科涅    |
 
 ### Duration
 
