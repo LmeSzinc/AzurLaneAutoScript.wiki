@@ -19,7 +19,38 @@ feature parity, as this would require a larger codebase for a close-to-zero user
 - Some basic knowledge of the terminal and docker
 
 - Android emulator, such as:
-  - Android's studio AVD **(recommended)**
+
+  - [Genymotion](https://www.genymotion.com/) **(recommended)**
+    <details>
+    <summary>Installation guide</summary>
+
+    * Download and install Genymotion from [here](https://www.genymotion.com/download/), or from AUR if you are using Arch Linux.
+    * Create a new virtual device (red plus button on top right or Ctrl-N), and select "Custom Tablet", click Next. Config your device as follow
+      * Display: Custom (1280x720 - 160 MDPI)
+      * Android Version: 7.1 (must be 9 or lower, 5.1 doesn't work for me)
+        * Pros: Android 5-9 supports `ascreencap` method to capture the screen, which is the fastest method at the moment
+      * Processors: 4, Memory: 4096 (modify this as you need less or more)
+      * Leave the rest as default
+      * Hit Install
+    * To install Azur Lane, you MUST install the ARM translation layer (`libhoudini`) from this repo: https://github.com/m9rco/Genymotion_ARM_Translation
+      * Only supports up to Android 9
+      * Read [README.md](https://github.com/m9rco/Genymotion_ARM_Translation/blob/master/README.md) for which file to download
+      * For Android 7.1 download [here](https://github.com/m9rco/Genymotion_ARM_Translation/blob/master/package/Genymotion-ARM-Translation_for_7.X.zip)
+      * Drag the downloaded ZIP file to emulator, click "OK" when it asks you to flash.
+      * Restart the emulator.
+    * (Optional) If you have to install Google Play to install Azur Lane (or you can just sideload the apk and obb from APKPure), click on the down arrow on bottom right of the emulator control panel, select "Install Open GApps" and follow the instructions. The emulator will restart and you can install the game.
+    * Enable debugging mode
+    * To know the emulator name for alas, type in a terminal `adb devices`, and the name will show up in the list.
+    * For `ascreencap`, at the moment there is a bug in ALAS, for now just push the relevant binaries in `bin/ascreencap` (note, use `x86` binary NOT `x86_64`) to `/data/local/tmp/ascreencap`. Remember to set execution bit for the binary.
+    ```sh
+    adb push ./bin/ascreencap/<android_ver>/x86/ascreencap /data/local/tmp/ascreencap
+    adb shell chmod +x /data/local/tmp/ascreencap
+    ```
+    * Genymotion doesn't have `netcat` or `nc` installed by default, so you need to install `busybox` for it.
+
+    </details>
+
+  - Android's studio AVD (not recommended due to less smooth and memory leak)
     <details>
     <summary>Installation guide</summary>
 
@@ -46,9 +77,6 @@ feature parity, as this would require a larger codebase for a close-to-zero user
     * To know the emulator name for alas, type in a terminal `adb devices`, and the name show pup up in the list.
 
     </details>
-
-  - [Genymotion](https://www.genymotion.com/)
-
 - [Docker](https://docs.docker.com/engine/install/). You also have to be able to run docker without sudo, by being part of the `docker` group (see [Docker postinstall](https://docs.docker.com/engine/install/linux-postinstall/)).
 
 - Docker Compose
