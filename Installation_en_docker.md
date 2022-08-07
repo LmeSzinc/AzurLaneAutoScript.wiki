@@ -41,7 +41,7 @@ feature parity, as this would require a larger codebase for a close-to-zero user
     * (Optional) If you have to install Google Play to install Azur Lane (or you can just sideload the apk and obb from APKPure), click on the down arrow on bottom right of the emulator control panel, select "Install Open GApps" and follow the instructions. The emulator will restart and you can install the game.
     * Enable debugging mode
     * To know the emulator name for alas, type in a terminal `adb devices`, and the name will show up in the list.
-    * For `ascreencap`, at the moment there is a bug in ALAS, for now just push the relevant binaries in `bin/ascreencap` (note, use `x86` binary NOT `x86_64`) to `/data/local/tmp/ascreencap`. Remember to set execution bit for the binary.
+    * For `ascreencap`, at the moment there is a bug in docker base image, for now just push the relevant binaries in `bin/ascreencap` (note, use `x86` binary NOT `x86_64`) to `/data/local/tmp/ascreencap`. Remember to set execution bit for the binary. (Track PR #1501)
     ```sh
     adb push ./bin/ascreencap/<android_ver>/x86/ascreencap /data/local/tmp/ascreencap
     adb shell chmod +x /data/local/tmp/ascreencap
