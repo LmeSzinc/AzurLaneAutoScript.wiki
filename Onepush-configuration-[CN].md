@@ -153,6 +153,9 @@ Alas 使用 [Onepush](https://github.com/y1ndan/onepush) 提供消息推送。�
 ```
 
 ### Discord Webhook
+
+> [Document](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks)
+
 ```json
 {
     "provider": "discord", 
@@ -163,6 +166,9 @@ Alas 使用 [Onepush](https://github.com/y1ndan/onepush) 提供消息推送。�
 ```
 
 ### Telegram Bot
+
+> [Document](https://core.telegram.org/bots/api#sendmessage)
+
 ```json5
 {
     "notifier": "telegram",
