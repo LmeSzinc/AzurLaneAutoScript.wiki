@@ -22,6 +22,7 @@ Alas 使用 [Onepush](https://github.com/y1ndan/onepush) 提供消息推送。�
 
 ![image](https://user-images.githubusercontent.com/22175295/185565400-e7d99352-be45-403b-9d10-463da6863c31.png)
 </details>
+
 即 `Vg*******************`
 
 如果你有自己的 bark 服务器，需要将完整链接作为 `key`  
@@ -112,6 +113,16 @@ Alas 使用 [Onepush](https://github.com/y1ndan/onepush) 提供消息推送。�
 +        "ssl": true,
         "user": "your@gmail.com",
         "password": "abcdefghijklmnopq"
+    }
+}
+```
+
+* server酱
+```json
+{
+    "provider": "serverchan", 
+    "params": {
+        "sckey": "SCT16*************************"
     }
 }
 ```
