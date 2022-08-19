@@ -3,13 +3,45 @@ Alas 使用 [Onepush](https://github.com/y1ndan/onepush) 提供消息推送。�
 支持列表见 [Onepush providers](https://github.com/y1ndan/onepush/tree/main/onepush/providers)
 
 ## 获取推送参数
-每个平台所需要的参数不同。
 
-***
+请推送配置部分中的各服务文档获取需要的推送参数。
 
-以 [Bark](https://apps.apple.com/us/app/bark-customed-notifications/id1403753865) 为例
+没写到的欢迎补充 ![](https://img.shields.io/badge/help-wanted-blueviolet) 
 
-在 Onepush 仓库中，查看 [providers/bark.py](https://github.com/y1ndan/onepush/blob/main/onepush/providers/bark.py) 
+## 推送配置
+
+配置为 json 格式，顶层为字典，需要提供 推送服务名 `provider` 和对应的 参数字典 `params`。
+
+### Bark
+
+> [文档](https://github.com/Finb/Bark)
+
+```json
+{
+    "provider": "bark",
+    "params": {
+        "key": "Vg*******************"
+    }
+}
+```
+
+
+更多参数，例如添加 `sound`
+
+```diff
+{
+    "provider": "bark",
+    "params": {
+        "key": "Vg*******************",
++        "sound": "alarm"
+    }
+}
+```
+
+<details>
+<summary>Key 的详细获取方式</summary>
+
+以 [Bark](https://apps.apple.com/us/app/bark-customed-notifications/id1403753865) 为例，在 Onepush 仓库中，查看 [providers/bark.py](https://github.com/y1ndan/onepush/blob/main/onepush/providers/bark.py) 
 ```python
     _params = {
         'required': ['key'],
@@ -28,82 +60,24 @@ Alas 使用 [Onepush](https://github.com/y1ndan/onepush) 提供消息推送。�
 如果你有自己的 bark 服务器，需要将完整链接作为 `key`  
 
 即 `https://bark.xxx.xxx/Fkq5***************`  
-
-***
-
-<details>
-<summary>邮件</summary>
-
-邮件通过SMTP服务发送。需要你在邮件服务商处获取以下参数
-```python
-    _params = {
-        "required": ["host", "user", "password"],
-```
-* `host`: smtp 服务器地址
-* `user`: 用户名，通常是你的邮箱。
-* `password`: 登陆密码，一般为需要单独申请的授权码。
-* `port`: smtp 服务器端口，如果有提供ssl端口(465)建议使用。
-* `ssl`: 显式指定使用ssl连接，端口是465时会自动使用ssl。
-
-常见邮箱：
-* 163邮箱: https://note.youdao.com/ynoteshare/index.html?id=f9fef46114fb922b45460f4f55d96853
-  - host: `smtp.163.com`
-  - port: `465`
-* qq邮箱: https://service.mail.qq.com/cgi-bin/help?subtype=1&&no=166&&id=28
-  - host: `smtp.qq.com`
-  - port: `465`
-* gmail: https://support.google.com/mail/answer/7104828?hl=zh-Hans
-  - host: `smtp.gmail.com`
-  - port: `587`
-  - ssl: `true`
-
-
 </details>
 
-***
 
-其他平台请参考它们的文档获取需要的参数。  
-没写到的欢迎补充 ![](https://img.shields.io/badge/help-wanted-blueviolet) 
+### 邮件
 
-## 推送配置
-配置为 json 格式，顶层为字典，需要提供 推送服务名 `provider` 和对应的 参数字典 `params`。
-
-以 Bark 为例，上面已经获取到了参数 `key`: `Vg*******************`
-此时配置为
-```json
+```json5
 {
-    "provider": "bark",
-    "params": {
-        "key": "Vg*******************"
-    }
-}
-```
-更多参数，例如添加 `sound`
-```diff
-{
-    "provider": "bark",
-    "params": {
-        "key": "Vg*******************",
-+        "sound": "alarm"
+    "provider":"smtp",
+    "params":{
+        "host": "smtp.qq.com",         // smtp 服务器地址
+        "user": "123456789@qq.com",    // 用户名，通常是你的邮箱。
+        "password": "Passw0rd!",       // 登录密码，一般为需要单独申请的授权码。
+        "port": "465",                 // smtp 服务器端口，如果有提供ssl端口(465)建议使用。
+        // "ssl": "true"              // 显式指定使用ssl连接，端口是465时不要填写此项。
     }
 }
 ```
 
-<details>
-<summary>更多示例</summary>
-
-* 邮件
-```json
-{
-    "provider": "smtp",
-    "params": {
-        "host": "smtp.qq.com",
-        "port": 465,
-        "user": "123456789@qq.com",
-        "password": "abcdefghijklmnopq"
-    }
-}
-```
 ```diff
 {
     "provider": "smtp",
@@ -115,19 +89,70 @@ Alas 使用 [Onepush](https://github.com/y1ndan/onepush) 提供消息推送。�
         "password": "abcdefghijklmnopq"
     }
 }
+
 ```
 
-* server酱
+<details>
+<summary>常见邮箱</summary>
+
+* 163邮箱: https://note.youdao.com/ynoteshare/index.html?id=f9fef46114fb922b45460f4f55d96853
+  - host: `smtp.163.com`
+  - port: `465`
+
+* qq邮箱: https://service.mail.qq.com/cgi-bin/help?subtype=1&&no=166&&id=28
+  - host: `smtp.qq.com`
+  - port: `465`
+
+* gmail: https://support.google.com/mail/answer/7104828?hl=zh-Hans
+  - host: `smtp.gmail.com`
+  - port: `587`
+  - ssl: `true`
+
+</details>
+
+
+### Pushplus
+
+> [官网](https://www.pushplus.plus/)
+
 ```json
 {
-    "provider": "serverchan", 
+    "provider": "pushplus", 
     "params": {
-        "sckey": "SCT16*************************"
+        "token": "xxxxxxxxxxxxxxxxxx"
     }
 }
 ```
 
-* discord
+### Pushdeer
+
+> [官网](https://www.pushdeer.com/product.html)
+
+```json
+{
+    "provider": "pushdeer", 
+    "params": {
+        "pushkey": "xxxxxxxxxxxxxxxxxx"
+    }
+}
+```
+
+### Server 酱 Turbo 版
+
+> [官网](https://sct.ftqq.com/)
+> 
+> Server 酱已停止运行，需使用 Turbo 版，免费版每天限制五条。
+
+```json
+{
+    "provider": "serverchanturbo", 
+    "params": {
+        "sctkey": "SCT16*************************"
+    }
+}
+```
+
+### Discord Webhook
 ```json
 {
     "provider": "discord", 
@@ -135,6 +160,76 @@ Alas 使用 [Onepush](https://github.com/y1ndan/onepush) 提供消息推送。�
         "webhook": "https://discord.com/api/webhooks/12345678912345678900/verylongstring_veryveryverylongrandomstring"
     }
 }
+```
+
+### Telegram Bot
+```json5
+{
+    "notifier": "telegram",
+    "params": {
+      "token": "16xxxxxxx:xxxxxxxxxxx",      // 从 @BotFather 获取
+      "userid": "10000000",                  // 从 @userinfobot 获取
+      "api_url": "api.telegram.org"          // 国内需使用反代 API 或网络代理
+    }
+  }
+```
+
+### 企业微信应用
+
+> [文档](https://work.weixin.qq.com/api/doc/90000/90135/90236)
+
+```json
+{
+    "provider": "pushdeer", 
+    "params": {
+        "corpid": "xxxxxxxx", 
+        "corpsecret": "xxxxxxxx", 
+        "agentid": "10001"
+    }
+}
+```
+
+### 企业微信机器人
+
+> [文档](https://work.weixin.qq.com/api/doc/90000/90136/91770)
+
+```json
+{
+    "provider": "pushdeer", 
+    "params": {
+        "key": "xxxxxxxx"
+    }
+}
+```
+
+### 钉钉群机器人
+
+> [文档](https://open.dingtalk.com/document/robots/custom-robot-access)
+
+```json
+{
+    "provider": "pushdeer", 
+    "params": {
+        "token": "xxxxxxxx"
+    }
+}
+```
+
+### go-cqhttp
+
+> [文档](https://docs.go-cqhttp.org/api/#%E5%8F%91%E9%80%81%E6%B6%88%E6%81%AF)
+
+```json5
+{
+    "notifier": "gocqhttp",
+    "params": {
+      "endpoint": "http://cqhttp.example.com:5700",
+      "access_token": "YOUR_TOKEN", // 设置了 access_token 时需要
+      "message_type": "private",    // private 为私聊消息，group 为群聊消息
+      "user_id": "12345678",        // message_type 为 private 时需要
+      "group_id": "12345678"        // message_type 为 group 时需要
+    }
+ }
 ```
 
 </details>
