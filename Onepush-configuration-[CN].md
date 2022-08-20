@@ -137,7 +137,7 @@ webhook: https://discord.com/api/webhooks/12345678912345678900/verylongstring_ve
 > [Document](https://core.telegram.org/bots/api#sendmessage)
 
 ```yaml
-notifier: telegram
+provider: telegram
 token: 16xxxxxxx:xxxxxxxxxxx       # 从 @BotFather 获取
 userid: 10000000                   # 从 @userinfobot 获取
 api_url: api.telegram.org          # 国内需使用反代 API 或网络代理
@@ -177,7 +177,7 @@ token: xxxxxxxx
 > [文档](https://docs.go-cqhttp.org/api/#%E5%8F%91%E9%80%81%E6%B6%88%E6%81%AF)
 
 ```yaml
-notifier: gocqhttp
+provider: gocqhttp
 endpoint": http://cqhttp.example.com:5700
 access_token: YOUR_TOKEN       # 设置了 access_token 时需要
 message_type: private          # private 为私聊消息，group 为群聊消息
