@@ -4,38 +4,29 @@ Alas 使用 [Onepush](https://github.com/y1ndan/onepush) 提供消息推送。�
 
 ## 获取推送参数
 
-请推送配置部分中的各服务文档获取需要的推送参数。
+在推送配置部分中的各服务文档获取需要的推送参数。
 
 没写到的欢迎补充 ![](https://img.shields.io/badge/help-wanted-blueviolet) 
 
 ## 推送配置
 
-配置为 json 格式，顶层为字典，需要提供 推送服务名 `provider` 和对应的 参数字典 `params`。
+配置为 yaml 格式，需要提供 推送服务名 `provider` 和对应的参数。
 
 ### Bark
 
 > [文档](https://github.com/Finb/Bark)
 
-```json
-{
-    "provider": "bark",
-    "params": {
-        "key": "Vg*******************"
-    }
-}
+```yaml
+provider: bark
+key: Vg*******************
 ```
 
+更多可选参数，例如添加 `sound`
 
-更多参数，例如添加 `sound`
-
-```diff
-{
-    "provider": "bark",
-    "params": {
-        "key": "Vg*******************",
-+        "sound": "alarm"
-    }
-}
+```yaml
+provider: bark
+key: Vg*******************
+sound: alert
 ```
 
 <details>
@@ -65,30 +56,22 @@ Alas 使用 [Onepush](https://github.com/y1ndan/onepush) 提供消息推送。�
 
 ### 邮件
 
-```json5
-{
-    "provider":"smtp",
-    "params":{
-        "host": "smtp.qq.com",         // smtp 服务器地址
-        "user": "123456789@qq.com",    // 用户名，通常是你的邮箱。
-        "password": "Passw0rd!",       // 登录密码，一般为需要单独申请的授权码。
-        "port": "465",                 // smtp 服务器端口，如果有提供ssl端口(465)建议使用。
-        // "ssl": "true"              // 显式指定使用ssl连接，端口是465时不要填写此项。
-    }
-}
+```yaml
+provider: smtp
+host: smtp.qq.com         # smtp 服务器地址
+user: 123456789@qq.com    # 用户名，通常是你的邮箱。
+password: Passw0rd!       # 登录密码，一般为需要单独申请的授权码。
+port: 465                 # smtp 服务器端口，如果有提供ssl端口(465)建议使用。不填写时默认为 25
+# ssl: true               # 显式指定使用ssl连接，端口是465时默认为true。
 ```
 
-```diff
-{
-    "provider": "smtp",
-    "params": {
-        "host": "smtp.gmail.com",
-        "port": 587,
-+        "ssl": true,
-        "user": "your@gmail.com",
-        "password": "abcdefghijklmnopq"
-    }
-}
+```yaml
+provider: smtp
+host: smtp.gmail.com
+user: your@gmail.com
+password: Passw0rd!
+port: 587
+ssl: true
 
 ```
 
@@ -115,26 +98,18 @@ Alas 使用 [Onepush](https://github.com/y1ndan/onepush) 提供消息推送。�
 
 > [官网](https://www.pushplus.plus/)
 
-```json
-{
-    "provider": "pushplus", 
-    "params": {
-        "token": "xxxxxxxxxxxxxxxxxx"
-    }
-}
+```yaml
+provider: pushplus
+token: ********************
 ```
 
 ### Pushdeer
 
 > [官网](https://www.pushdeer.com/product.html)
 
-```json
-{
-    "provider": "pushdeer", 
-    "params": {
-        "pushkey": "xxxxxxxxxxxxxxxxxx"
-    }
-}
+```yaml
+provider: pushdeer
+pushkey: **********************
 ```
 
 ### Server 酱 Turbo 版
@@ -143,99 +118,71 @@ Alas 使用 [Onepush](https://github.com/y1ndan/onepush) 提供消息推送。�
 > 
 > Server 酱已停止运行，需使用 Turbo 版，免费版每天限制五条。
 
-```json
-{
-    "provider": "serverchanturbo", 
-    "params": {
-        "sctkey": "SCT16*************************"
-    }
-}
+```yaml
+provider: serverchanturbo 
+sctkey: SCT16*************************
 ```
 
 ### Discord Webhook
 
 > [Document](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks)
 
-```json
-{
-    "provider": "discord", 
-    "params": {
-        "webhook": "https://discord.com/api/webhooks/12345678912345678900/verylongstring_veryveryverylongrandomstring"
-    }
-}
+```yaml
+provider: discord 
+webhook: https://discord.com/api/webhooks/12345678912345678900/verylongstring_veryveryverylongrandomstring
 ```
 
 ### Telegram Bot
 
 > [Document](https://core.telegram.org/bots/api#sendmessage)
 
-```json5
-{
-    "notifier": "telegram",
-    "params": {
-      "token": "16xxxxxxx:xxxxxxxxxxx",      // 从 @BotFather 获取
-      "userid": "10000000",                  // 从 @userinfobot 获取
-      "api_url": "api.telegram.org"          // 国内需使用反代 API 或网络代理
-    }
-  }
+```yaml
+notifier: telegram
+token: 16xxxxxxx:xxxxxxxxxxx       # 从 @BotFather 获取
+userid: 10000000                   # 从 @userinfobot 获取
+api_url: api.telegram.org          # 国内需使用反代 API 或网络代理
 ```
 
 ### 企业微信应用
 
 > [文档](https://work.weixin.qq.com/api/doc/90000/90135/90236)
 
-```json
-{
-    "provider": "pushdeer", 
-    "params": {
-        "corpid": "xxxxxxxx", 
-        "corpsecret": "xxxxxxxx", 
-        "agentid": "10001"
-    }
-}
+```yaml
+provider: wechatworkapp
+corpid: xxxxxxxx
+corpsecret: xxxxxxxx
+agentid: 10001
 ```
 
 ### 企业微信机器人
 
 > [文档](https://work.weixin.qq.com/api/doc/90000/90136/91770)
 
-```json
-{
-    "provider": "pushdeer", 
-    "params": {
-        "key": "xxxxxxxx"
-    }
-}
+```yaml
+provider: wechatworkbot
+key: xxxxxxxx
 ```
 
 ### 钉钉群机器人
 
 > [文档](https://open.dingtalk.com/document/robots/custom-robot-access)
 
-```json
-{
-    "provider": "pushdeer", 
-    "params": {
-        "token": "xxxxxxxx"
-    }
-}
+```yaml
+provider: dingtalk
+token: xxxxxxxx
 ```
 
 ### go-cqhttp
 
 > [文档](https://docs.go-cqhttp.org/api/#%E5%8F%91%E9%80%81%E6%B6%88%E6%81%AF)
 
-```json5
-{
-    "notifier": "gocqhttp",
-    "params": {
-      "endpoint": "http://cqhttp.example.com:5700",
-      "access_token": "YOUR_TOKEN", // 设置了 access_token 时需要
-      "message_type": "private",    // private 为私聊消息，group 为群聊消息
-      "user_id": "12345678",        // message_type 为 private 时需要
-      "group_id": "12345678"        // message_type 为 group 时需要
-    }
- }
+```yaml
+notifier: gocqhttp
+endpoint": http://cqhttp.example.com:5700
+access_token: YOUR_TOKEN       # 设置了 access_token 时需要
+message_type: private          # private 为私聊消息，group 为群聊消息
+# user_id: 12345678             # message_type 为 private 时需要
+# group_id: 12345678            # message_type 为 group 时需要
 ```
 
 </details>
