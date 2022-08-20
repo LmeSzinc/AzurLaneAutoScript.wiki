@@ -28,99 +28,154 @@ In this example `key` is `Vg*******************`
 
 ***
 
-<details>
-<summary>Mail</summary>
+For other platform, please refer to their document for more details.  
+Feel free to add more tutorials ![](https://img.shields.io/badge/help-wanted-blueviolet) 
 
-Mail is sent via SMTP。You need to obtain the following parameters from your mail service provider (such as Gmail)
-```python
-    _params = {
-        "required": ["host", "user", "password"],
+## Configuration
+Configuration is in yaml format. Need push service name `provider` and their corresponding parameters.
+
+### Bark
+In the case of Bark, the parameters `key` have been obtained above: `Vg*******************`
+So the final configuration is
+```yaml
+provider: bark
+key: Vg*******************
 ```
-* `host`: smtp server address.
-* `user`: username, usually this is your mailbox address.
-* `password`: password to login, for some service provider you need to apply for an individual key to use smtp.
-* `port`: smtp server port, use ssl port(465, 587, etc.) for secure if possible.
-* `ssl`: explicitly specifies to use ssl connection. When the port is 465, ssl will be used automatically.
 
-Commom mail service：
+Let's add more parameter, such as `sound`
+```yaml
+provider: bark
+key: Vg*******************
+sound: alert
+```
+
+### Mail  
+*don't forget ssl*
+
+```yaml
+provider: smtp
+host: smtp.gmail.com   # smtp server address
+user: your@gmail.com   # username, usually this is your mailbox address
+password: Passw0rd!    # password to login, for some service provider you need to apply for an individual key to use smtp.
+port: 587              # smtp server port, use ssl port(465, 587, etc.) for secure if possible.
+ssl: true              # explicitly specifies to use ssl connection. When the port is 465, ssl will be used automatically.
+```
+
+```yaml
+provider: smtp
+host: smtp.qq.com
+user: 123456789@qq.com
+password: Passw0rd!
+port: 465
+# ssl: true
+```
+
+<details>
+<summary>Commom mail service</summary>
+
 * gmail: https://support.google.com/mail/answer/7104828
   - host: `smtp.gmail.com`
   - port: `587`
   - **ssl**: `true`
 
-
 </details>
 
-***
+### Discord Webhook
 
-For other platform, please refer to their document for more details.  
-Feel free to add more tutorials ![](https://img.shields.io/badge/help-wanted-blueviolet) 
+> [Document](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks)
 
-## Configuration
-Configuration is in json format. Need two items: push service name `provider` and the corresponding parameter dictionary `params`.
-
-In the case of Bark, the parameters `key` have been obtained above: `Vg*******************`
-So the final configuration is
-```json
-{
-    "provider": "bark",
-    "params": {
-        "key": "Vg*******************"
-    }
-}
-```
-Let's add more parameter, such as `sound`
-```diff
-{
-    "provider": "bark",
-    "params": {
-        "key": "Vg*******************",
-+        "sound": "alarm"
-    }
-}
+```yaml
+provider: discord 
+webhook: https://discord.com/api/webhooks/12345678912345678900/verylongstring_veryveryverylongrandomstring
 ```
 
-<details>
-<summary>More Examples</summary>
+### Pushplus
 
-* Mail  
-*don't forget ssl*
-```json
-{
-    "provider": "smtp",
-    "params": {
-        "host": "smtp.gmail.com",
-        "port": 587,
-        "ssl": true,
-        "user": "your@gmail.com",
-        "password": "abcdefghijklmnopq"
-    }
-}
-```
-```json
-{
-    "provider": "smtp",
-    "params": {
-        "host": "smtp.qq.com",
-        "port": 465,
-        "user": "123456789@qq.com",
-        "password": "abcdefghijklmnopq"
-    }
-}
+> [Official website](https://www.pushplus.plus/)
+
+```yaml
+provider: pushplus
+token: ********************
 ```
 
-* discord
-```json
-{
-    "provider": "discord", 
-    "params": {
-        "webhook": "https://discord.com/api/webhooks/12345678912345678900/verylongstring_veryveryverylongstring"
-    }
-}
+### Pushdeer
+
+> [Official website](https://www.pushdeer.com/product.html)
+
+```yaml
+provider: pushdeer
+pushkey: **********************
 ```
 
-</details>
+### ServerChanTurbo
 
-In case you mess up, you can verify you json format [here](https://jsonlint.com/)
+> [Official website](https://sct.ftqq.com/)
 
-Finally, copy your json to Alas -> Debug Settings -> Error notify config.
+```yaml
+provider: serverchanturbo 
+sctkey: SCT16*************************
+```
+### Telegram Bot
+
+> [Document](https://core.telegram.org/bots/api#sendmessage)
+
+```yaml
+provider: telegram
+token: 16xxxxxxx:xxxxxxxxxxx       # get from @BotFather
+userid: 10000000                   # get from @userinfobot
+api_url: api.telegram.org
+```
+
+### Wechatwork application
+
+> [Document](https://work.weixin.qq.com/api/doc/90000/90135/90236)
+
+```yaml
+provider: wechatworkapp
+corpid: xxxxxxxx
+corpsecret: xxxxxxxx
+agentid: 10001
+```
+
+### Wechatwork bot
+
+> [Document](https://work.weixin.qq.com/api/doc/90000/90136/91770)
+
+```yaml
+provider: wechatworkbot
+key: xxxxxxxx
+```
+
+### dingtalk
+
+> [Document](https://open.dingtalk.com/document/robots/custom-robot-access)
+
+```yaml
+provider: dingtalk
+token: xxxxxxxx
+```
+
+### go-cqhttp
+
+> [Document](https://docs.go-cqhttp.org/api/#%E5%8F%91%E9%80%81%E6%B6%88%E6%81%AF)
+
+```yaml
+provider: gocqhttp
+endpoint": http://cqhttp.example.com:5700
+access_token: YOUR_TOKEN
+message_type: private
+# user_id: 12345678
+# group_id: 12345678
+```
+
+### Custom webhook
+```yaml
+provider: custom
+url: https://your.web.hook/path   # your webhook
+method: post                      # http method
+data:                             # data dict
+  your_arg: aaa
+  your_arg2: bbb
+```
+
+Finally, copy your yaml to Alas -> Debug Settings -> Error notify config.
