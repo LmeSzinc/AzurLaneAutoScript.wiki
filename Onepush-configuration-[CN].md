@@ -185,7 +185,14 @@ message_type: private          # private 为私聊消息，group 为群聊消息
 # group_id: 12345678            # message_type 为 group 时需要
 ```
 
-</details>
-
+### 自定义 Webhook
+```yaml
+provider: custom
+url: https://your.web.hook/path
+method: post                      # http 请求方法
+data:                             # data 字典
+  your_arg: aaa
+  your_arg2: bbb
+```
 
 最后将得到的 json 填入 Alas 设置 -> 调试设置 -> 错误推送设置 即可
