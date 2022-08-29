@@ -1,22 +1,20 @@
-# Installation instructions for Linux w/ Docker
+# Installation instructions for Linux w/ Podman
 
 Because installing a specific version of python in Linux can be tricky, and
-conda can pollute your environment, this method uses Docker to build a container
-for ALAS.
+`conda` can pollute your environment, this method uses ~~Docker~~ Podman)to build a container for ALAS. 
 
-Because Docker also runs on Mac OS and Windows, this method may also work in those
-platforms, although your mileage may vary (see Detailed usage).
+`Podman` is used in place of `Docker` due to mount permission/UID-GID, also with the perks of being daemon-less replacement, which means you can run containers without running as root/sudo. This will reduce attack surface in case of users wanting use remote control the ALAS deployment via SSH method or reverse proxy (e.g. Nginx).
+
+Because Podman also runs on Mac OS and Windows, this method may also work in those platforms, although your mileage may vary (see Detailed usage).
 
 ## Disclaimer
 
 This method doesn't provide a one-click solution as the EasyInstaller with 1:1
 feature parity, as this would require a larger codebase for a close-to-zero userbase. If you encounter any problems, file a GitHub issue and ping @viperML or @n0k0m3
 
-
-
 ## Prerequisites
 
-- Some basic knowledge of the terminal and docker
+- Some basic knowledge of the terminal and `podman`
 
 - Android emulator, such as:
 
@@ -72,9 +70,9 @@ feature parity, as this would require a larger codebase for a close-to-zero user
     * To know the emulator name for alas, type in a terminal `adb devices`, and the name show pup up in the list.
 
     </details>
-- [Docker](https://docs.docker.com/engine/install/). You also have to be able to run docker without sudo, by being part of the `docker` group (see [Docker postinstall](https://docs.docker.com/engine/install/linux-postinstall/)).
+- [Podman](https://podman.io/getting-started/installation/). 
 
-- Docker Compose
+- [Podman Compose](https://github.com/containers/podman-compose). Install using `pip3 install podman-compose --user`.
 
 - Git
 
@@ -89,10 +87,12 @@ git clone https://github.com/LmeSzinc/AzurLaneAutoScript
 cd AzurLaneAutoScript
 ```
 
-Refer to `config/deploy.template-docker.yaml` to update `config/deploy.yaml`. Then run the following command
+Refer to `config/deploy.template-docker.yaml` to update `config/deploy.yaml`. **Note for CN players deployment**: edit `docker-compose.yml` to use `Dockerfile.cn` to build image, and use `config/deploy.template-cn.yaml` instead.
+
+Run the following command
 
 ```sh
-docker compose up
+podman-compose up
 ```
 
 Shortly after, you should see the IP address to access the GUI in your web browser. Continue to the [standard installation guide](./Installation_en.md#enter-alas).
@@ -104,18 +104,18 @@ The Dockerfile included in `deploy/docker` pulls a base image with `mamba` (`con
 
 > The `network_mode: host` flag in `docker-compose.yml` is important, it allows the bundled ADB in the container can access the emulator directly. Otherwise you would have to manually set up the port forwarding. It is also important to kill any adb servers running on the host machine (`adb kill-server`)
 
-Equivalent `docker run` command:
+Equivalent `podman run` command:
 ```sh
-docker build -t alas -f deploy/docker/Dockerfile deploy/docker
-docker run --net=host -it -v '.:/app/AzurLaneAutoScript:rw' -v '/etc/localtime:/etc/localtime:ro' --name alas alas
+podman build -t alas -f deploy/docker/Dockerfile deploy/docker
+podman run --net=host -it -v '.:/app/AzurLaneAutoScript:rw' -v '/etc/localtime:/etc/localtime:ro' --name alas alas
 ```
 
 
 ## Uninstall
 
 ```sh
-$ docker rm alas
-$ docker rmi alas
+$ podman rm alas
+$ podman rmi alas
 ```
 
 And remove the `AzurLaneAutoScript` folder.
