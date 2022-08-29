@@ -1,7 +1,7 @@
 # Installation instructions for Linux w/ Podman
 
 Because installing a specific version of python in Linux can be tricky, and
-`conda` can pollute your environment, this method uses ~~Docker~~ Podman)to build a container for ALAS. 
+`conda` can pollute your environment, this method uses ~~Docker~~ Podman to build a container for ALAS. 
 
 `Podman` is used in place of `Docker` due to mount permission/UID-GID, also with the perks of being daemon-less replacement, which means you can run containers without running as root/sudo. This will reduce attack surface in case of users wanting use remote control the ALAS deployment via SSH method or reverse proxy (e.g. Nginx).
 
