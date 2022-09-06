@@ -178,7 +178,7 @@ token: xxxxxxxx
 
 ```yaml
 provider: gocqhttp
-endpoint": http://cqhttp.example.com:5700
+endpoint: http://cqhttp.example.com:5700
 access_token: YOUR_TOKEN       # 设置了 access_token 时需要
 message_type: private          # private 为私聊消息，group 为群聊消息
 # user_id: 12345678             # message_type 为 private 时需要
