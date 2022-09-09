@@ -196,3 +196,8 @@ data:                             # data 字典
 ```
 
 最后将得到的 json 填入 Alas 设置 -> 调试设置 -> 错误推送设置 即可
+
+## 测试推送
+![邮件](https://user-images.githubusercontent.com/22175295/188935380-efb5cd48-3a10-489e-8723-1e80a8b87226.png)
+
+把游戏切换到邮件页面，找一个任务清空下次运行时间加入队列，启动 alas 即可。等待10秒左右会报错并发送 GamePageUnknownError。
