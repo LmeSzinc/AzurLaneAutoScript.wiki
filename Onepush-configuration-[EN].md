@@ -179,3 +179,8 @@ data:                             # data dict
 ```
 
 Finally, copy your yaml to Alas -> Debug Settings -> Error notify config.
+
+## Test pushing
+![Mails](https://user-images.githubusercontent.com/22175295/188935380-efb5cd48-3a10-489e-8723-1e80a8b87226.png)
+
+Open mail page in game, find any task and clear its `next run` to add it to the waiting queue, then run alas. This will send a GamePageUnknownError few seconds later.
