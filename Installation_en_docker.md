@@ -72,7 +72,7 @@ feature parity, as this would require a larger codebase for a close-to-zero user
     </details>
 - [Podman](https://podman.io/getting-started/installation). 
 
-- [Podman Compose](https://github.com/containers/podman-compose). Install using `pip3 install podman-compose --user`.
+- [Podman Compose](https://github.com/containers/podman-compose). Don't install using `pip`.
 
 - Git
 
