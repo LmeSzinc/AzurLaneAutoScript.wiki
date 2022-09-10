@@ -70,7 +70,7 @@ feature parity, as this would require a larger codebase for a close-to-zero user
     * To know the emulator name for alas, type in a terminal `adb devices`, and the name show pup up in the list.
 
     </details>
-- [Podman](https://podman.io/getting-started/installation/). 
+- [Podman](https://podman.io/getting-started/installation). 
 
 - [Podman Compose](https://github.com/containers/podman-compose). Install using `pip3 install podman-compose --user`.
 
@@ -96,6 +96,8 @@ podman-compose up
 ```
 
 Shortly after, you should see the IP address to access the GUI in your web browser. Continue to the [standard installation guide](./Installation_en.md#enter-alas).
+
+If you get any problem with `podman` regarding to `Error: error creating build container: short-name "<mambaforge container>" did not resolve to an alias and no unqualified-search registries are defined in "/etc/containers/registries.conf"`, use this solution: https://github.com/containers/podman/issues/9390#issuecomment-970305169
 
 
 ## Detailed usage
