@@ -87,7 +87,7 @@ git clone https://github.com/LmeSzinc/AzurLaneAutoScript
 cd AzurLaneAutoScript
 ```
 
-Refer to `config/deploy.template-docker.yaml` to update `config/deploy.yaml`. **Note for CN players deployment**: edit `docker-compose.yml` to use `Dockerfile.cn` to build image, and use `config/deploy.template-cn.yaml` instead.
+Refer to `config/deploy.template-docker.yaml` to update `config/deploy.yaml`. **Note for CN players deployment**: edit `docker-compose.yml` to use `Dockerfile.cn` to build image, and use `config/deploy.template-docker-cn.yaml` instead.
 
 Run the following command
 
