@@ -68,13 +68,8 @@ PypiMirror: 'https://pypi.tuna.tsinghua.edu.cn/simple'
 >
 > <img src="Installation_cn.assets/install_white.png" alt="install_white" height="360" />
 >
-> 你可以尝试使用 `CTRL+R` 刷新页面。以及尝试 [Issue #876](https://github.com/LmeSzinc/AzurLaneAutoScript/issues/876#issuecomment-1011963386) 中的解决方案
+> 你可以尝试使用 `CTRL+R` 刷新页面，以及尝试 [Issue #876](https://github.com/LmeSzinc/AzurLaneAutoScript/issues/876#issuecomment-1011963386) 中的解决方案。
 >
-> 如果问题仍未解决，使用 `CTRL+SHIFT+I` 打开控制台，再 `CTRL+R` 刷新页面，将 `Network` 和 `Console` 两个标签页截图上报给开发者。
->
-> <img src="Installation_cn.assets/install_network.png" alt="install_network" height="360" />
->
-> <img src="Installation_cn.assets/install_console.png" alt="install_console" height="360" />
 
 
 
@@ -123,6 +118,19 @@ Alas 启动时，将自动检查更新，你不需要进行其他操作。绝大
 2. 根据帮助文本，修改 `模拟器 Serial`，`游戏包名`，`游戏服务器`。
 
 ![usage_2](Installation_cn.assets/usage_2.png)
+
+### 运行性能测试
+
+1. 在侧边栏中，选择 `性能测试`，运行性能测试需要帐号推进至主线图第 7 章。
+2. 保持默认设置，点击 `运行`，等待性能测试结束。
+3. 观察性能测试的结果，我们需要选择最快的截图和方案和点击方案。性能测试的结果因电脑配置和模拟器而异，一般来说，截图耗时 + 点击耗时 < 350ms 足以让 Alas 运行比真人略快，如果你感觉 Alas 运行缓慢应该选择更快的截图方式或者升级电脑配置。
+
+![performance_test_1](Installation_cn.assets/performance_test_1.png)
+
+4. 在侧边栏中，选择 `Alas 设置`。
+5. 在 `模拟器设置` 中使用刚才最快的截图方案和点击方案。
+
+![performance_test_2](Installation_cn.assets/performance_test_2.png)
 
 ### 启用任务
 

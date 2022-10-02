@@ -48,13 +48,8 @@ If you encountered any trouble, check your deploy settings and re-open.
 >
 > <img src="Installation_cn.assets/install_white.png" alt="install_white" height="360" />
 >
-> Try `CTRL+R` to refresh.
+> Try `CTRL+R` to refresh and checkout [Issue #876](https://github.com/LmeSzinc/AzurLaneAutoScript/issues/876#issuecomment-1011963386).
 >
-> If that doesn't help, open console with `CTRL+SHIFT+I`,  then `CTRL+R` to refresh. Take screen shots of both `Network` and `Console` tabs, report to developers.
->
-> <img src="Installation_cn.assets/install_network.png" alt="install_network" height="360" />
->
-> <img src="Installation_cn.assets/install_console.png" alt="install_console" height="360" />
 
 
 
@@ -103,6 +98,19 @@ When Alas starts, it will update automatically, you don't need to do anything. I
 2. Configure your `Serial`, `Package Name` and `Game Server`, according to the help text.
 
 ![usage_2](Installation_cn.assets/usage_2.png)
+
+### Run Performance Test
+
+1. Enter the `Performance Test` on sidebar. Your account needs to unlock W7, before running a performance test.
+2. Keep the default settings, press `Start`, wait.
+3. Looking at the results of the performance test, we need to choose the fastest screen shot method and control method. Results can be very depending on PC specs and emulators. In general, screen shot time cost + control time cost < 350 ms is enough for ALAS to run a little faster than human. If you find ALAS slow, you should choose a faster screen shot method or upgrade PC specs.
+
+![performance_test_1](Installation_cn.assets/performance_test_1.png)
+
+4. Enter the `Alas` on sidebar. 
+5. On `Emulator Settings` set the fastest screen shot method and control method.
+
+![performance_test_2](Installation_cn.assets/performance_test_2.png)
 
 ### Enable Tasks
 
