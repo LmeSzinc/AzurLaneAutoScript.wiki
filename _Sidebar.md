@@ -33,3 +33,4 @@
 **MISC**
 
 * [Bugs in AzurLane [EN]](bugs_in_azurlane_en)
+* [Submodule MAA [CN]](submodule_maa_cn)
