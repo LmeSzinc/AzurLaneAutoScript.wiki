@@ -98,7 +98,7 @@ DR|PRY
 
 ### 例子
 
-- 四期科研
+- [四期科研](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/32e3fb9d8c86c2c065eb32e0c85b8146aa9519d6/module/research/preset.py#L46)
 
 
 
