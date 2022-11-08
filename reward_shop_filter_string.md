@@ -109,8 +109,8 @@ Add `T[Tier]` after items can specify its tire.
 
 ### Research Blueprints 科研蓝图
 
-**Guild shop only support `PR1DP`, `PR2DP`, `PR3DP` and `PRDP`, Select ship in corresponding selectors**  
-**舰队商店中只支持 `PR1DP`, `PR2DP`, `PR3DP` 和 `PRDP`，然后在对应的下拉框中选择舰船**
+**Guild shop only support `PRS1`, `PRS2`, `PRS3` and `PR`, Select ship in corresponding selectors**  
+**舰队商店中只支持 `PRS1`, `PRS2`, `PRS3` 和 `PR`，然后在对应的下拉框中选择舰船**
 
 | Expression       | Description               | 描述       |
 | ---------------- | ------------------------- | ---------- |
