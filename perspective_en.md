@@ -1,5 +1,12 @@
 # Map Detection
 
+> Video tutorials (In Chinese)：
+> 
+> [[碧蓝航线]海图识别-从屏幕内容到海域信息(上)](https://www.bilibili.com/video/BV1Jg411Z7PL/)
+> 
+> [[碧蓝航线]海图识别-从屏幕内容到海域信息(下)](https://www.bilibili.com/video/BV1it4y1E7pz/)
+
+
 Map detection is the core of an Azur lane bot. If simply using `template matching` to do the enemy detection, it will inevitably appear BOSS block by enemies. AzurLaneAutoScript (Alas), provides a better approach of map detection. In module.map, you can get full information in map, such as:
 
 ```

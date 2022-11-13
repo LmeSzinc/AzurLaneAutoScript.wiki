@@ -1,5 +1,11 @@
 # 海图识别
 
+> 本文的视频版，方便理解：
+> 
+> [[碧蓝航线]海图识别-从屏幕内容到海域信息(上)](https://www.bilibili.com/video/BV1Jg411Z7PL/)
+> 
+> [[碧蓝航线]海图识别-从屏幕内容到海域信息(下)](https://www.bilibili.com/video/BV1it4y1E7pz/)
+
 `海图识别` 是一个碧蓝航线脚本的核心. 如果只是单纯地使用 `模板匹配 (Template matching)` 来进行索敌, 就不可避免地会出现 BOSS被小怪堵住 的情况.  `AzurLaneAutoScript` 提供了一个更好的海图识别方法, 在 `module.map` 中, 你将可以得到完整的海域信息, 比如:
 
 ```
