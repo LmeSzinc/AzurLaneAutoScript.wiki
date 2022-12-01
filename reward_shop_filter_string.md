@@ -54,6 +54,15 @@
 | Chip       | Cognitive Chips     |心智单元  |
 | Array      | Cognitive Chips Ⅱ  |心智单元Ⅱ|
 
+### Voucher shop
+| Expression   | Description         | 描述    |
+| ----------   | ------------------- | ------- |
+| Book         | Skill Books         | 舰艇教材 |
+| Coin         | Coin / Gold         |         |
+| HECombatPlan | 2x Book / Plan      |         |
+| Logger       | OS Loggers          |         |
+| Tuning       | OS Tuning sample    |         |
+
 ## Select type/tier
 
 ### Types 种类
@@ -90,19 +99,34 @@
 | `RetrofitBB`  | Battle ship retrofit      | 战列改造图纸     |
 | `RetrofitCV`  | Aircraft carrier retrofit | 航母改造图纸     |
 
-### Tires
+| Logger type     | Description               | 描述            |
+| --------------- | ------------------------- | --------------- |
+| `Logger`        | Any types of logger       |                 |
+| `LoggerAbyssal` | Abyssal zone logger       |                 |
+| `LoggerObscure` | Obscure zone logger       |                 |
 
-Add `T[Tier]` after items can specify its tire.  
-在商品后添加 `T[Tire]` 可以指定稀有度。
+| Tuning type      | Description                | 描述            |
+| ---------------- | -------------------------- | --------------- |
+| `Tuning`         | Any types of Tuning sample |                 |
+| `TuningCombat`   | Tuning sample combat       |                 |
+| `TuningOffense`  | Tuning sample offense      |                 |
+| `TuningSurvival` | Tuning sample survival     |                 |
+
+### Tiers
+
+Add `T[Tier]` after items can specify its tier.  
+在商品后添加 `T[Tier]` 可以指定稀有度。
 
 | Item       | Available tires 可用的稀有度         | Examples 示例                   |
 | ---------- | ----------------------------------- | ------------------------------  |
 | Box        | `1-4`(General, Merit), `3-4`(Guild), `1`(Medal) | `BoxT1`, `BoxT4`    |
-| Book       | `1-3`(General), `2-3`(Guild, Medal) | `BookT3`, `BookRedT3`           |
+| Book       | `1-3`(General), `2-3`(Guild, Medal), `4` (Voucher) | `BookT3`, `BookRedT3`           |
 | Food       | `1, 2, 4-6`(General), `4-6`(Guild)  | `FoodT1`, `FoodT6`              |
 | Plate      | `1-3`(General), `2-4`(Guild)        | `PlateT4`, `PlateGeneralT3`     |
 | Retrofit   | `1-3`(Medal), `2-3`(Guild)          | `RetrofitT3`, `RetrofitDDT3`    |
 | Bulin      | `1-2`(Medal, Merit)                 | `BulinT1`, `BulinT2`            |
+| Logger     | `5-6`(Voucher)                      | `LoggerT5`, `LoggerT6`          |
+| Tuning     | `2`(Voucher)                        | `TuningT2`                      |
 
 **`BoxT1` in Medal shop is `Submarine Tech Box`.**  
 **兑换商店中的 `深海潜航新手装备箱` 是 `BoxT1`。**
@@ -184,4 +208,10 @@ Cube > Bulin > BoxT3
 
 ```
 Chip > Array
+```
+
+### Voucher shop
+
+```
+LoggerAbyssal > LoggerObscure > HECombatPlan > Tuning > Book > Coin
 ```
