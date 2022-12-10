@@ -105,12 +105,12 @@
 | `LoggerAbyssal` | Abyssal zone logger       |                 |
 | `LoggerObscure` | Obscure zone logger       |                 |
 
-| Tuning type      | Description                | 描述            |
-| ---------------- | -------------------------- | --------------- |
-| `Tuning`         | Any types of Tuning sample |                 |
-| `TuningCombat`   | Tuning sample combat       |                 |
-| `TuningOffense`  | Tuning sample offense      |                 |
-| `TuningSurvival` | Tuning sample survival     |                 |
+| Tuning type      | Description                | 描述              |
+| ---------------- | -------------------------- | ---------------  |
+| `Tuning`         | Any types of Tuning sample | 任意类型的效能样本 |
+| `TuningCombat`   | Tuning sample combat       | 效能样本-攻击     |
+| `TuningOffense`  | Tuning sample offense      | 效能样本-耐久     |
+| `TuningSurvival` | Tuning sample survival     | 效能样本-恢复     |
 
 ### Tiers
 
@@ -204,13 +204,13 @@ DRBP > PRBP > BookRed > BookYellow > Bulin > RetrofitT3 > PlateGeneralT3 > Food
 Cube > Bulin > BoxT3
 ```
 
-### Core shop
+### Core shop 核心商店
 
 ```
 Chip > Array
 ```
 
-### Voucher shop
+### Voucher shop 大世界白票商店
 
 ```
 LoggerAbyssal > LoggerObscure > HECombatPlan > Tuning > Book > Coin
