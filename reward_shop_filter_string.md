@@ -60,8 +60,8 @@
 | Book         | Skill Books         | 舰艇教材     |
 | Coin         | Coin / Gold         | 物资        |
 | HECombatPlan | 2x Book / Plan      | 高效作战指令 |
-| Logger       | OS Loggers          | 所有坐标记录仪|
-| Tuning       | OS Tuning sample    | 所有效能样本  |
+| Logger       | OS Loggers          | 坐标记录仪 | 
+| Tuning       | OS Tuning sample    | 效能样本  |
 
 ## Select type/tier
 
