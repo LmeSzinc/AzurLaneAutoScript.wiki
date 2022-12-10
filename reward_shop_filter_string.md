@@ -48,20 +48,20 @@
 | Bulin      | Bulin               | 布里     |
 | Cube       | Cube                | 魔方     |
 
-### Core shop
+### Core shop 核心商店
 | Expression | Description         | 描述     |
 | ---------- | ------------------- | ------- |
 | Chip       | Cognitive Chips     |心智单元  |
 | Array      | Cognitive Chips Ⅱ  |心智单元Ⅱ|
 
-### Voucher shop
-| Expression   | Description         | 描述    |
-| ----------   | ------------------- | ------- |
-| Book         | Skill Books         | 舰艇教材 |
-| Coin         | Coin / Gold         |         |
-| HECombatPlan | 2x Book / Plan      |         |
-| Logger       | OS Loggers          |         |
-| Tuning       | OS Tuning sample    |         |
+### Voucher shop 大世界每月白票商店
+| Expression   | Description         | 描述        |
+| ----------   | ------------------- | -------     |
+| Book         | Skill Books         | 舰艇教材     |
+| Coin         | Coin / Gold         | 物资        |
+| HECombatPlan | 2x Book / Plan      | 高效作战指令 |
+| Logger       | OS Loggers          | 所有坐标记录仪|
+| Tuning       | OS Tuning sample    | 所有效能样本  |
 
 ## Select type/tier
 
@@ -101,9 +101,9 @@
 
 | Logger type     | Description               | 描述            |
 | --------------- | ------------------------- | --------------- |
-| `Logger`        | Any types of logger       |                 |
-| `LoggerAbyssal` | Abyssal zone logger       |                 |
-| `LoggerObscure` | Obscure zone logger       |                 |
+| `Logger`        | Any types of logger       | 任意类型的坐标记录仪 |
+| `LoggerAbyssal` | Abyssal zone logger       | 海域坐标记录仪   |
+| `LoggerObscure` | Obscure zone logger       | 塞壬坐标记录仪   |
 
 | Tuning type      | Description                | 描述              |
 | ---------------- | -------------------------- | ---------------  |
@@ -210,7 +210,7 @@ Cube > Bulin > BoxT3
 Chip > Array
 ```
 
-### Voucher shop 大世界白票商店
+### Voucher shop 大世界每月白票商店
 
 ```
 LoggerAbyssal > LoggerObscure > HECombatPlan > Tuning > Book > Coin
