@@ -9,6 +9,7 @@
 * [Research Filter String [EN]](filter_string_en)
 * [Research Filter String [CN]](filter_string_cn)
 * [Reward shop filter string](reward_shop_filter_string)
+* [Onepush configuration [CN]](Onepush configuration [CN])
 
 **Development**
 
