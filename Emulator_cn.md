@@ -16,7 +16,9 @@
 
 蓝叠在国外模拟器市场有近乎垄断的地位，Alas 的 EN 开发和绝大部分 EN 用户正在使用蓝叠模拟器，建议使用。
 
-建议使用蓝叠5国际版，国际版的广告比较少，蓝叠中国版：https://www.bluestacks.cn/ ，蓝叠国际版 https://www.bluestacks.com/。注意不要下载蓝叠X，那个是云游戏不是模拟器。
+建议使用蓝叠5国际版，国际版的广告比较少，但是如果你人在国外的话，中国版的广告反而少，无论中国版和国际版都可以设置为简体中文，使用是没有区别的，去广告的原理就是广告跨墙就加载不出来了。
+
+蓝叠中国版：https://www.bluestacks.cn/ ，蓝叠国际版 https://www.bluestacks.com/ ，注意不要下载蓝叠X，那个是云游戏不是模拟器。
 
 蓝叠有蓝叠4和蓝叠5、Hyper-V 版和非 Hyper-V版、中国版和国际版，排列组合起来有非常多的版本，ADB设置的名称和位置可能和图里的不一样，仔细找到它并打开。
 
@@ -28,13 +30,13 @@
 
 与 Alas 相性最好，不需要额外设置就可以直接运行 Alas，Alas 的 CN 开发正在使用夜神模拟器，建议使用。
 
-建议使用夜神国际版，国际版的广告比较少，夜神模拟器中国版：https://www.yeshen.com/，夜神模拟器国际版：https://www.bignox.com/
+建议使用夜神国际版，国际版的广告比较少，夜神模拟器中国版：https://www.yeshen.com/ ，夜神模拟器国际版：https://www.bignox.com/
 
 ## ✅ 在MuMu模拟器上运行Alas
 
 完美支持。
 
-MuMu 模拟器国内版： https://mumu.163.com/，MuMu 模拟器国际版：https://www.mumuglobal.com/
+MuMu 模拟器国内版： https://mumu.163.com/ ，MuMu 模拟器国际版：https://www.mumuglobal.com/
 
 但需要注意的是：
 
@@ -51,7 +53,7 @@ MuMu 手游助手，又称MuMu星云引擎、黄MuMu，是已经被网易放弃�
 
 完美支持。
 
-MuMu 模拟器国内版： https://mumu.163.com/，MuMu 模拟器国际版：https://www.mumuglobal.com/
+MuMu 模拟器国内版： https://mumu.163.com/ ，MuMu 模拟器国际版：https://www.mumuglobal.com/
 
 但需要注意的是：
 
@@ -64,7 +66,7 @@ MuMu 模拟器国内版： https://mumu.163.com/，MuMu 模拟器国际版：htt
 
 支持，需要在模拟器 `设置` 处，将 `ADB 调试` 设置为 `开启本地连接`，但非常不建议使用雷电模拟器。
 
-雷电模拟器国内版：https://www.ldmnq.com/，雷电模拟器国际版：https://www.ldplayer.net/
+雷电模拟器国内版：https://www.ldmnq.com/ ，雷电模拟器国际版：https://www.ldplayer.net/
 
 使用雷电模拟器可能遇到以下问题，如果你不幸不到了这些问题，我们只会建议你换模拟器。
 
@@ -79,7 +81,7 @@ MuMu 模拟器国内版： https://mumu.163.com/，MuMu 模拟器国际版：htt
 
 支持，但不建议。
 
-逍遥模拟器国内版：https://www.xyaz.cn/，逍遥模拟器国际版：https://www.memuplay.com/
+逍遥模拟器国内版：https://www.xyaz.cn/ ，逍遥模拟器国际版：https://www.memuplay.com/
 
 如果在使用逍遥模拟器时出现点击不生效的情况，需要将控制方式设置为 `uiautomator2`。
 
