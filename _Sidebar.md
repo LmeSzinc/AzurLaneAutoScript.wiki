@@ -2,9 +2,9 @@
 
 * [Installation [EN]](Installation_en)
 * [Installation [CN]](Installation_cn)
+* [Installation With Docker [EN]](Installation_en_docker)
 * [FAQ [EN/CN]](FAQ_en_cn)
 * [Troubleshooting [EN]](Troubleshooting)
-* [Installation With docker [EN]](Installation_en_docker)
 * [Another Installation guide](Quick_guide)
 * [Research Filter String [EN]](filter_string_en)
 * [Research Filter String [CN]](filter_string_cn)
