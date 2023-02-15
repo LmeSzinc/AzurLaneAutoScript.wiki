@@ -4,6 +4,7 @@
 * [Installation [CN]](Installation_cn)
 * [Installation With Docker [EN]](Installation_en_docker)
 * [FAQ [EN/CN]](FAQ_en_cn)
+* [FAQ [JP]](FAQ_jp)
 * [Troubleshooting [EN]](Troubleshooting)
 * [Another Installation guide](Quick_guide)
 * [Research Filter String [EN]](filter_string_en)
