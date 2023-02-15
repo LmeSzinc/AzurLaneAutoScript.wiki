@@ -35,10 +35,6 @@ INFO | [Emotion recovered] 2020-06-26 23:42:00
 
 ## どうやって収穫と海域出撃を同時に実行するのか
 
-You don't need to do anything, This is automatic.
-
-When you running "Main", "Event", "Raid", Alas will check reward from time to time according to your settings.
-
 何もすることはありません。プラグインは自動的に処理できるのです。
 
 複数の機能をオンにした場合、Alasはお設定のコンフィグによって、自動的に実行隊列を作ります。
