@@ -249,3 +249,18 @@ SameT3 > SameT2 > SameT1
 > first
 ```
 
+## 强化舰船过滤器
+
+| 舰种 | 描述 |
+| ---- | ---- |
+| dd | 驱逐 |
+| ss | 潜艇 |
+| cl | 轻巡 |
+| ca | 重巡 |
+| bb | 战舰 |
+| cv | 航母 |
+| repair | 维修舰 |
+| others | 其他 |
+
+### 例子
+```dd > cl > ca > bb > ss > cv```
