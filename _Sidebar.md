@@ -10,6 +10,7 @@
 * [Research Filter String [EN]](filter_string_en)
 * [Research Filter String [CN]](filter_string_cn)
 * [Reward shop filter string](reward_shop_filter_string)
+* [Onepush configuration [EN]](Onepush-configuration-%5BEN%5D)
 * [Onepush configuration [CN]](Onepush-configuration-%5BCN%5D)
 
 **Development**
