@@ -3,6 +3,7 @@
 * [Installation [EN]](Installation_en)
 * [Installation [CN]](Installation_cn)
 * [Installation With Docker [EN]](Installation_en_docker)
+* [Emulator Support [CN]](Emulator_cn)
 * [FAQ [EN/CN]](FAQ_en_cn)
 * [FAQ [JP]](FAQ_jp)
 * [Troubleshooting [EN]](Troubleshooting)
