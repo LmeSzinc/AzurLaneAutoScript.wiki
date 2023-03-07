@@ -51,9 +51,9 @@ MuMu 模拟器国内版： https://mumu.163.com/ ，MuMu 模拟器国际版：ht
 
 MuMu 手游助手，又称MuMu星云引擎、黄MuMu，是已经被网易放弃的项目，~~下载链接在官网都找不到了~~，不建议使用。MuMu 手游助手不支持 ADB，所以无法运行Alas及所有基于 ADB 的脚本。
 
-## ✅ 在MuMu X模拟器上运行Alas 【非常推荐】
+## ✅ 在MuMu X模拟器上运行Alas【推荐】
 
-完美支持。MuMu X对较低配置的电脑支持更好，整体流畅度会提升。
+完美支持。MuMu X 对较低配置的电脑支持更好，整体流畅度会提升。
 
 MuMu 模拟器国内版： https://mumu.163.com/ ，MuMu 模拟器国际版：https://www.mumuglobal.com/
 
@@ -63,9 +63,9 @@ MuMu 模拟器国内版： https://mumu.163.com/ ，MuMu 模拟器国际版：ht
 2. 虽然 MuMu X 增加了模拟器多开，但还是不能多开运行，因为它们共享同一个 ADB 端口无法区分。
 3. 由于 MuMu 模拟器需要管理员权限启动，Alas 也需要以管理员权限启动才能启停 MuMu 模拟器。
 4. MuMu X 和 MuMu 6（老MuMu）也不能同时使用，因为他们共享同一个 ADB 端口无法区分。
-5. Alas不能使用auto主动连接到MuMu X ，需要填写正确的端口号 `127.0.0.1:7555`才能连接。
+5. Alas不能使用auto主动连接到MuMu X ，需要填写正确的端口号 `127.0.0.1:7555` 才能连接。
 
-## ⚠️ 在雷电模拟器上运行Alas
+## ⚠ 在雷电模拟器上运行Alas
 
 支持，需要在模拟器 `设置` 处，将 `ADB 调试` 设置为 `开启本地连接`，但非常不建议使用雷电模拟器。
 
@@ -88,7 +88,7 @@ MuMu 模拟器国内版： https://mumu.163.com/ ，MuMu 模拟器国际版：ht
 
 如果在使用逍遥模拟器时出现点击不生效的情况，需要将控制方式设置为 `uiautomator2`。
 
-## ⚠️ 在Win11 WSA上运行Alas
+## ⚠ 在Win11 WSA上运行Alas
 
 支持，但需要折腾。
 
@@ -165,7 +165,7 @@ https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Installation_en_docker
 
 建议阅读云手机+云服务器运行的相关章节。
 
-## ⚠️ 在安卓真机运行Alas
+## ⚠ 在安卓真机运行Alas
 
 支持，但需要折腾。
 
@@ -176,7 +176,7 @@ https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Installation_en_docker
 
 不过你仍然可以加 Alas QQ 群来获取这份远古教程，执行教程需要你有 Linux 命令行基础知识和一台骁龙 855 + 8GB 内存的安卓手机，配置不够的后果是 Alas 打开闪退。
 
-## ⚠️ 在安卓真机运行游戏+电脑运行Alas
+## ⚠ 在安卓真机运行游戏+电脑运行Alas
 
 支持，但需要折腾。
 
