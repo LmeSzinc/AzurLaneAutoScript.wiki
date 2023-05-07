@@ -62,5 +62,6 @@ YYYY-MM-DDTHH:mm:ss.sssZ | WARNING | Zone [xxx|XXXX] locked, neighbouring zones 
 <hr/>
 
 This is usually due to not modifying the game settings as required, especially the option to `Automatically Submit Items on Auto Search`, or having unfinished practice battles in the sea. Solution:
-- Modify [~~Game Settings~~]()(need i18n).
-- Clear `Last Zone Completed`, just rerun it.
+- Modify [Game Settings](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/README_en.md#modify-game-settings).
+- Clear `Last Zone Completed`, and just rerun it.
+
