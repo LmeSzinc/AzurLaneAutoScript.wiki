@@ -1,102 +1,66 @@
 # FAQ 常见问题
 
-Here list some frequently asked questions (FAQ).
-
 这里列举了一些常见问题.
 
-## Why Alas is not running 为什么Alas不运行
+Here list some frequently asked questions (FAQ).
 
-```
-INFO | No task pending
-INFO | Wait until 2021-10-27 21:10:54 for task `Commission`
-```
+## 舰队心情不足导致无法继续出击 | Not enough fleet emotions to continue the attack ([#1849](https://github.com/LmeSzinc/AzurLaneAutoScript/issues/1849))
 
-Because Alas has finished all the tasks, has nothing to do now, can only wait for commission, research, etc.
+以下情况会导致心情计算错误：
 
-因为 Alas 已经完成了所有任务，现在无事可干，只能等待委托科研等结束。
+  - 手动玩过游戏，Alas 无法追踪.
+  - 出击沉船扣 10 心情.
+  - Alas 内设置与游戏内不符, 例如设置了后宅二楼但是有一艘忘记放进二楼.
+  - 多个任务之间共享同一个角色.
 
-```
-CRITICAL | No task waiting or pending
-CRITICAL | Please enable at least one task
-```
+出现心情计算错误时需要：
+- 在游戏内后宅查看心情最低的角色的心情值，手动填入 Alas 内的心情设置中.
+<hr/>
+The following cases can lead to mood calculation errors:
 
-Just as the log said, you need to enable at least one task before running.
+  - Played the game manually, Alas could not track.
+  - Sinking ship when farming will reduce 10 emotions.
+  - The setting in Alas do not match the setting in game, such as setting the second floor of the dorm but forgetting to put one into the second floor.
+  - Share the same ship between multiple tasks.
 
-正如 log 里描述的，你需要开启至少一项任务才能开始运行。
+Need to be done when a mood calculation error occurs:
+- Check the lowest mood value of the ship in the dorm and fill in the mood setting in Alas.
 
+![Not enough fleet emotions](https://user-images.githubusercontent.com/80117830/201313401-1eed6178-bf4d-411d-950e-74ab6fbef1c6.png)
 
+## 没有符合委托要求的角色导致无法开始委托 | No ship matches the required for the commission which cannot be started ([#2460](https://github.com/LmeSzinc/AzurLaneAutoScript/issues/2460))
 
-## Why Alas get stuck in emotion recover 为什么Alas卡在心情回复里
+这是游戏策划的问题: 高级委托在玩家有一艘100级船的时候就会推送, 但委托又不能指派队伍中的角色.
 
-```
-INFO | Click ( 507, 457) @ C3
-INFO | Combat preparation.
-INFO | [Emotion recovered] 2020-06-26 23:42:00
-INFO | [Emotion recovered] 2020-06-26 23:42:00
-INFO | [Emotion recovered] 2020-06-26 23:42:00
-```
+避免这个问题有以下方式：
 
-Because Alas is waiting for mood recovered.
+- 将更多的船提升到 100 级.
+- 清空所有困难图编队, 只保留每日困难打的困难图的编队.
+- 清空活动 CD 图编队, 只保留要打的图的编队.
+- 清空共斗编队, 限界挑战编队等特殊活动的编队（如果有的话）.
+<hr/>
+This is a problem caused by the game planner: advanced commissions are pushed when the player has a level 100 ship, but commissions cannot be assigned to ships in the fleet.
 
-If you think this is not what you expected, please check your setting in "Mood control". If you want to continue even if it's red face, turn off "enable_emotion_reduce" and turn on "ignore_low_emotion_warn". If you changed your fleet by hand, update `Emotion Value` in `Emotion Settings`.
+Avoid this problem by:
 
-因为Alas正在等待心情回复.
+- Upgrade more ships to level 100.
+- Clear all the hard campaign fleet, only retain the hard campaign fleet to play the daily hard.
+- Clear the event CD campaign fleet and keep only the fleet of the campaign to be played.
+- Clear the fleet for special events such as Raid (if available).
+![](https://user-images.githubusercontent.com/56432386/230404498-2b5a07d8-fd2f-4a32-a80a-4fec6a911dc8.png)
+![](https://user-images.githubusercontent.com/56432386/230404599-2ebb89bd-b8f5-4898-b255-99731c64336c.png)
+## 月度开荒报错 | Opsi Explore report error([#2511](https://github.com/LmeSzinc/AzurLaneAutoScript/issues/2511))
 
-如果你认为这不是你希望的, 请检查你的"心情设置". 如果你希望红脸出击, 关掉"启用心情消耗", 并开启"无视红脸出击警告". 如果你手动调整了队伍, 在 `心情设置` 中更新 `心情值`.
-
-## How to Run Both Reward and Main 怎样同时运行主线图出击和收获
-
-You don't need to do anything, This is automatic.
-
-When you running "Main", "Event", "Raid", Alas will check reward from time to time according to your settings.
-
-你不需要做任何操作, 这是自动的
-
-当你运行"主线图", "活动图", "共斗活动"的时候, Alas会根据设置, 时不时地检查收获.
-
-
-
-## Starting from current page is not supported 不支持从当前界面启动
-
-```
-INFO | <<< UI ENSURE >>>
-INFO | Unknown ui page
-INFO | Unable to goto page_main
-WARNING | Starting from current page is not supported
-WARNING | Supported page: ['page_main', 'page_campaign', 'page_fleet', 'page_exercise', 'page_daily', 'page_event', 'page_sp', 'page_mission', 'page_raid']
-WARNING | Supported page: Any page with a "HOME" button on the upper-right
+```log
+YYYY-MM-DDTHH:mm:ss.sssZ | WARNING | Zone [xxx|XXXX] locked, neighbouring zones may not have been explored
 ```
 
-Please check your page in game when you starting Alas.
+`XXXX` 附近的某个海域无法完成。这通常是因为没有按要求修改游戏设置，特别是 `自律时自动提交道具` 的选项，或者是海域内有模拟战未完成。解决办法：
+- 修改 [游戏设置](https://github.com/LmeSzinc/AzurLaneAutoScript#%E4%BF%AE%E6%94%B9%E6%B8%B8%E6%88%8F%E8%AE%BE%E7%BD%AE).
+- 将 `上一次完成的区域` 设置清空，重新运行即可.
 
-Alas can goto the page it need automatically, but only allow starting at these pages: page_main, page_campaign, page_fleet, page_exercise, page_daily, page_event, page_sp, page_mission, page_raid. Alas can also start at any page with the "HOME" button on the upper-right. Most pages in game have that, except page_main itself, dorm, meowfficer.
+<hr/>
 
-请检查你在启动Alas时的游戏界面.
-
-Alas可以自动切换到需要的游戏界面, 但是只允许在这些界面下启动: 主界面, 出击, 编队, 演习, 每日, 活动, SP活动, 任务领取, 共斗活动. Alas也可以在右上角有"一键回港"按钮的界面下启动, 游戏中大部分界面都有这个按钮, 除了主界面本身, 后宅, 指挥喵.
-
-
-
-## Why Alas lost connection when I start another emulator 为什么我打开另一个模拟器时Alas会断开连接
-
-## adb server version (36) doesn't match this client (41); killing...
-
-Because you have 2 ADB in different versions.
-
-Different version of ADB will kill each other when starting. Chinese emulators (NoxPlayer, LDPlayer, MemuPlayer, MuMuPlayer) use their own adb, instead of the one in system PATH, so when they start they kill the adb.exe Alas is using. To solve this:
-
-- Replace the ADB in your emulator with the one Alas is using.
-
-  If you install Alas by Easy_install, find your ADB in `<your_alas_install_folder>\toolkit\Lib\site-packages\adbutils\binaries` . If you install Alas in the advanced way, find your ADB in system PATH. Then goto you emulator installation folder, replace `adb.exe` with yours.
-
-  Take NoxPlayer as an example. There are 2 ADB in nox install folder, `adb.exe` and `nox_adb.exe`. Make backup for these 2 files and delete them. Copy two `adb.exe` to your nox install folder, and rename them to `adb.exe` and `nox_adb.exe`.
-
-因为你有两个不同版本的ADB
-
-不同版本的ADB之间会互相结束对方. 国产模拟器 (夜神模拟器, 雷电模拟器, 逍遥模拟器, MuMu模拟器) 都会使用自己的ADB, 而不会使用配置在环境变量中的ADB. 所以当它们启动时, 就会结束Alas正在使用的 adb.exe. 解决这个问题:
-
-- 将模拟器中的ADB替换为Alas使用的ADB.
-
-  如果你使用傻瓜式安装包安装的Alas, 找到位于 `<你的Alas安装目录>\toolkit\Lib\site-packages\adbutils\binaries` 下的ADB. 如果你使用的高级方法安装的Alas, 找到位于环境变量中的ADB, 把它替换为你自己的.
-
-  以夜神模拟器为例, 夜神模拟器安装目录下有两个ADB,  `adb.exe` 和 `nox_adb.exe` 备份它们并删除. 复制两份 `adb.exe` 到夜神模拟器安装目录, 重命名为 `adb.exe` 和 `nox_adb.exe`.
+This is usually due to not modifying the game settings as required, especially the option to `Automatically Submit Items on Auto Search`, or having unfinished practice battles in the sea. Solution:
+- Modify [~~Game Settings~~]()(need i18n).
+- Clear `Last Zone Completed`, just rerun it.
