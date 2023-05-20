@@ -1,6 +1,7 @@
 # 错误推送设置
 Alas 使用 [Onepush](https://github.com/y1ndan/onepush) 提供消息推送。可接入各种消息平台，例如 Bark, ServerChan, Discord, 邮件等。
-支持列表见 [Onepush providers](https://github.com/y1ndan/onepush/tree/main/onepush/providers)
+支持列表见 [Onepush providers](https://github.com/y1ndan/onepush/tree/main/onepush/providers)  
+但要注意， [Onepush](https://github.com/y1ndan/onepush) 在Windows下使用时需要设置设备名称为英文（右键此电脑-属性-重命名这台电脑），不然可能会导致Python报错。
 
 ## 获取推送参数
 
