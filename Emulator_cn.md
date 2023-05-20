@@ -76,7 +76,7 @@ MuMu 模拟器国内版： https://mumu.163.com/ ，MuMu 模拟器国际版：ht
 1. ADB 连接报错 `unknown host service`。
 2. serial 在 `127.0.0.1:555X` 和 `emulator-555X` 之间横跳。
 3. 随机发生的屏幕上下翻转。
-4. 随机发生的控制不生效。
+4. 随机发生的控制不生效，模拟器控制方案里使用MaaTouch或ADB或许可以缓解这个问题。
 
 <img src="Emulator_cn.assets/LDPlayer_ADB.png" alt="LDPlayer_ADB" style="zoom: 67%;" />
 
