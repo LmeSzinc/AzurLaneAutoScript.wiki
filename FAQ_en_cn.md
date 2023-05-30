@@ -48,6 +48,11 @@ The known solutions:
  - Add ` --no-sandbox` (with space) after `Target(T):` in the `Alas.exe` shortcut's properties.
 
 
+![Desktop 2023 05 29 - 12 04 08 02 00_00_00-00_00_30~1](https://github.com/LmeSzinc/AzurLaneAutoScript/assets/53519746/dfc05c4b-0452-4ab3-8e16-4b08f5b64770)
+
+https://user-images.githubusercontent.com/101307391/231963934-79468985-c5fb-46de-99e2-97b32b117408.mp4
+
+
 ## 舰队心情不足导致无法继续出击 | Not enough fleet emotions to continue the attack ([#1849](https://github.com/LmeSzinc/AzurLaneAutoScript/issues/1849))
 
 以下情况会导致心情计算错误：
