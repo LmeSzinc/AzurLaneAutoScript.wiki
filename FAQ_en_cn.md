@@ -4,6 +4,50 @@
 
 Here list some frequently asked questions (FAQ).
 
+## Alas 白屏 | Display white screen when opening Alas ([#876](https://github.com/LmeSzinc/AzurLaneAutoScript/issues/876))
+由未知原因引起的问题. (~~electron特性~~)
+
+可以尝试以下操作:
+ - Ctrl + R 刷新
+ - 打开 Alas 根目录下的 `console.bat` 或者任何命令行终端, 运行命令 [`netsh winsock reset`](https://support.microsoft.com/zh-cn/windows/%E4%BF%AE%E5%A4%8D-windows-%E4%B8%AD%E7%9A%84%E4%BB%A5%E5%A4%AA%E7%BD%91%E8%BF%9E%E6%8E%A5%E9%97%AE%E9%A2%98-2311254e-cab8-42d6-90f3-cb0b9f63645f) 并重启电脑
+ - 在 `config/deploy.yaml` 中禁用 reload ([`EnableReload: false`](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/config/deploy.template.yaml#L88-L91))
+ - 重装 Alas
+ - 打开 `console.bat` 运行命令
+  `python gui.py`  
+  当出现
+  `INFO:     Uvicorn running on http://0.0.0.0:22267 (Press CTRL+C to quit)`
+  时在浏览器中打开 http://127.0.0.1:22267
+
+<hr/>
+
+This is a problem caused by an unknown cause. (~~electron's feature~~)
+
+Try the following:
+ - Ctrl + R to refresh
+ - Open `console.bat` in the Alas root folder or any terminal and run [`netsh winsock reset`](https://support.microsoft.com/zh-cn/windows/%E4%BF%AE%E5%A4%8D-windows-%E4%B8%AD%E7%9A%84%E4%BB%A5%E5%A4%AA%E7%BD%91%E8%BF%9E%E6%8E%A5%E9%97%AE%E9%A2%98-2311254e-cab8-42d6-90f3-cb0b9f63645f) then restart your computer
+ - Disable reload ([`EnableReload: false`](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/config/deploy.template.yaml#L88-L91)) in `config/deploy.yaml`
+ - Reinstall Alas
+ - Open `console.bat` and run `python gui.py`. Open http://127.0.0.1:22267 when `INFO:     Uvicorn running on http://0.0.0.0:22267 (Press CTRL+C to quit)` appears.
+
+
+## Alas 引导完成后闪退 | Alas crashes after boot completion ([#2481](https://github.com/LmeSzinc/AzurLaneAutoScript/issues/2481))
+由未知原因引起的问题. (~~Chromium 特性~~)
+
+将会在未来某个版本修复.
+
+目前已知的解决办法:
+ - 在 `Alas.exe` 快捷方式属性里的 `目标(T):` 后面加上 ` --no-sandbox` (带空格)
+
+<hr/>
+
+This is a problem caused by an unknown cause. (~~Chromium's feature~~)
+
+Will be fixed in a future version
+
+The known solutions:
+ - Add ` --no-sandbox` (with space) after `Target(T):` in the `Alas.exe` shortcut's properties.
+
+
 ## 舰队心情不足导致无法继续出击 | Not enough fleet emotions to continue the attack ([#1849](https://github.com/LmeSzinc/AzurLaneAutoScript/issues/1849))
 
 以下情况会导致心情计算错误：
