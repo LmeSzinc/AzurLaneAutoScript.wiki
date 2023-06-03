@@ -24,7 +24,7 @@
 对于国内用户，主要需要修改两处，其他保持默认即可。
 
 ```
-Repository: 'https://e.coding.net/llop18870/alas/AzurLaneAutoScript.git'
+Repository: 'git://git.lyoko.io/AzurLaneAutoScript'
 ```
 
 ```
