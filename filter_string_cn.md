@@ -44,7 +44,7 @@
 | S3         |  三期科研 |
 | S4         |  四期科研 |
 | S5         |  五期科研 |
-
+| S6         |  六期科研 |
 
 ### Genre
 
@@ -79,6 +79,14 @@ DR|PRY
 |Izumo          | 出云     |Azuma          | 吾妻       |Mainz          | 美因茨   |August         | 奥古斯特 |Chkalov        | 契卡洛夫 |
 |Roon           | 罗恩     |Friedrich      | 腓特烈大帝 |Odin           | 奥丁     |MarcoPolo      | 马可波罗 |Brest          | 布雷斯特 |
 |SaintLouis     | 路易九世 |Gascogne       | 加斯科涅    |
+
+| S6Name          | 六期舰娘名称|
+| ------------- | ------- |
+|Kearsarge        | 奇尔沙治   |
+|Shimanto        | 四万十     |
+|Schultz        | 弗郎西斯卡·舒伯特     |
+|Hindenburg          | 兴登堡     |
+|Flandre          | 弗兰德尔     |
 
 ### Duration
 
