@@ -245,13 +245,17 @@ pip install -r D:\AzurLaneAutoScript\requirements.txt -i https://pypi.douban.com
 > ```
 > python -m pip install --upgrade pip
 > ```
+
 > 如果你在安装 Python-Levenshtein 的时候遇到 Microsoft Visual C++ 14.0 is required，可以在 [这里](https://www.lfd.uci.edu/~gohlke/pythonlibs/) 下载它的 wheel 文件，然后用 pip 安装
 >
 > ```
 > pip install python_Levenshtein-0.12.0-cp37-cp37m-win_amd64.whl
 > ```
+
 #### Mac版
+
 python 版本必须为 3.7.6，假设你刚才clone的目录为`/Users/你的用户名/Desktop`，（本文默认python3为python3.7, 因为你的mac可能不只有一个python3, 如果执行python3发现版本不为3.7.6时，将命令中python3换为python3.7, pip3换成pip3.7）
+
 ```
 先进入文件夹
 cd AzurLaneAutoScript
@@ -265,16 +269,25 @@ source alas_venv/bin/activate
 安装依赖(清华源)，遇到了 pip 需要更新的问题解决方法同上
 pip3 install -r requirements-in.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
 ```
+
 ### 准备模拟器
+
 1. 选择一款模拟器，并在上面安装碧蓝航线，模拟器分辨率设置为 `1280x720` 。
+
    不要使用 Mumu 手游助手（俗称黄 Mumu），因为它没有 ADB。
+
    经测试，主流模拟器在高配电脑上无显著性能差异，如果你已经在使用一款模拟器了，也不需要更换。
+
    > 如果你使用的是雷电模拟器（LDPlayer）或者蓝叠模拟器（BlueStacks）等，需要在模拟器的设置中启用 ADB。
+
    > Mac版Mumu的分辨率若设置为1280x720仍不成功需要按照它提示的内容进行等比例缩放
    >
    > ​	如：提示为1664x936，则1664/1280 = 1.3，1280/1.3 向上取整为985；720/1.3 向上取整为554，故须设置为985x554
+
 2. 配置 ADB。
+
    在 [这里](https://developer.android.com/studio/releases/platform-tools) 获取最新的 ADB，并把它配置于环境变量中。
+
    > 由于新版macOS不支持直接将文件放入/usr/bin中，提供两种结局方案：
    >
    > ​	1、关闭SIP文件保护系统后再放进去（不推荐，故不进行教学）；
@@ -284,48 +297,70 @@ pip3 install -r requirements-in.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
    > ​			如：我在`/Users/你的用户名`下创建文件夹`bin`存放adb，则在环境变量文件中添加
    >
    > ​					`PATH=$HOME/bin/:$PATH` 即可，篇幅有限故不做赘述，不明白上网搜索即可
+
 3. 替换模拟器的 ADB。
+
    由于国产模拟器都带有私改的 ADB，而不同版本的 ADB 会互相结束对方。为了避免这个问题，需要统一使用最新的 ADB。前往你的模拟器的安装根目录，寻找 `adb.exe`，用刚才配置于环境变量中的 ADB 替换它。如果你装有多款模拟器，建议全部都替换掉，以防止你在打开其他模拟器的时候 ADB 的连接被断开。
+
    以夜神模拟器为例，夜神模拟器安装目录下有两个 ADB，`adb.exe` 和 `nox_adb.exe` ，备份它们并删除。复制两份 `adb.exe` 到夜神模拟器安装目录，重命名为 `adb.exe` 和 `nox_adb.exe`。
+
    替换完成后，关闭你所有的模拟器，再重新打开，执行
+
 ```
 adb devices
 ```
+
 	如果你看到像下面的内容，说明替换成功：
+
 ```
 List of devices attached
 127.0.0.1:59865 device
 ```
+
 	如果你看到像这样的内容，说明替换失败，可能是有文件未替换：
+
 ```
 adb server version (36) doesn't match this client (41); killing...
 ```
+
 4. Mac替换模拟器的 ADB
+
    以Mumu模拟器为例，它在Mac中的adb存储路径为
+
    ```
    /Applications/NemuPlayer.app/Contents/MacOS/adb
    ```
+
    将这个adb用上一步中的`/Users/你的用户名/bin`中的adb替换即可
+
    替换完成后，关闭你所有的模拟器，再重新打开，执行
+
    ```
    adb devices
-
+   
    如果你看到像下面的内容，说明替换成功：(内容不一定一样，结构一样即可)
-
+   
    List of devices attached
    emulator-5554	device
-
+   
    如果你看到像这样的内容，说明替换失败，可能是有文件未替换：
    adb server version (36) doesn't match this client (41); killing...
    ```
+
 5. 安装 [uiautomator2](https://github.com/openatx/uiautomator2)，这是一个自动化测试的库。在安装前，需要先打开你要使用的模拟器。
+
 ```
 python -m uiautomator2 init
 ```
+
 	安装完成后，你会在模拟器中看到一个小黄车图标的应用，名为 `ATX`。
+
 ### 运行Alas前Mac还需要额外做的一步（如果你的adb是关闭SIP文件保护系统放进去的话则不需要执行）
+
 打开`AzurLaneAutoScript`目录下的`module/device/connection.py`，先进行备份
+
 然后
+
 ```
 在第13行：
 adb_binary_list = [
@@ -342,29 +377,44 @@ adb_binary_list = [
         '/usr/bin/adb',
         '/Users/你的用户名/bin/adb',
     ]
-
+    
 第142行：
 if self.adb_binary == '/usr/bin/adb':
 改成：
 if self.adb_binary == '/usr/bin/adb' or self.adb_binary == '/Users/你的用户名/bin/adb':
 ```
+
 保存文件即可
+
 ### 运行 Alas
+
 1. 在激活虚拟环境后，执行：
+
 ```
 python gui.py
 ```
+
 	然后你就可以在 `http://127.0.0.1:{port}` 访问 Alas，port 默认是 22267。
+
 2. 参照 “开始使用 Alas” 一节，进行设置。
+
 ### 使用桌面客户端
+
 桌面客户端是跨平台的，Windows，Mac 和 Linux 系统下均可以构建。
+
 1. 进入 `webapp` 目录，安装依赖
+
 ```
 yarn
 ```
+
 2. 构建桌面客户端
+
 ```
 yarn run compile
 ```
+
 	然后你可以在 `webapp/dist/{platform}` 下找到打包好的客户端
+
 3. 参照 “从手动安装的 Alas 迁移” 一节，创建快捷方式，开始使用。
+
