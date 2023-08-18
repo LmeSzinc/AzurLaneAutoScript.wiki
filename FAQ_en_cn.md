@@ -36,7 +36,10 @@ Try the following:
 将会在未来某个版本修复.
 
 目前已知的解决办法:
- - 在 `Alas.exe` 快捷方式属性里的 `目标(T):` 后面加上 ` --no-sandbox` (带空格)
+  1. 打开 Alas 根目录下的 `\toolkit\WebApp` 文件夹，右键 `alas.exe` 创建桌面快捷方式. 回到桌面，右键刚刚创建的快捷方式，打开属性
+  2. 在 `目标(T)` 的输入路径的最后面加上 ` --no-sandbox`，注意不要遗漏前面的空格
+  3. 在 `起始位置(S)` 的输入框中，你会看到如 `D:\...\AzurLaneAutoScript\toolkit\WebApp` 的路径，删除 `\toolkit\WebApp`，确保路径只到 Alas 的根目录文件夹
+  4. 通过这个快捷方式启动 Alas
 
 <hr/>
 
@@ -45,8 +48,10 @@ This is a problem caused by an unknown cause. (~~Chromium's feature~~)
 Will be fixed in a future version
 
 The known solutions:
- - Add ` --no-sandbox` (with space) after `Target(T):` in the `Alas.exe` shortcut's properties.
-
+ 1. Go to `\toolkit\WebApp`, right click `alas.exe` and create a desktop shortcut. Back to the desktop, right-click the shortcut just created and open the properties
+ 2. Add ` --no-sandbox` at the end of the path in `Target (T)`, be careful not to miss the space in front
+ 3. Delete `\toolkit\WebApp` at the end of the path in `Start in (S)`, make sure the path is only to the root directory of Alas
+ 4. Launch Alas via this shortcut
 
 ![Desktop 2023 05 29 - 12 04 08 02 00_00_00-00_00_30~1](https://github.com/LmeSzinc/AzurLaneAutoScript/assets/53519746/dfc05c4b-0452-4ab3-8e16-4b08f5b64770)
 
