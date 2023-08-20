@@ -10,6 +10,8 @@ This doc will show how to write "filter string" to choose research projects.
 | S2         | research series 2 | 二期科研 |
 | S3         | research series 3 | 三期科研 |
 | S4         | research series 4 | 四期科研 |
+| S5         | research series 5 | 五期科研 |
+| S6         | research series 6 | 六期科研 |
 
 ## Select project type
 
@@ -52,6 +54,11 @@ This doc will show how to write "filter string" to choose research projects.
 | Harbin | Harbin | 滨江 |
 | Chkalov | Chkalov | 契卡洛夫 |
 | Brest | Brest | 布雷斯特 |
+| Kearsarge | Kearsarge | 奇尔沙治 |
+| Shimanto | Shimanto | 四万十 |
+| Schultz | Felix Schultz | 弗郎西斯卡·舒伯特 |
+| Hindenburg | Hindenburg | 兴登堡 |
+| Flandre | Flandre | 弗兰德尔 |
 
 ## Select research duration
 
