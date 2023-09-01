@@ -108,6 +108,14 @@ MuMu 模拟器国内版： https://mumu.163.com/
 
 WSA 现在还是有一堆的 bug 微软也不修，对于普通的游戏玩家，我们非常建议卸载 WSA、关闭 Hyper-V、并使用模拟器。
 
+## ⚠ 在Waydroid运行Alas
+
+支持，但需要折腾。
+
+x86 架构必须安装 houdini/libndk 才可进入游戏，由于 Waydroid 默认 data/obb 权限设置问题，进入游戏会黑屏，需要设置为 777 才可解决
+
+有时候重启会变成窗口模式
+
 ## ✅ 在AVD上运行Alas
 
 支持，但需要折腾。
