@@ -108,11 +108,13 @@ MuMu 模拟器国内版： https://mumu.163.com/
 
 WSA 现在还是有一堆的 bug 微软也不修，对于普通的游戏玩家，我们非常建议卸载 WSA、关闭 Hyper-V、并使用模拟器。
 
-## ⚠ 在Waydroid运行Alas
+## ⚠ 在Waydroid上运行Alas
 
 支持，但需要折腾。
 
-x86 架构必须安装 houdini/libndk 才可进入游戏，由于 Waydroid 默认 data/obb 权限设置问题，进入游戏会黑屏，需要设置为 777 才可解决。
+x86 架构必须安装 houdini/libndk 转译器才可以安装并进入游戏。
+
+由于 Waydroid 默认 data/obb 权限设置问题，初次打开或有时候更新之后进入游戏会黑屏，需要设置为 777 才可解决。
 
 有时候重启会变成窗口模式。
 
@@ -182,6 +184,8 @@ https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Installation_en_docker
 不能。
 
 模拟器需要 GPU 才能运行，带 GPU 的云服务器大概是 600 元/月起步，另外不少云服务器厂商是不允许用户进行二次虚拟化的，所以无法运行模拟器。
+
+虽然 Waydroid 支持使用仅 CPU 运行且不需要虚拟化，但是由于 CPU 渲染速度过慢且由于有些厂家使用 lxc 架构，无法启用 Waydroid 所需要的 Ashmem/MemFD 和 Binder 模块，故非常不建议使用。
 
 建议阅读云手机+云服务器运行的相关章节。
 
