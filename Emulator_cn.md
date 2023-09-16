@@ -142,7 +142,7 @@ AVD：https://developer.android.com/studio/run/managing-avds
 
 https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Installation_en_docker
 
-## ✅ 在星界链云手机上运行游戏+在云服务器上运行Alas【推荐】
+## ✅ 在星界链云手机上运行游戏+在云服务器上运行Alas
 
 支持。
 
@@ -168,6 +168,16 @@ https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Installation_en_docker
 
 1. 在公网ADB上不能使用带有 `_nc` 后缀的截图方案，一般使用 `ascreencap` 截图和 `minitouch` 点击。
 2. 云手机不是本地模拟器，不能使用 Alas 内的重启模拟器功能。
+
+## ✅ 在星界链云手机ALAS版本【推荐】
+
+支持。
+
+在[星界链](https://www.chinac.com/) 带 `全新升级` 标签的区域中，可以购买ALAS版本的星界链云手机，价格为40元，比同配置的畅玩版云手机贵2元，但无需租赁服务器运行ALAS，性价比大幅度提高。
+
+购买后按[星界链提供的教程](https://www.chinac.com/docs/help/anc/content/third/Alas)进行配置即可。
+
+但要注意的是，星界链ALAS版提供的ALAS程序无法自己修改代码，如果你有修改ALAS代码的需求，请谨慎购买。
 
 ## ✅ 在传统云手机上运行游戏+在云服务器上运行Alas
 
