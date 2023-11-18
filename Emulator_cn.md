@@ -177,8 +177,6 @@ https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Installation_en_docker
 
 购买后按[星界链提供的教程](https://www.chinac.com/docs/help/anc/content/third/Alas)进行配置即可。
 
-但要注意的是，星界链Alas版提供的Alas程序无法自己修改代码，如果你有修改Alas代码的需求，请谨慎购买。
-
 ## ✅ 在传统云手机上运行游戏+在云服务器上运行Alas
 
 支持，但需要折腾。
