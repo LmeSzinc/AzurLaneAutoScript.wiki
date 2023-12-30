@@ -116,7 +116,7 @@
 
 | Retrofit type | Description               | 描述           |
 | ------------- | ------------------------- | -------------- |
-| `Retrofit`    | Any types of retrofit     | 任意类型的教材 |
+| `Retrofit`    | Any types of retrofit     | 任意类型的图纸 |
 | `RetrofitDD`  | Destroyer retrofit        | 驱逐改造图纸   |
 | `RetrofitCL`  | Cruiser retrofit          | 巡洋改造图纸   |
 | `RetrofitBB`  | Battle ship retrofit      | 战列改造图纸   |
