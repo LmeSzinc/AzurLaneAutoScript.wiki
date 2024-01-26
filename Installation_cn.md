@@ -290,13 +290,34 @@ pip3 install -r requirements-in.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
 
    > 由于新版macOS不支持直接将文件放入/usr/bin中，提供两种结局方案：
    >
-   > ​	1、关闭SIP文件保护系统后再放进去（不推荐，故不进行教学）；
+   > ​	1、~关闭SIP文件保护系统后再放进去（不推荐，故不进行教学）；~
    >
    > ​	2、放入任意文件夹然后将该文件夹加入环境变量；
    >
    > ​			如：我在`/Users/你的用户名`下创建文件夹`bin`存放adb，则在环境变量文件中添加
    >
    > ​					`PATH=$HOME/bin/:$PATH` 即可，篇幅有限故不做赘述，不明白上网搜索即可
+
+或者你可以使用终端 或者 item2 并通过brew 安装
+```shell
+
+# 如果你没有安装brew 可以参考官方教程 [Homebrew — The Missing Package Manager for macOS (or Linux)](https://brew.sh/)
+$ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+
+# 国内可以使用 指定对应源
+$ /bin/zsh -c "$(curl -fsSL https://gitee.com/cunkai/HomebrewCN/raw/master/Homebrew.sh)"
+
+# 确认是否存在对应的安装包
+$ brew search android-tools
+$ brew search android-platform-tools
+
+# 可以参考 https://zhuanlan.zhihu.com/p/41381658
+# 或者直接安装
+$ brew install android-platform-tools --cask
+
+# brew安装后 默认位置会在 /opt/homebrew/bin/adb
+
+```
 
 3. 替换模拟器的 ADB。
 
@@ -375,13 +396,15 @@ adb_binary_list = [
         r'.\toolkit\Lib\site-packages\adbutils\binaries\adb.exe',
         r'.\python\Lib\site-packages\adbutils\binaries\adb.exe',
         '/usr/bin/adb',
-        '/Users/你的用户名/bin/adb',
+        '/Users/你的用户名/bin/adb', # 使用adb安装中方法2的补充这个
+        '/opt/homebrew/bin/adb'    # 使用brew安装的补充这个
     ]
     
 第142行：
 if self.adb_binary == '/usr/bin/adb':
 改成：
 if self.adb_binary == '/usr/bin/adb' or self.adb_binary == '/Users/你的用户名/bin/adb':
+或者 if self.adb_binary == '/usr/bin/adb' or self.adb_binary == '/opt/homebrew/bin/adb': 
 ```
 
 保存文件即可
