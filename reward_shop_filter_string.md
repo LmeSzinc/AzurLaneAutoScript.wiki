@@ -159,7 +159,7 @@ Add `T[Tier]` after items can specify its tier.
 | PlateRandom           | `4`                                                | `PlateRandomT4`                                      |
 | Retrofit              | `1-3`(Medal), `2-3`(Guild)                         | `RetrofitT3`, `RetrofitDDT3`                         |
 | Retrofit              | `1-3`(Medal), `2-3`(Guild)                         | `RetrofitT3`, `RetrofitDDT3`                         |
-| Tuning                | `2`(Voucher)                                       | `TuningT2`                                           |
+| Tuning                | `Tuning`(Voucher), `TuningSample`(Voucher)         | `TuningCombat` ,`   TuningSampleCombat`              |
 
 **`BoxT1` in Medal shop is `Submarine Tech Box`.**  
 **兑换商店中的 `深海潜航新手装备箱` 是 `BoxT1`。**
