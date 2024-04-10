@@ -13,11 +13,13 @@
 
 ### 获取自动安装包
 
-在 [Github Releases](https://github.com/LmeSzinc/AzurLaneAutoScript/releases) 下载最新的自动安装包，但不要下载源码的 zip 压缩包。
+在 [Github Releases](https://github.com/LmeSzinc/AzurLaneAutoScript/releases) 下载带有 AlasApp 字样的压缩包，注意不要下载 Source Code。国内用户请在群文件下载或下载带有 cn 字样的压缩包，此包已为国内用户配好环境所需设置。
 
 下载完成后解压安装包。完整安装将需要约 1.5 GB 的空间。
 
 ### 编辑安装设置
+
+下载带有 cn 字样压缩包的用户请跳过这一步。
 
 阅读安装配置文件 `config/deploy.yaml` 中的注释，并根据自己的情况修改。这被认作是 Alas 的使用门槛。
 
@@ -59,7 +61,7 @@ PypiMirror: 'https://pypi.tuna.tsinghua.edu.cn/simple'
 >
 > 这是因为国内的 pypi 镜像不稳定，你可以尝试重新打开 `Alas.exe`。如果问题未能解决，可以尝试其他国内镜像。
 >
-> - 清华源：`https://pypi.tuna.tsinghua.edu.cn/simple`
+> - 清华源：`https://pypi.tuna.tsinghua.edu.cn/simple` --此为 cn 包默认使用的镜像源
 > - 豆瓣源：`https://pypi.douban.com/simple/`
 > - 阿里源：`https://mirrors.aliyun.com/pypi/simple/`
 > - 通过搜索引擎获得更多的国内 pypi 镜像
@@ -101,6 +103,10 @@ taskkill /f /im python.exe
 
    <img src="Installation_cn.assets/emulator_2.png" alt="emulator_2" height="360" />
 
+3. 如果你使用的是 MuMu12，你需要在设置中关闭保活功能。
+   
+   <img src="Installation_cn.assets/emulator_mumu12.png" alt="emulator_3" height="360" />
+
 ### 进入 Alas
 
 双击打开 `Alas.exe`，即开始运行 Alas。
@@ -115,9 +121,14 @@ Alas 启动时，将自动检查更新，你不需要进行其他操作。绝大
 ### 修改 Alas 设置
 
 1. 在侧边栏中，选择 `Alas设置`。
-2. 根据帮助文本，修改 `模拟器 Serial`，`游戏包名`，`游戏服务器`。
+2. 根据帮助文本，修改 `模拟器 Serial`，`游戏客户端`，`游戏内服务器`，`模拟器设置`。
+3. 如果对以上配置项感到困惑，可以全部保留默认设置，alas 会自动识别你的环境。
 
-![usage_2](Installation_cn.assets/usage_2.png)
+- 对于 MuMu12 用户，建议让 alas 自动检测模拟器类型，并且你需要正确填写运行游戏的实例的 `Serial`，当启动模拟器后，这可以在 MuMu12 多开管理器右上角找到。
+
+![setting_1](Installation_cn.assets/setting_1_cn.png)
+![setting_2](Installation_cn.assets/setting_2_cn.png)
+![setting_2](Installation_cn.assets/emulator_mumu12_2.png)
 
 ### 运行性能测试
 

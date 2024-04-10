@@ -81,6 +81,10 @@ Install an emulator, and have Azur Lane installed.
 
    <img src="Installation_cn.assets/emulator_2.png" alt="emulator_2" height="360" />
 
+3. If you are using MuMu12, close `App keep alice`.
+
+   <img src="Installation_cn.assets/emulator_mumu12.png" alt="emulator_3" height="360" />
+
 ### Enter Alas
 
 Double click `Alas.exe` to start Alas.
@@ -95,9 +99,14 @@ When Alas starts, it will update automatically, you don't need to do anything. I
 ### Configure Alas
 
 1. Enter the `Alas` on sidebar.
-2. Configure your `Serial`, `Package Name` and `Game Server`, according to the help text.
+2. Configure your `Serial`, `Package Name`, `Game Server` and `Emulator Settings` according to the help text.
+3. If you are confused about the configurations, you can keep all the default settings and Alas will automatically recognize your environment.
 
-![usage_2](Installation_cn.assets/usage_2.png)
+- For MuMu12 users, Alas is recommended to detect the emulator type automatically by itself, and you will need to fill in the 'Serial' of the instance that runs the game. When running the emulator, it can be found in the upper right corner of `MultiPlayer`.
+
+![setting_1](Installation_cn.assets/setting_1_en.png)
+![setting_2](Installation_cn.assets/setting_2_en.png)
+![setting_2](Installation_cn.assets/emulator_mumu12_2.png)
 
 ### Run Performance Test
 
