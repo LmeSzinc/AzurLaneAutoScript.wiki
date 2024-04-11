@@ -2,7 +2,7 @@
 
 ## ⚙️ 更换设备运行时的注意事项【必看】
 
-1. 分辨率设置为 `1280x720`。
+1. 分辨率设置为 `1280x720`（不是这个分辨率则截图报错）。
 2. 按 [要求](https://github.com/LmeSzinc/AzurLaneAutoScript#%E4%BF%AE%E6%94%B9%E6%B8%B8%E6%88%8F%E8%AE%BE%E7%BD%AE) 修改游戏设置。
 3. 在新设备上配好当期 Meta 和往期 Meta 的出击阵容，因为游戏客户端的 Meta 阵容只保存在本地不是云同步的。这点非常重要，很多用户上云后都因为没有 Meta 队伍而报错。
 
@@ -35,7 +35,9 @@
 支持。但 MuMu 6 相较于 MuMu X 以及 MuMu 12，已经显得老旧，不推荐使用。
 
 
-MuMu 模拟器国内版： https://mumu.163.com/ ，MuMu 模拟器国际版：https://www.mumuglobal.com/
+MuMu 模拟器国内版： ~~https://mumu.163.com/~~ ，MuMu 模拟器国际版：https://www.mumuglobal.com/
+
+下载链接已经被官方下了。
 
 但需要注意的是：
 
@@ -78,6 +80,7 @@ MuMu 模拟器国内版： https://mumu.163.com/
 1. MUMU 12 和  MuMu X 和 MuMu 6（老MuMu）也不能同时使用。
 2. Alas 可以使用 `auto` 主动连接到MuMu 12 ，也可以多开分别填写ADB地址。
 3. 要使用 nemu ipc，需要手动填写正确的 `Serial`，这可以在模拟器启动后，在多开器右上角 ADB 字样的按钮中找到；需要填写正确的模拟器设置，建议配置好 `Serial` 后，将模拟器类型置于自动检测，让 Alas 自动配置。
+4. 需要关闭`后台应用保活功能`，否则容易报错。
 
 ![setting_2](Installation_cn.assets/emulator_mumu12_2.png)
 
