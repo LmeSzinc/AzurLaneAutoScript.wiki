@@ -1,5 +1,39 @@
 # 设备支持文档
 
+[⚙️ 更换设备运行时的注意事项【必看】](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Emulator_cn#%EF%B8%8F-%E6%9B%B4%E6%8D%A2%E8%AE%BE%E5%A4%87%E8%BF%90%E8%A1%8C%E6%97%B6%E7%9A%84%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9%E5%BF%85%E7%9C%8B)
+
+[✅ 在蓝叠模拟器上运行Alas【推荐】](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Emulator_cn#-%E5%9C%A8%E8%93%9D%E5%8F%A0%E6%A8%A1%E6%8B%9F%E5%99%A8%E4%B8%8A%E8%BF%90%E8%A1%8Calas%E6%8E%A8%E8%8D%90)
+
+[✅ 在夜神模拟器上运行Alas【推荐】](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Emulator_cn#-%E5%9C%A8%E5%A4%9C%E7%A5%9E%E6%A8%A1%E6%8B%9F%E5%99%A8%E4%B8%8A%E8%BF%90%E8%A1%8Calas%E6%8E%A8%E8%8D%90)
+
+[⚠ 在 MuMu 6（老MuMu）模拟器上运行Alas](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Emulator_cn#-%E5%9C%A8-mumu-6%E8%80%81mumu%E6%A8%A1%E6%8B%9F%E5%99%A8%E4%B8%8A%E8%BF%90%E8%A1%8Calas)
+
+[🚫 在MuMu手游助手上运行Alas](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Emulator_cn#-%E5%9C%A8mumu%E6%89%8B%E6%B8%B8%E5%8A%A9%E6%89%8B%E4%B8%8A%E8%BF%90%E8%A1%8Calas)
+
+[✅ 在MuMu X模拟器上运行Alas【推荐】](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Emulator_cn#-%E5%9C%A8mumu-x%E6%A8%A1%E6%8B%9F%E5%99%A8%E4%B8%8A%E8%BF%90%E8%A1%8Calas%E6%8E%A8%E8%8D%90)
+
+[✅ 在MuMu 12模拟器上运行Alas【推荐】](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Emulator_cn#-%E5%9C%A8mumu-12%E6%A8%A1%E6%8B%9F%E5%99%A8%E4%B8%8A%E8%BF%90%E8%A1%8Calas%E6%8E%A8%E8%8D%90)
+
+[⚠ 在雷电模拟器上运行Alas](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Emulator_cn#-%E5%9C%A8%E9%9B%B7%E7%94%B5%E6%A8%A1%E6%8B%9F%E5%99%A8%E4%B8%8A%E8%BF%90%E8%A1%8Calas)
+
+[⚠ 在逍遥模拟器上运行Alas](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Emulator_cn#-%E5%9C%A8%E9%80%8D%E9%81%A5%E6%A8%A1%E6%8B%9F%E5%99%A8%E4%B8%8A%E8%BF%90%E8%A1%8Calas)
+
+[⚠ 在Win11 WSA上运行Alas](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Emulator_cn#-%E5%9C%A8win11-wsa%E4%B8%8A%E8%BF%90%E8%A1%8Calas)
+
+[⚠ 在Waydroid上运行Alas](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Emulator_cn#-%E5%9C%A8waydroid%E4%B8%8A%E8%BF%90%E8%A1%8Calas)
+
+[✅ 在AVD上运行Alas](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Emulator_cn#-%E5%9C%A8avd%E4%B8%8A%E8%BF%90%E8%A1%8Calas)
+
+[✅ 在Mac上运行Alas](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Emulator_cn#-%E5%9C%A8mac%E4%B8%8A%E8%BF%90%E8%A1%8Calas)
+
+[✅ 在ARM架构CPU的Mac上运行Alas](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Emulator_cn#-%E5%9C%A8arm%E6%9E%B6%E6%9E%84cpu%E7%9A%84mac%E4%B8%8A%E8%BF%90%E8%A1%8Calas)
+
+[✅ 在Docker上运行Alas](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Emulator_cn#-%E5%9C%A8docker%E4%B8%8A%E8%BF%90%E8%A1%8Calas)
+
+[✅ 在星界链云手机上运行游戏+在云服务器上运行Alas](#-在星界链云手机上运行游戏在云服务器上运行alas)
+
+
+
 ## ⚙️ 更换设备运行时的注意事项【必看】
 
 1. 分辨率设置为 `1280x720`（不是这个分辨率则截图报错）。
