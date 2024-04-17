@@ -30,15 +30,16 @@
 
 ### Medal shop 兑换商店
 
-| Expression | Description             | 描述       |
-| ---------- | ----------------------- | ---------- |
-| Book       | Skill Books             | 舰艇教材   |
-| Food       | Foods                   | 后宅食物   |
-| Plate      | Plates                  | 强化部件   |
-| Retrofit   | Retrofit Blueprints     | 改造图纸   |
-| PR         | PRY Research Blueprints | 金科研图纸 |
-| DR         | DR Research Blueprints  | 彩科研图纸 |
-| Bulin      | Bulin                   | 布里       |
+| Expression      | Description             | 描述       |
+| --------------- | ----------------------- | ---------- |
+| Book            | Skill Books             | 舰艇教材   |
+| Food            | Foods                   | 后宅食物   |
+| Plate           | Plates                  | 强化部件   |
+| Retrofit        | Retrofit Blueprints     | 改造图纸   |
+| PR              | PRY Research Blueprints | 金科研图纸 |
+| DR              | DR Research Blueprints  | 彩科研图纸 |
+| Bulin           | Bulin                   | 布里       |
+| SpecializedCore | Specialized Core        | 特装核心   |  
 
 ### Merit shop 军需商店
 
@@ -57,13 +58,14 @@
 
 ### Voucher shop 大世界每月白票商店
 
-| Expression   | Description      | 描述         |
-| ------------ | ---------------- | ------------ |
-| Book         | Skill Books      | 舰艇教材     |
-| Coin         | Coin / Gold      | 物资         |
-| HECombatPlan | 2x Book / Plan   | 高效作战指令 |
-| Logger       | OS Loggers       | 坐标记录仪   |
-| Tuning       | OS Tuning sample | 效能样本     |
+| Expression   | Description       | 描述         |
+| ------------ | ----------------- | ------------ |
+| Book         | Skill Books       | 舰艇教材     |
+| Coin         | Coin / Gold       | 物资         |
+| HECombatPlan | 2x Book / Plan    | 高效作战指令 |
+| Logger       | OS Loggers        | 坐标记录仪   |
+| Tuning       | OS Tuning sample  | 效能样本     |
+| Fragment     | Crystal Fragments | 破碎的结晶   |
 
 ### OS shop 大世界港口商店
 
