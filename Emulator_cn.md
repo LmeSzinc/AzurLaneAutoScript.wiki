@@ -28,11 +28,11 @@
 
 [✅ 在Docker上运行Alas](#-在docker上运行alas)
 
-[✅ 在星界链云手机上运行游戏+在云服务器上运行Alas](#-在星界链云手机上运行游戏在云服务器上运行alas)
+[⚠ 使用星界链云手机Alas版本](#-使用星界链云手机alas版本)
 
-[✅ 在星界链云手机Alas版本【推荐】](#-在星界链云手机alas版本推荐)
+[⚠ 在星界链云手机上运行游戏+在云服务器上运行Alas](#-在星界链云手机上运行游戏在云服务器上运行alas)
 
-[✅ 在传统云手机上运行游戏+在云服务器上运行Alas](#-在传统云手机上运行游戏在云服务器上运行alas)
+[⚠ 在传统云手机上运行游戏+在云服务器上运行Alas](#-在传统云手机上运行游戏在云服务器上运行alas)
 
 [🚫 在云服务器上运行Alas](#-在云服务器上运行alas)
 
@@ -126,7 +126,7 @@ MuMu 模拟器国内版： https://mumu.163.com/
 
 ## ⚠ 在雷电模拟器上运行Alas
 
-支持，需要在模拟器 `设置` 处，将 `ADB 调试` 设置为 `开启本地连接`，但非常不建议使用雷电模拟器。
+支持，需要在模拟器 `设置` 处，将 `ADB 调试` 设置为 `开启本地连接`，同时将Alas的控制方案切换为MaaTouch或ADB，但非常不建议使用雷电模拟器。
 
 雷电模拟器国内版：https://www.ldmnq.com/ ，雷电模拟器国际版：https://www.ldplayer.net/
 
@@ -135,7 +135,7 @@ MuMu 模拟器国内版： https://mumu.163.com/
 1. ADB 连接报错 `unknown host service`。
 2. serial 在 `127.0.0.1:555X` 和 `emulator-555X` 之间横跳。
 3. 随机发生的屏幕上下翻转。
-4. 随机发生的控制不生效，模拟器控制方案里使用MaaTouch或ADB或许可以缓解这个问题。
+4. 随机发生的控制不生效，模拟器控制方案里使用MaaTouch或ADB或许可以解决这个问题。
 
 <img src="Emulator_cn.assets/LDPlayer_ADB.png" alt="LDPlayer_ADB" style="zoom: 67%;" />
 
@@ -189,9 +189,19 @@ AVD：https://developer.android.com/studio/run/managing-avds
 
 https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Installation_en_docker
 
-## ✅ 在星界链云手机上运行游戏+在云服务器上运行Alas
+## ⚠ 使用星界链云手机Alas版本
 
-支持。
+支持，但除非无法使用电脑，否则不推荐使用。
+
+星界链可以选择购买Alas版本的云手机，优点是无需依赖电脑与手机，但缺点是星界链的配置并不稳定，会遇到一些使用模拟器不会遇到的问题，同时解决起来也较为缓慢。
+
+如果确实不具备使用电脑的条件，可以考虑使用星界链云手机，[星界链](https://www.chinac.com/) 带 `全新升级` 标签的区域中，可以购买ALAS版本的星界链云手机，价格为40元，比同配置的畅玩版云手机贵2元，但无需租赁服务器运行Alas，性价比大幅度提高。
+
+购买后按[星界链提供的教程](https://www.chinac.com/docs/help/anc/content/third/Alas)进行配置即可。
+
+## ⚠ 在星界链云手机上运行游戏+在云服务器上运行Alas
+
+支持，但不推荐，原因同上。
 
 将游戏和 Alas 上云需要购买云手机和云服务器。[星界链](https://www.chinac.com/) 是目前唯一免费提供公网 ADB 的云手机厂商，所有基于 ADB 的脚本都可以完美迁移到星界链云手机上。云服务器可以购买腾讯云或者阿里云的，新用户首年只要大概几十块。Alas 对 CPU 和内存的要求很低，最低配置即可运行。
 
@@ -216,17 +226,9 @@ https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Installation_en_docker
 1. 在公网ADB上不能使用带有 `_nc` 后缀的截图方案，一般使用 `ascreencap` 截图和 `minitouch` 点击。
 2. 云手机不是本地模拟器，不能使用 Alas 内的重启模拟器功能。
 
-## ✅ 在星界链云手机Alas版本【推荐】
+## ⚠ 在传统云手机上运行游戏+在云服务器上运行Alas
 
-支持。
-
-在[星界链](https://www.chinac.com/) 带 `全新升级` 标签的区域中，可以购买ALAS版本的星界链云手机，价格为40元，比同配置的畅玩版云手机贵2元，但无需租赁服务器运行Alas，性价比大幅度提高。
-
-购买后按[星界链提供的教程](https://www.chinac.com/docs/help/anc/content/third/Alas)进行配置即可。
-
-## ✅ 在传统云手机上运行游戏+在云服务器上运行Alas
-
-支持，但需要折腾。
+支持，但需要折腾，且不推荐。
 
 不提供公网ADB服务的云手机我们都统称为传统云手机了，传统云手机需要与云服务器组虚拟局域网，参考 Perfare 的博客文章：https://www.perfare.net/archives/1804
 
