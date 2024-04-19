@@ -18,6 +18,7 @@
 
 * [Perspective [CN]](perspective)
 * [Perspective [EN]](perspective_en)
+* [Debug perspective [CN]](debug_perspective_cn)
 * [Debug perspective [EN]](debug_perspective_en)
 * [Item Statistics [EN]](item_statistics_en)
 * [1. Start](1.-Start)
