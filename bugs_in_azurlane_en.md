@@ -116,3 +116,19 @@ When switching the submarine zone, the icon in the strategy don't change.
 After a few battle the icon for calling submarine may not be loaded correctly. If you click on it, it back to normal, if you don't, this bug will still appear in next battle.
 
 ![combat_submarine_icon_bug](bugs_in_azurlane_en.assets/combat_submarine_icon_bug.png)
+
+> 显示或隐藏潜艇狩猎范围, 图标都不会改变
+
+![submarine_bug](bugs_in_azurlane_en.assets/submarine_bug.png)
+
+## Character Memory task bug
+
+> Appear time: Unknown
+>
+> Found time: 2024.04.27
+>
+> Fixed time: Not yet
+
+When there are multiple tasks for Character Memories named 'Acquire 3 Torpedo Tempura' , selecting 'Accept All' will cause the game to freeze.
+
+> 当存在多个提交3个鱼雷天妇罗的角色支线任务时，使用全部领取会导致游戏卡死
