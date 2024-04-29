@@ -129,6 +129,6 @@ After a few battle the icon for calling submarine may not be loaded correctly. I
 >
 > Fixed time: Not yet
 
-When there are multiple tasks for Character Memories named 'Acquire 3 Torpedo Tempura' , selecting 'Accept All' will cause the game to freeze.
+When there are multiple tasks for Character Memories named 'Acquire 3 Torpedo Tempura' , selecting 'Collect All' will cause the game to freeze.
 
 > 当存在多个提交3个鱼雷天妇罗的角色支线任务时，使用全部领取会导致游戏卡死
