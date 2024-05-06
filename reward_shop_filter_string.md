@@ -8,7 +8,7 @@
 
 | Expression | Description     | 描述         |
 | ---------- | --------------- | ------------ |
-| Box        | Equipment Boxes | 装备箱       |
+| Box        | Equipment Boxes | 科技箱       |
 | Book       | Skill Books     | 舰艇教材     |
 | Food       | Foods           | 后宅食物     |
 | Plate      | Plates          | 强化部件     |
@@ -19,12 +19,12 @@
 
 | Expression | Description             | 描述       |
 | ---------- | ----------------------- | ---------- |
-| Box        | Equipment Boxes         | 装备箱     |
+| Box        | Equipment Boxes         | 科技箱     |
 | Book       | Skill Books             | 舰艇教材   |
 | Food       | Foods                   | 后宅食物   |
 | Plate      | Plates                  | 强化部件   |
 | Retrofit   | Retrofit Blueprints     | 改造图纸   |
-| PR         | PRY Research Blueprints | 金科研图纸 |
+| PR         | PRY Research Blueprints | 金定向蓝图 |
 | Cat        | Cat Boxes               | 喵箱       |
 | Chip       | Cognitive Chips         | 心智单元   |
 
@@ -36,16 +36,16 @@
 | Food            | Foods                   | 后宅食物   |
 | Plate           | Plates                  | 强化部件   |
 | Retrofit        | Retrofit Blueprints     | 改造图纸   |
-| PR              | PRY Research Blueprints | 金科研图纸 |
-| DR              | DR Research Blueprints  | 彩科研图纸 |
+| PR              | PRY Research Blueprints | 金定向蓝图 |
+| DR              | DR Research Blueprints  | 彩定向蓝图 |
 | Bulin           | Bulin                   | 布里       |
-| SpecializedCore | Specialized Core        | 特装核心   |  
+| SpecializedCore | Specialized Core        | 特装原型   |  
 
 ### Merit shop 军需商店
 
 | Expression | Description     | 描述   |
 | ---------- | --------------- | ------ |
-| Box        | Equipment Boxes | 装备箱 |
+| Box        | Equipment Boxes | 科技箱 |
 | Bulin      | Bulin           | 布里   |
 | Cube       | Cube            | 魔方   |
 
@@ -56,7 +56,7 @@
 | Chip       | Cognitive Chips   | 心智单元   |
 | Array      | Cognitive Chips Ⅱ | 心智单元 Ⅱ |
 
-### Voucher shop 大世界每月白票商店
+### Voucher shop 大世界特别兑换商店（每月白票商店）
 
 | Expression   | Description       | 描述         |
 | ------------ | ----------------- | ------------ |
@@ -71,19 +71,19 @@
 
 | Expression                     | Description                       | 描述              |
 | ------------------------------ | --------------------------------- | ----------------- |
-| ActionPoint                    | Action Point                      | 行动力            |
+| ActionPoint                    | Action Point                      | 能源补给箱        |
 | CrystallizedHeatResistantSteel | Crystallized Heat Resistant Steel | 结晶化热强钢      |
 | DevelopmentMaterial            | Development Material              | 装备研发物资箱    |
 | EnergyStorageDevice            | Energy Storage Device             | 塞壬能源储存容器  |
 | GearDesignPlan                 | Gear Design Plan                  | 装备研发图纸      |
-| GearPart                       | Gear Part                         | 突破部件          |
+| GearPart                       | Gear Part                         | 装备突破部件      |
 | Logger                         | OS Loggers                        | 坐标记录仪        |
 | METARedBook                    | META General Tactics Books        | META 通用战术教材 |
 | NanoceramicAlloy               | Nanoceramic Alloy                 | 纳米陶铝合金      |
 | NeuroplasticProstheticArm      | Neuroplastic Prosthetic Arm       | 可塑性机械臂      |
 | OrdnanceTestingReport          | Ordnance Testing Report           | 实验计划          |
 | PlateRandom                    | PlateRandom                       | 未知装备部件      |
-| PurpleCoins                    | Purple Coins                      | 紫币              |
+| PurpleCoins                    | Purple Coins                      | 特别兑换凭证      |
 | RepairPack                     | RepairPack                        | 维修箱            |
 | SupercavitationGenerator       | Supercavitation Generator         | 超空泡发生器      |
 | Tuning                         | OS Tuning sample                  | 效能样本          |
@@ -245,7 +245,7 @@ Cube > Bulin > BoxT3
 Chip > Array
 ```
 
-### Voucher shop 大世界每月白票商店
+### Voucher shop 大世界特别兑换商店（每月白票商店）
 
 ```
 LoggerAbyssal > LoggerObscure > HECombatPlan > Tuning > Book > Coin
