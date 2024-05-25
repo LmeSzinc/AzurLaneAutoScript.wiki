@@ -3,6 +3,10 @@
 #### Discord
 [![](https://img.shields.io/discord/720789890354249748?logo=discord)](https://discord.gg/c3WwYWf)
 
+## 1. 安装
+
+
+
 如果你在寻找商店过滤器，请访问[reward_shop_filter_string](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/reward_shop_filter_string)
 
 如果你在寻找其他过滤器，请访问[filter_string_cn](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/filter_string_cn)
