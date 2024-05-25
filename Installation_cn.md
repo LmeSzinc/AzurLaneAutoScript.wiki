@@ -93,7 +93,9 @@ taskkill /f /im python.exe
 
 ### 设置模拟器
 
-安装一款模拟器，并在上面安装碧蓝航线。但不要使用 Mumu 手游助手（俗称黄 Mumu），因为它没有 ADB。
+安装一款模拟器，并在上面安装碧蓝航线。
+具体详见[设备支持文档【Emulator_cn】](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Emulator_cn)
+但不要使用 Mumu 手游助手（俗称黄 Mumu），因为它没有 ADB。
 
 1. 进入你的模拟器的设置，将分辨率设置为 `1280x720` 和 `平板模式` 。
 
