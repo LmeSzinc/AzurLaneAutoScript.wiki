@@ -1,6 +1,7 @@
 # 主页_中文
 
-#### Discord  [![](https://img.shields.io/discord/720789890354249748?logo=discord)](https://discord.gg/c3WwYWf)
+#### Discord
+[![](https://img.shields.io/discord/720789890354249748?logo=discord)](https://discord.gg/c3WwYWf)
 
 如果你在寻找商店过滤器，请访问[reward_shop_filter_string](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/reward_shop_filter_string)
 
