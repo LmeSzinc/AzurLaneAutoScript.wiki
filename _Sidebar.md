@@ -1,4 +1,5 @@
-[Home](Home)
+**[Home](Home)**
+**[Home_CN](Home_CN)**
 
 **Getting Started**
 
