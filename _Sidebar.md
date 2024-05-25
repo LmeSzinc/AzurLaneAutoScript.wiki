@@ -1,3 +1,5 @@
+* [Home](Home)
+
 **Getting Started**
 
 * [Installation [EN]](Installation_en)
