@@ -119,6 +119,23 @@ This is usually due to not modifying the game settings as required, especially t
 - Modify [Game Settings](https://github.com/LmeSzinc/AzurLaneAutoScript/blob/master/README_en.md#modify-game-settings).
 - Clear `Last Zone Completed`, and just rerun it.
 
+## [Import fails on Windows: ``ImportError: DLL load failed: The specified module could not be found.``](https://github.com/opencv/opencv-python?tab=readme-ov-file#frequently-asked-questions)
+
+将 Windows Server 升级至 2022 或者更新版本。
+
+<hr/>
+
+If the import fails on Windows, make sure you have [Visual C++ redistributable 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145) installed. If you are using older Windows version than Windows 10 and latest system updates are not installed, [Universal C Runtime](https://support.microsoft.com/en-us/help/2999226/update-for-universal-c-runtime-in-windows) might be also required.
+
+Windows N and KN editions do not include Media Feature Pack which is required by OpenCV. If you are using Windows N or KN edition, please install also [Windows Media Feature Pack](https://support.microsoft.com/en-us/help/3145500/media-feature-pack-list-for-windows-n-editions).
+
+If you have Windows Server 2012+, media DLLs are probably missing too; please install the Feature called "Media Foundation" in the Server Manager. Beware, some posts advise to install "Windows Server Essentials Media Pack", but this one requires the "Windows Server Essentials Experience" role, and this role will deeply affect your Windows Server configuration (by enforcing active directory integration etc.); so just installing the "Media Foundation" should be a safer choice.
+
+If the above does not help, check if you are using Anaconda. Old Anaconda versions have a bug which causes the error, see [this issue](https://github.com/opencv/opencv-python/issues/36) for a manual fix.
+
+If you still encounter the error after you have checked all the previous solutions, download [Dependencies](https://github.com/lucasg/Dependencies) and open the ``cv2.pyd`` (located usually at ``C:\Users\username\AppData\Local\Programs\Python\PythonXX\Lib\site-packages\cv2``) file with it to debug missing DLL issues.
+
+
 # 以下部分问题已经过时，仅供参考 | Some of the following questions are outdated and are for reference only
 
 ## Why Alas is not running 为什么Alas不运行
