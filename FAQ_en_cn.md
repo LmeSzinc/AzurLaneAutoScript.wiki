@@ -121,7 +121,7 @@ This is usually due to not modifying the game settings as required, especially t
 
 ## [Import fails on Windows: ``ImportError: DLL load failed: The specified module could not be found.``](https://github.com/opencv/opencv-python?tab=readme-ov-file#frequently-asked-questions)
 
-将 Windows Server 升级至 2022 或者更新版本。
+将 Windows Server 升级至 2022 或者更新版本。对于腾讯云服务器用户，请开启桌面体验。
 
 <hr/>
 
