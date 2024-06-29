@@ -33,6 +33,7 @@
 * [4.1. Detection objects](4.1.-Detection-objects)
 * [4.2. UI control](4.2.-UI-control)
 * [4.3. OCR](4.3.-OCR)
+* [4.4. State loop](4.4.-State-loop)
 * [5.1. Local Map](5.1.-Local-Map)
 * [5.2. Create globe Map](5.2.-Create-globe-Map)
 * [5.3. Globe Map](5.3.-Globe-Map)
