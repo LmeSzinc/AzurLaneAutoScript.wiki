@@ -45,6 +45,7 @@
 | S4         |  四期科研 |
 | S5         |  五期科研 |
 | S6         |  六期科研 |
+| S7         |  七期科研 |
 
 ### Genre
 
@@ -71,22 +72,22 @@ DR|PRY
 
 - 定向研发中的舰船名称
 
-| S1Name          | 一期舰娘名称| S2Name      | 二期舰娘名称 | S3Name          | 三期舰娘名称| S4Name      | 四期舰娘名称 |S5Name      | 五期舰娘名称 |
-| ------------- | ------- | -------------|-------  | ------------- | ------- | ------    |-------  |  ------    |-------  |
-|Neptune        | 海王星   |Seattle        | 西雅图     |Champagne      | 香槟     |Anchorage      | 安克雷奇 |Plymouth       | 普利茅斯 |
-|Monarch        | 君主     |Georgia        | 佐治亚     |Cheshire       | 柴郡     |Hakuryu        | 白龙     |Rupprecht      | 普鲁雷希特  |
-|Ibuki          | 伊吹     |Kitakaze       | 北风       |Drake          | 德雷克   |Agir           | 埃吉尔   |Harbin         | 哈尔滨   | 
-|Izumo          | 出云     |Azuma          | 吾妻       |Mainz          | 美因茨   |August         | 奥古斯特 |Chkalov        | 契卡洛夫 |
-|Roon           | 罗恩     |Friedrich      | 腓特烈大帝 |Odin           | 奥丁     |MarcoPolo      | 马可波罗 |Brest          | 布雷斯特 |
+| S1Name          | 一期舰娘名称| S2Name      | 二期舰娘名称 | S3Name          | 三期舰娘名称| S4Name      | 四期舰娘名称 |
+| ------------- | ------- | -------------|-------  | ------------- | ------- | ------    |-------  |
+|Neptune        | 海王星   |Seattle        | 西雅图     |Champagne      | 香槟     |Anchorage      | 安克雷奇 |
+|Monarch        | 君主     |Georgia        | 佐治亚     |Cheshire       | 柴郡     |Hakuryu        | 白龙     |
+|Ibuki          | 伊吹     |Kitakaze       | 北风       |Drake          | 德雷克   |Agir           | 埃吉尔   |
+|Izumo          | 出云     |Azuma          | 吾妻       |Mainz          | 美因茨   |August         | 奥古斯特 |
+|Roon           | 罗恩     |Friedrich      | 腓特烈大帝 |Odin           | 奥丁     |MarcoPolo      | 马可波罗 |
 |SaintLouis     | 路易九世 |Gascogne       | 加斯科涅    |
 
-| S6Name          | 六期舰娘名称|
-| ------------- | ------- |
-|Kearsarge        | 奇尔沙治   |
-|Shimanto        | 四万十     |
-|Schultz        | 弗郎西斯卡·舒伯特     |
-|Hindenburg          | 兴登堡     |
-|Flandre          | 弗兰德尔     |
+|S5Name         |五期舰娘名称 |S6Name     |六期舰娘名称      |S7Name   |七期舰娘名称     |
+|---            |---         |---        |---              |---      |---             |
+|Plymouth       | 普利茅斯    |Kearsarge  |奇尔沙治         |Napoli   | 那不勒斯        |
+|Rupprecht      | 普鲁雷希特  |Shimanto   |四万十           |Nakhimov | 纳希莫夫海军上将 |
+|Harbin         | 哈尔滨      |Schultz    |弗郎西斯卡·舒伯特 |Halford  | 哈尔福德        |
+|Chkalov        | 契卡洛夫    |Hindenburg |兴登堡           |Bayard   | 贝亚德          |
+|Brest          | 布雷斯特    |Flandre    |弗兰德尔         |Daisen   | 大山            |
 
 ### Duration
 
