@@ -59,6 +59,11 @@ This doc will show how to write "filter string" to choose research projects.
 | Schultz | Felix Schultz | 弗郎西斯卡·舒伯特 |
 | Hindenburg | Hindenburg | 兴登堡 |
 | Flandre | Flandre | 弗兰德尔 |
+| Napoli | Napoli | 那不勒斯 |
+| Nakhimov | Admiral Nakhimov | 纳希莫夫海军上将 |
+| Halford | Halford | 哈尔福德 |
+| Bayard | Bayard | 贝亚德 |
+| Daisen | Daise | 大山 |
 
 ## Select research duration
 
