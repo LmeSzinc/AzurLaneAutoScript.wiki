@@ -12,6 +12,7 @@ This doc will show how to write "filter string" to choose research projects.
 | S4         | research series 4 | 四期科研 |
 | S5         | research series 5 | 五期科研 |
 | S6         | research series 6 | 六期科研 |
+| S7         | research series 7 | 七期科研 |
 
 ## Select project type
 
@@ -63,7 +64,7 @@ This doc will show how to write "filter string" to choose research projects.
 | Nakhimov | Admiral Nakhimov | 纳希莫夫海军上将 |
 | Halford | Halford | 哈尔福德 |
 | Bayard | Bayard | 贝亚德 |
-| Daisen | Daise | 大山 |
+| Daisen | Daisen | 大山 |
 
 ## Select research duration
 
