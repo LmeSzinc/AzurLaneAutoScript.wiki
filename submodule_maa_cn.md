@@ -6,7 +6,7 @@
 
 ALAS 并不捆绑安装 MAA，你需要单独安装 MAA。
 
-1. 前往 MAA 的 [Release](https://github.com/MaaAssistantArknights/MaaAssistantArknights/releases) 下载最新的 `MaaBundle-v*.*.*.zip` ，并解压。
+1. 前往 MAA 的 [Release](https://github.com/MaaAssistantArknights/MaaAssistantArknights/releases) 下载最新的 `Maa-v*.*.*-YourOS-version.zip` ，并解压。
 
 ## 在 ALAS 中调用 MAA
 
@@ -26,7 +26,6 @@ ALAS 并不捆绑安装 MAA，你需要单独安装 MAA。
 5. 在侧边栏选择 `Maa 设置`。
 6. 按照帮助文本，设置 MAA。需要注意的是：
    - 明日方舟需要另外的模拟器实例运行，你不能在同一个模拟器实例上运行两个游戏。
-   - MAA 只支持明日方舟官服和Bilibili服，外服支持很差。
    - ALAS 调用 MAA 时你不能使用 MAA 本体。
 
 ![maa_add_4](submodule_maa_cn.assets/maa_add_4.png)
