@@ -3,7 +3,7 @@
 #### Discord
 [![](https://img.shields.io/discord/720789890354249748?logo=discord)](https://discord.gg/c3WwYWf)
 
-## 1. 安装
+## 1. 安装  [![](https://img.shields.io/github/downloads/LmeSzinc/AzurLaneAutoScript/total?color=4e4c97)](https://github.com/LmeSzinc/AzurLaneAutoScript/releases)
 
 去看[中文版安装教程](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Installation_cn)
 
