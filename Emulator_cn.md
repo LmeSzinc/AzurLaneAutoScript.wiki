@@ -1,12 +1,12 @@
 # 设备支持文档
 
+[✅ 在MuMu 12模拟器上运行Alas【推荐】](#-在mumu-12模拟器上运行alas推荐)
+
+[✅ 在雷电模拟器上运行Alas【推荐】](#-在雷电模拟器上运行alas推荐)
+
 [✅ 在蓝叠模拟器上运行Alas【推荐】](#-在蓝叠模拟器上运行alas推荐)
 
 [✅ 在夜神模拟器上运行Alas【推荐】](#-在夜神模拟器上运行alas推荐)
-
-[✅ 在MuMu 12模拟器上运行Alas【推荐】](#-在mumu-12模拟器上运行alas推荐)
-
-[⚠ 在雷电模拟器上运行Alas](#-在雷电模拟器上运行alas)
 
 [⚠ 在逍遥模拟器上运行Alas](#-在逍遥模拟器上运行alas)
 
@@ -40,6 +40,30 @@
 2. 按 [要求](https://github.com/LmeSzinc/AzurLaneAutoScript#%E4%BF%AE%E6%94%B9%E6%B8%B8%E6%88%8F%E8%AE%BE%E7%BD%AE) 修改游戏设置。
 3. 在新设备上配好当期 Meta 和往期 Meta 的出击阵容，因为游戏客户端的 Meta 阵容只保存在本地不是云同步的。这点非常重要，很多用户上云后都因为没有 Meta 队伍而报错。
 
+## ✅ 在MuMu 12模拟器上运行Alas【推荐】
+
+完美支持。MuMu 12 对较低配置的电脑支持更好，整体流畅度会提升。支持控制模拟器启动和重启。
+
+建议使用 3.8.13 版本或以上版本，因为从这个版本开始的MuMu增加了专属截图方案 `nemu_ipc`，拥有最快的速度和最少的占用。（MuMu 国际版、各种 XX 游戏专版不支持 nemu_ipc 截图）
+
+MuMu 模拟器国内版： https://mumu.163.com/ ，MuMu 模拟器国际版：https://www.mumuplayer.com/
+
+但需要注意的是：
+
+1. MUMU 12 和  MuMu X 和 MuMu 6（老MuMu）也不能同时使用。
+2. 关闭`后台挂机时保活运行` 。
+3. 关闭 `网络桥接模式` 。
+
+## ✅ 在雷电模拟器上运行Alas【推荐】
+
+完美支持，需要在模拟器 `设置` 处，将 `ADB 调试` 设置为 `开启本地连接`。
+
+雷电模拟器国内版：https://www.ldmnq.com/ ，雷电模拟器国际版：https://www.ldplayer.net/
+
+建议使用 9.0.78 版本或以上版本，因为从这个版本开始的雷电增加了专属截图方案 `ldopengl`，拥有最快的速度和最少的占用。（雷电国际版、Vulkan 版不支持 ldopengl 截图）
+
+<img src="Emulator_cn.assets/LDPlayer_ADB.png" alt="LDPlayer_ADB" style="zoom: 67%;" />
+
 ## ✅ 在蓝叠模拟器上运行Alas【推荐】
 
 支持。需要在模拟器 `设置` 中打开 `ADB调试`。
@@ -58,39 +82,9 @@
 
 支持。
 
-与 Alas 相性最好，不需要额外设置就可以直接运行 Alas。
-
-建议使用夜神国际版，国际版的广告比较少，夜神模拟器中国版：https://www.yeshen.com/ ，夜神模拟器国际版：https://www.bignox.com/
+夜神模拟器中国版：https://www.yeshen.com/ ，夜神模拟器国际版：https://www.bignox.com/
 
 但需要注意的是，夜神模拟器在设备性能一般的情况下表现会明显下滑，而在高配设备则几乎没有影响。
-
-## ✅ 在MuMu 12模拟器上运行Alas【推荐】
-
-完美支持。MuMu 12 对较低配置的电脑支持更好，整体流畅度会提升。支持控制模拟器启动和重启。
-
-建议使用 3.8.13 版本或以上版本，因为从这个版本开始的MuMu增加了专属截图方案 `nemu_ipc`，拥有最快的速度和最少的占用。
-
-MuMu 模拟器国内版： https://mumu.163.com/ ，MuMu 模拟器国际版：https://www.mumuplayer.com/
-
-但需要注意的是：
-
-1. MUMU 12 和  MuMu X 和 MuMu 6（老MuMu）也不能同时使用。
-4. 关闭`后台应用保活功能`。
-
-## ⚠ 在雷电模拟器上运行Alas
-
-支持，需要在模拟器 `设置` 处，将 `ADB 调试` 设置为 `开启本地连接`，同时将Alas的控制方案切换为MaaTouch或ADB，但非常不建议使用雷电模拟器。
-
-雷电模拟器国内版：https://www.ldmnq.com/ ，雷电模拟器国际版：https://www.ldplayer.net/
-
-使用雷电模拟器可能遇到以下问题，如果你不幸不到了这些问题，我们只会建议你换模拟器。
-
-1. ADB 连接报错 `unknown host service`。
-2. serial 在 `127.0.0.1:555X` 和 `emulator-555X` 之间横跳。
-3. 随机发生的屏幕上下翻转。
-4. 随机发生的控制不生效，模拟器控制方案里使用 MaaTouch 或许可以解决这个问题。
-
-<img src="Emulator_cn.assets/LDPlayer_ADB.png" alt="LDPlayer_ADB" style="zoom: 67%;" />
 
 ## ⚠ 在逍遥模拟器上运行Alas
 
