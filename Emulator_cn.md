@@ -22,6 +22,8 @@
 
 [✅ 在Docker上运行Alas](#-在docker上运行alas)
 
+[✅ 在安卓开发板上运行Alas](#-在安卓开发板上运行alas)
+
 [✅ 使用星界链云手机Alas版本](#-使用星界链云手机alas版本)
 
 [⚠ 在传统云手机上运行游戏+在云服务器上运行Alas](#-在传统云手机上运行游戏在云服务器上运行alas)
@@ -139,6 +141,15 @@ AVD：https://developer.android.com/studio/run/managing-avds
 支持，但需要折腾。
 
 https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Installation_en_docker
+
+## ✅ 在安卓开发板上运行Alas
+
+支持，但需要折腾。
+
+这里的安卓开发板或 ARM 开发板泛指：树莓派/香橙派等、RK3588等型号、爆改的废旧手机主板等。有两种运行方案，都需要有足够的动手能力。
+
+1. 方案一。开发版保留原来的安卓系统，在安卓系统上直接运行游戏，在安卓系统上安装 [Termux](https://f-droid.org/zh_Hans/packages/com.termux/)，在 Termux 内通过 [Androinix](https://github.com/AndronixApp/AndronixOrigin) 安装 Ubuntu20.04，在 Ubuntu 内安装 Alas（不要在 Termux 内直接安装 Alas，会有很多坑）。优点是使用体验与普通安卓设备相当，缺点是不能多开。
+2. 方案二。开发板上刷你喜欢的 linux 系统，通过 Waydroid 或 Redroid 运行游戏，通过 docker 运行 Alas。通过 Waydroid 或 Redroid 运行碧蓝航线建议参考群友 Zero 的 [博客文章](https://www.nyanners.moe/post/fix-rk3588-redroid-azur-lane-crash.html)，运行其他游戏没这个问题。优点是正统技术栈、可以多开而且还能开不少，缺点是更加折腾。
 
 ## ✅ 使用星界链云手机Alas版本
 
