@@ -24,7 +24,7 @@ For EN users, no need to modify, keep them as default.
 
 ### Use Installer
 
-Double click to open `Alas.exe`. It will do staffs from pulling repositories, install environments, to preparing ADB. Wait A few minutes, Alas Desktop App will be opened.
+Double click to open `Alas.exe`. It will do a few necessary things to get started: from pulling repositories, installing environments, to preparing ADB. Wait a few minutes and Alas Desktop App will be opened.
 
 If you encountered any trouble, check your deploy settings and re-open.
 
@@ -55,9 +55,9 @@ If you encountered any trouble, check your deploy settings and re-open.
 
 ## Uninstall Alas
 
-Everything in the installer are portable. Just delete them to uninstall. You can also copy an installed Alas to another computer, making use of this feature.
+Everything in the installer is portable. Just delete them to uninstall. You can also copy an installed Alas to another computer, making use of this feature.
 
-If files are occupied during the delete, open `console.bat` and try these commands.
+If files are occupied during the deletion, open `console.bat` and try these commands.
 
 ```
 adb kill-server
@@ -81,7 +81,7 @@ Install an emulator, and have Azur Lane installed.
 
    <img src="Installation_cn.assets/emulator_2.png" alt="emulator_2" height="360" />
 
-3. If you are using MuMu12, close `App keep alice`.
+3. If you are using MuMu12, disable `App keep alive`.
 
    <img src="Installation_cn.assets/emulator_mumu12.png" alt="emulator_3" height="360" />
 
@@ -89,7 +89,7 @@ Install an emulator, and have Azur Lane installed.
 
 Double click `Alas.exe` to start Alas.
 
-When Alas starts, it will update automatically, you don't need to do anything. In most situation, Alas is able to update itself by this way. But if there are big changes on Alas App, you will need to re-download and re-install.
+When Alas starts, it will update automatically, you don't need to do anything. In most situation, Alas is able to update itself in this way. But if there are big changes on Alas App, you will need to re-download and re-install.
 
 1. Choose your language.
 2. Select your first Alas instance.
@@ -139,16 +139,16 @@ When Alas starts, it will update automatically, you don't need to do anything. I
 
 
 
-## Immigrate from Old Alas App
+## Emigrate from Old Alas App
 
 Before re-installation, find deploy settings `config/deploy.yaml` and user setting `config/alas.json`. If you have multiple Alas running,  `config/*.json` are required, such as ``config/alas2.json``.
 
 Copy them to the `config` folder of new installer, and install as usual.
 
 
-## Immigrate from Manual Alas Installation
+## Immigrate to Manual Alas Installation
 
-If you are developing or going to develop Alas, you've probably have cloned the repository of Alas, created a virtual environment, installed the dependencies, and deployed ADB. There's no need to install them again.
+If you are developing or going to develop Alas, you've probably cloned the repository of Alas, created a virtual environment, installed the dependencies, and deployed ADB. There's no need to install them again.
 
 1. Copy the deploy settings `config/deploy.yaml` to the `config` folder of the Alas you've cloned. Edit  `GitExecutable`, `PythonExecutable`,  `AdbExecutable` in it.
 2. Find `toolkit/WebApp/alas.exe`, create a shortcut for it. Right click the shortcut, click `Properties`, change `Start at` to the folder of your Alas clone.
@@ -169,7 +169,7 @@ The essence of Alas App or the essence of Electron is Node.js server + Chromium 
 
 And you will be able to access Alas on `http://127.0.0.1:{port}` , port is 22267 by default.
 
-If you have a static public IP, you can access Alas on `http://{ip}:{port}` from other devices. If don't you will need a reverse proxy to expose a local server behind a NAT, such as [frp](https://github.com/fatedier/frp).
+If you have a static public IP, you can access Alas on `http://{ip}:{port}` from other devices. If not, you will need a reverse proxy to expose a local server behind a NAT, such as [frp](https://github.com/fatedier/frp).
 
 Notice: It's dangerous to expose Alas to the public network. Everyone is able to stop your Alas or edit your settings. What's worse, Alas can't defend injects and attacks.
 
@@ -314,5 +314,5 @@ yarn run compile
 
 ​	Then, desktop app will be available in `webapp/dist/{platform}`.
 
-3. Start using it. Create a short cut, referring to "Immigrate from Manual Alas Installation" part.
+3. Start using it. Create a short cut, referring to "Immigrate to Manual Alas Installation" part.
 
