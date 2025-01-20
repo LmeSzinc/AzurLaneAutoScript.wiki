@@ -186,6 +186,17 @@ message_type: private          # private 为私聊消息，group 为群聊消息
 # group_id: 12345678            # message_type 为 group 时需要
 ```
 
+### gotify
+
+> [文档](https://gotify.net/docs/pushmsg)
+
+```yaml
+provider: gotify
+url: http://gotify.example.com
+token: YOUR_TOKEN       # Applications Token
+```
+
+
 ### 自定义 Webhook
 ```yaml
 provider: custom
