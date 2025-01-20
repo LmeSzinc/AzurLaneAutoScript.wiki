@@ -161,11 +161,21 @@ token: xxxxxxxx
 
 ```yaml
 provider: gocqhttp
-endpoint": http://cqhttp.example.com:5700
+endpoint: http://cqhttp.example.com:5700
 access_token: YOUR_TOKEN
 message_type: private
 # user_id: 12345678
 # group_id: 12345678
+```
+
+### gotify
+
+> [Document](https://gotify.net/docs/pushmsg)
+
+```yaml
+provider: gotify
+url: http://gotify.example.com
+token: YOUR_TOKEN       # Applications Token
 ```
 
 ### Custom webhook
