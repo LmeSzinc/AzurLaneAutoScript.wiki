@@ -30,12 +30,6 @@ feature parity, as this would require a larger codebase for a close-to-zero user
       * Processors: 4, Memory: 4096 (modify this as you need less or more)
       * Leave the rest as default
       * Hit Install
-    * To install Azur Lane, you MUST install the ARM translation layer (`libhoudini`) from this repo: https://github.com/m9rco/Genymotion_ARM_Translation
-      * Only supports up to Android 9
-      * Read [README.md](https://github.com/m9rco/Genymotion_ARM_Translation/blob/master/README.md) for which file to download
-      * For Android 7.1 download [here](https://github.com/m9rco/Genymotion_ARM_Translation/blob/master/package/Genymotion-ARM-Translation_for_7.X.zip)
-      * Drag the downloaded ZIP file to emulator, click "OK" when it asks you to flash.
-      * Restart the emulator.
     * (Optional) If you have to install Google Play to install Azur Lane (or you can just sideload the apk and obb from APKPure), click on the down arrow on bottom right of the emulator control panel, select "Install Open GApps" and follow the instructions. The emulator will restart and you can install the game.
     * Enable debugging mode
     * To know the emulator name for alas, type in terminal `adb devices`, and the name will show up in the list.
