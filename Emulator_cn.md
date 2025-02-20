@@ -1,12 +1,12 @@
 # 设备支持文档
 
-[✅ 在MuMu 12模拟器上运行Alas【推荐】](#-在mumu-12模拟器上运行alas推荐)
+[✅ 【推荐】在MuMu 12模拟器上运行Alas](#-推荐在mumu-12模拟器上运行alas)
 
-[✅ 在雷电模拟器上运行Alas【推荐】](#-在雷电模拟器上运行alas推荐)
+[✅ 【推荐】在雷电模拟器上运行Alas](#-推荐在雷电模拟器上运行alas)
 
-[✅ 在蓝叠模拟器上运行Alas【推荐】](#-在蓝叠模拟器上运行alas推荐)
+[✅ 在蓝叠模拟器上运行Alas](#-在蓝叠模拟器上运行alas)
 
-[✅ 在夜神模拟器上运行Alas【推荐】](#-在夜神模拟器上运行alas推荐)
+[✅ 在夜神模拟器上运行Alas](#-在夜神模拟器上运行alas)
 
 [⚠ 在逍遥模拟器上运行Alas](#-在逍遥模拟器上运行alas)
 
@@ -16,9 +16,9 @@
 
 [✅ 在AVD上运行Alas](#-在avd上运行alas)
 
-[✅ 在Mac上运行Alas](#-在mac上运行alas)
+[✅ 在Mac上运行Alas(ARM架构)](#-在mac上运行alasarm架构)
 
-[✅ 在ARM架构CPU的Mac上运行Alas](#-在arm架构cpu的mac上运行alas)
+[✅ 在Mac上运行Alas(x86架构)](#-在mac上运行alasx86架构)
 
 [✅ 在Docker上运行Alas](#-在docker上运行alas)
 
@@ -34,13 +34,13 @@
 
 [⚠ 在安卓真机运行游戏+电脑运行Alas](#-在安卓真机运行游戏电脑运行alas)
 
-## ⚙️ 更换设备运行时的注意事项【必看】
+## ⚙ 【必看】更换设备运行时的注意事项
 
 1. 分辨率设置为 `1280x720`（不是这个分辨率则截图报错）。
 2. 按 [要求](https://github.com/LmeSzinc/AzurLaneAutoScript#%E4%BF%AE%E6%94%B9%E6%B8%B8%E6%88%8F%E8%AE%BE%E7%BD%AE) 修改游戏设置。
 3. 在新设备上配好当期 Meta 和往期 Meta 的出击阵容，因为游戏客户端的 Meta 阵容只保存在本地不是云同步的。这点非常重要，很多用户上云后都因为没有 Meta 队伍而报错。
 
-## ✅ 在MuMu 12模拟器上运行Alas【推荐】
+## ✅ 【推荐】在MuMu 12模拟器上运行Alas
 
 完美支持。MuMu 12 对较低配置的电脑支持更好，整体流畅度会提升。支持控制模拟器启动和重启。
 
@@ -54,7 +54,7 @@ MuMu 模拟器国内版： https://mumu.163.com/ ，MuMu 模拟器国际版：ht
 2. 关闭`后台挂机时保活运行` 。
 3. 关闭 `网络桥接模式` 。
 
-## ✅ 在雷电模拟器上运行Alas【推荐】
+## ✅ 【推荐】在雷电模拟器上运行Alas
 
 完美支持，需要在模拟器 `设置` 处，将 `ADB 调试` 设置为 `开启本地连接`。
 
@@ -64,7 +64,7 @@ MuMu 模拟器国内版： https://mumu.163.com/ ，MuMu 模拟器国际版：ht
 
 <img src="Emulator_cn.assets/LDPlayer_ADB.png" alt="LDPlayer_ADB" style="zoom: 67%;" />
 
-## ✅ 在蓝叠模拟器上运行Alas【推荐】
+## ✅ 在蓝叠模拟器上运行Alas
 
 支持。需要在模拟器 `设置` 中打开 `ADB调试`。
 
@@ -78,7 +78,7 @@ MuMu 模拟器国内版： https://mumu.163.com/ ，MuMu 模拟器国际版：ht
 
 <img src="Emulator_cn.assets/BlueStacks_ADB.png" alt="2022-12-20_22-32-22_QLBUl7vPkg_1050_594" style="zoom:50%;" />
 
-## ✅ 在夜神模拟器上运行Alas【推荐】
+## ✅ 在夜神模拟器上运行Alas
 
 支持。
 
@@ -118,17 +118,23 @@ x86 架构必须安装 houdini/libndk 转译器才可以安装并进入游戏。
 
 AVD：https://developer.android.com/studio/run/managing-avds
 
-## ✅ 在Mac上运行Alas
-
-支持，但需要折腾。
-
-使用 AVD 模拟器，参照 [手动安装教程](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Installation_cn#%E6%89%8B%E5%8A%A8%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B)，里面有关于Mac安装的部分。
-
-## ✅ 在ARM架构CPU的Mac上运行Alas
+## ✅ 在Mac上运行Alas(ARM架构)
 
 支持，但需要折腾。
 
 参照群友 binss 的博客文章：https://www.binss.me/blog/run-azurlaneautoscript-on-arm64/
+
+模拟器可使用：
+
+- 【推荐】BlueStacks Air：https://www.bluestacks.com/mac
+- 【推荐】（收费）MuMu模拟器 PRO：https://mumu.163.com/mac/
+- AVD：https://developer.android.com/studio/run/managing-avds
+
+## ✅ 在Mac上运行Alas(x86架构)
+
+支持，但需要折腾。
+
+使用 AVD 模拟器，参照 [手动安装教程](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Installation_cn#%E6%89%8B%E5%8A%A8%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B)，里面有关于Mac安装的部分。
 
 ## ✅ 在Docker上运行Alas
 
