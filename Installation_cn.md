@@ -285,6 +285,24 @@ source alas_venv/bin/activate
 pip3 install -r requirements-in.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
 ```
 
+#### ARM Mac版
+编译安装arm相关的库十分繁琐，而原生arm mxnet编译版可以在conda中安装。conda中支持最低版本的arm python=3.8
+
+先安装 [`miniforge`](https://github.com/conda-forge/miniforge) 或者`conda`在mac上
+```
+进入文件夹
+cd AzurLaneAutoScript
+
+使用conda创建arm mac环境
+conda env create -f environment-arm-mac.yml 
+
+激活环境alas python环境
+conda activate alas
+
+运行gui
+python gui.py
+```
+
 
 ### 准备模拟器
 
