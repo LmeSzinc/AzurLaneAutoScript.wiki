@@ -191,7 +191,7 @@ Manual installation tutorial is for developers only, requiring basic programing 
 git clone https://github.com/LmeSzinc/AzurLaneAutoScript
 ```
 
-	2. Enter the directory.
+2. Enter the directory.
 
 ```
 cd AzurLaneAutoScript
@@ -236,6 +236,31 @@ pip install -r D:\AzurLaneAutoScript\requirements.txt
 > ```
 > pip install python_Levenshtein-0.12.0-cp37-cp37m-win_amd64.whl
 > ```
+
+
+
+#### ARM Mac Environment
+Compiling and installing ARM-related libraries can be quite complicated, but a precompiled native ARM version of MXNet is available through Conda. The Conda package supports ARM Python versions starting from 3.8.
+
+1. Install [`miniforge`](https://github.com/conda-forge/miniforge) or`conda` in arm mac
+
+2. Enter the directory
+```
+cd AzurLaneAutoScript
+```
+
+3. Create a virtual environment with dependencies
+```
+conda env create -f environment-arm-mac.yml
+```
+
+4. Activate the environment you have just created
+```
+conda activate alas
+```
+
+
+
 
 ### Prepare Emulator
 
