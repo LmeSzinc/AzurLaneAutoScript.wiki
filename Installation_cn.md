@@ -410,39 +410,6 @@ python -m uiautomator2 init
 
 	安装完成后，你会在模拟器中看到一个小黄车图标的应用，名为 `ATX`。
 
-### 运行Alas前Mac还需要额外做的一步（如果你的adb是关闭SIP文件保护系统放进去的话则不需要执行）
-
-打开`AzurLaneAutoScript`目录下的`module/device/connection.py`，先进行备份
-
-然后
-
-```
-在第13行：
-adb_binary_list = [
-        r'.\adb\adb.exe',
-        r'.\toolkit\Lib\site-packages\adbutils\binaries\adb.exe',
-        r'.\python\Lib\site-packages\adbutils\binaries\adb.exe',
-        '/usr/bin/adb'
-    ]
-添加你在上面步骤里面添加的adb目录，如
-adb_binary_list = [
-        r'.\adb\adb.exe',
-        r'.\toolkit\Lib\site-packages\adbutils\binaries\adb.exe',
-        r'.\python\Lib\site-packages\adbutils\binaries\adb.exe',
-        '/usr/bin/adb',
-        '/Users/你的用户名/bin/adb', # 使用adb安装中方法2的补充这个
-        '/opt/homebrew/bin/adb'    # 使用brew安装的补充这个
-    ]
-    
-第142行：
-if self.adb_binary == '/usr/bin/adb':
-改成：
-if self.adb_binary == '/usr/bin/adb' or self.adb_binary == '/Users/你的用户名/bin/adb':
-或者 if self.adb_binary == '/usr/bin/adb' or self.adb_binary == '/opt/homebrew/bin/adb': 
-```
-
-保存文件即可
-
 ### 运行 Alas
 
 1. 在激活虚拟环境后，执行：
