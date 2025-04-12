@@ -10,6 +10,7 @@
 # 自动安装教程
 
 自动安装包仅适用于 Windows 系统，Mac 和 Linux 系统下的安装需要按照手动安装教程进行。
+
 补充:也可参阅[设备支持文档【Emulator_cn】](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Emulator_cn)，若无相关说明在遵循手动安装教程
 
 ### 获取自动安装包
