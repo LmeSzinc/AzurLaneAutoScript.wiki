@@ -240,6 +240,9 @@ pip install -r D:\AzurLaneAutoScript\requirements.txt
 
 
 #### ARM Mac Environment
+
+Check [#1873](https://github.com/LmeSzinc/AzurLaneAutoScript/issues/1873)
+
 Compiling and installing ARM-related libraries can be quite complicated, but a precompiled native ARM version of MXNet is available through Conda. The Conda package supports ARM Python versions starting from 3.8.
 
 1. Install [`miniforge`](https://github.com/conda-forge/miniforge) or`conda` in arm mac
