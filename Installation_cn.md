@@ -288,6 +288,9 @@ pip3 install -r requirements-in.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
 ```
 
 #### ARM Mac版
+
+检查 [#1873](https://github.com/LmeSzinc/AzurLaneAutoScript/issues/1873)
+
 编译安装arm相关的库十分繁琐，而原生arm mxnet编译版可以在conda中安装。conda中支持最低版本的arm python=3.8
 
 先安装 [`miniforge`](https://github.com/conda-forge/miniforge) 或者`conda`在mac上
