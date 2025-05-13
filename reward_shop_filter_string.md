@@ -129,8 +129,8 @@ tip:商店过滤器留空会执行默认配置，而仅输入一个空格将不�
 | Logger type     | Description         | 描述                 |
 | --------------- | ------------------- | -------------------- |
 | `Logger`        | Any types of logger | 任意类型的坐标记录仪 |
-| `LoggerAbyssal` | Abyssal zone logger | 海域坐标记录仪       |
-| `LoggerObscure` | Obscure zone logger | 塞壬坐标记录仪       |
+| `LoggerAbyssal` | Abyssal zone logger | 塞壬坐标记录仪       |
+| `LoggerObscure` | Obscure zone logger | 海域坐标记录仪       |
 
 | Tuning type            | Description                | 描述               |
 | ---------------------- | -------------------------- | ------------------ |
