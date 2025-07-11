@@ -85,7 +85,7 @@ DR|PRY
 |S5Name         |五期舰娘名称   |S6Name     |六期舰娘名称     |S7Name   |七期舰娘名称     |S8Name      |八期舰娘名称       |
 |---            |---           |---        |---             |---      |---             |---          |---               |
 |Plymouth       | 普利茅斯      |Kearsarge  |奇尔沙治        |Napoli   | 那不勒斯        |GoudenLeeuw |金狮               |
-|Rupprecht      | 普鲁雷希特亲王 |Shimanto   |四万十          |Nakhimov | 纳希莫夫海军上将 |Mecklenburg |梅克伦堡           |
+|Rupprecht      | 鲁普雷希特亲王 |Shimanto   |四万十          |Nakhimov | 纳希莫夫海军上将 |Mecklenburg |梅克伦堡           |
 |Harbin         | 哈尔滨        |Schultz    |菲利克斯·舒尔茨 |Halford  | 哈尔福德        |Dmitri      |迪米特里·顿斯科伊  |
 |Chkalov        | 契卡洛夫      |Hindenburg |兴登堡          |Bayard   | 贝亚德          |Kansas      |堪萨斯             |
 |Brest          | 布雷斯特      |Flandre    |弗兰德尔        |Daisen   | 大山            |Vittorio    |维托里奥·库尼贝尔蒂 |
