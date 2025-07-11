@@ -81,13 +81,13 @@ DR|PRY
 |Roon           | 罗恩     |Friedrich      | 腓特烈大帝 |Odin           | 奥丁     |MarcoPolo      | 马可波罗 |
 |SaintLouis     | 路易九世 |Gascogne       | 加斯科涅    |
 
-|S5Name         |五期舰娘名称 |S6Name     |六期舰娘名称      |S7Name   |七期舰娘名称     |S8Name      |八期舰娘名称
-|---            |---         |---        |---              |---      |---             |---          |---
-|Plymouth       | 普利茅斯    |Kearsarge  |奇尔沙治         |Napoli   | 那不勒斯        |GoudenLeeuw |金狮
-|Rupprecht      | 普鲁雷希特  |Shimanto   |四万十           |Nakhimov | 纳希莫夫海军上将 |Mecklenburg |梅克琳达
-|Harbin         | 哈尔滨      |Schultz    |弗郎西斯卡·舒伯特 |Halford  | 哈尔福德        |Dmitri      |迪米特里·顿斯科伊
-|Chkalov        | 契卡洛夫    |Hindenburg |兴登堡           |Bayard   | 贝亚德          |Kansas      |堪萨斯
-|Brest          | 布雷斯特    |Flandre    |弗兰德尔         |Daisen   | 大山            |Vittorio    |维托里奥·库尼贝尔蒂
+|S5Name         |五期舰娘名称 |S6Name     |六期舰娘名称      |S7Name   |七期舰娘名称     |S8Name      |八期舰娘名称       |
+|---            |---         |---        |---              |---      |---             |---          |---               |
+|Plymouth       | 普利茅斯    |Kearsarge  |奇尔沙治         |Napoli   | 那不勒斯        |GoudenLeeuw |金狮               |
+|Rupprecht      | 普鲁雷希特  |Shimanto   |四万十           |Nakhimov | 纳希莫夫海军上将 |Mecklenburg |梅克琳达           |
+|Harbin         | 哈尔滨      |Schultz    |弗郎西斯卡·舒伯特 |Halford  | 哈尔福德        |Dmitri      |迪米特里·顿斯科伊  |
+|Chkalov        | 契卡洛夫    |Hindenburg |兴登堡           |Bayard   | 贝亚德          |Kansas      |堪萨斯             |
+|Brest          | 布雷斯特    |Flandre    |弗兰德尔         |Daisen   | 大山            |Vittorio    |维托里奥·库尼贝尔蒂 |
 
 ### Duration
 
