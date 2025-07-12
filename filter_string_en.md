@@ -13,6 +13,7 @@ This doc will show how to write "filter string" to choose research projects.
 | S5         | research series 5 | 五期科研 |
 | S6         | research series 6 | 六期科研 |
 | S7         | research series 7 | 七期科研 |
+| S8         | research series 8 | 八期科研 |
 
 ## Select project type
 
@@ -57,7 +58,7 @@ This doc will show how to write "filter string" to choose research projects.
 | Brest | Brest | 布雷斯特 |
 | Kearsarge | Kearsarge | 奇尔沙治 |
 | Shimanto | Shimanto | 四万十 |
-| Schultz | Felix Schultz | 弗郎西斯卡·舒伯特 |
+| Schultz | Felix Schultz | 菲利克斯·舒尔茨 |
 | Hindenburg | Hindenburg | 兴登堡 |
 | Flandre | Flandre | 弗兰德尔 |
 | Napoli | Napoli | 那不勒斯 |
@@ -65,6 +66,11 @@ This doc will show how to write "filter string" to choose research projects.
 | Halford | Halford | 哈尔福德 |
 | Bayard | Bayard | 贝亚德 |
 | Daisen | Daisen | 大山 |
+| GoudenLeeuw | Gouden Leeuw | 金狮 |
+| Mecklenburg | Mecklenburg | 梅克伦堡 |
+| Dmitri | Dmitri Donskoi | 迪米特里·顿斯科伊 |
+| Kansas | Kansas | 堪萨斯 |
+| Vittorio | Vittorio Cuniberti | 维托里奥·库尼贝尔蒂 |
 
 ## Select research duration
 
