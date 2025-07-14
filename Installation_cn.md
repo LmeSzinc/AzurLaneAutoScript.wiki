@@ -208,7 +208,7 @@ Alas 客户端的本质，或者说 Electron 的本质，是 Node.js 服务器 +
 
 手动安装教程是为开发者编写的，使用手动安装教程需要有基本的编程知识。如果你不是正在或者有意开发 Alas，那么建议使用自动安装器，不需要阅读这一章节。Mac 和 Linux 系统下也需要手动安装。
 
-### 获取 Alas
+### 一、获取 Alas
 
 1. 请使用 Git，不要直接下载源码的 zip 压缩包。
 
@@ -227,8 +227,8 @@ git clone https://github.com/LmeSzinc/AzurLaneAutoScript
 cd AzurLaneAutoScript
 ```
 
-### 准备运行环境
-
+### 二、准备运行环境
+#### （一）Window/Linux版
 由于 Alas 使用 python 版本和依赖都比较旧，这里建议创建一个新的 python 虚拟环境，而不是使用你本机安装的 python。下面以 Anaconda 为例创建虚拟环境，当然，你也可以使用 venv 等。
 
 1. 创建名为 alas 的虚拟环境，你也可以将它命名为任意名字。python 版本必须为 3.7.6。（不要使用 3.8 或更高版本，以免带来麻烦）
@@ -269,7 +269,7 @@ pip install -r D:\AzurLaneAutoScript\requirements.txt -i https://pypi.douban.com
 > pip install python_Levenshtein-0.12.0-cp37-cp37m-win_amd64.whl
 > ```
 
-#### Mac版
+#### （二）Mac版
 
 python 版本必须为 3.7.6，假设你刚才clone的目录为`/Users/你的用户名/Desktop`，（本文默认python3为python3.7, 因为你的mac可能不只有一个python3, 如果执行python3发现版本不为3.7.6时，将命令中python3换为python3.7, pip3换成pip3.7）
 
@@ -287,9 +287,9 @@ source alas_venv/bin/activate
 pip3 install -r requirements-in.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
 ```
 
-#### ARM Mac版
+#### （三）ARM Mac版
 
-检查 [#1873](https://github.com/LmeSzinc/AzurLaneAutoScript/issues/1873)
+首先请检查 [#1873](https://github.com/LmeSzinc/AzurLaneAutoScript/issues/1873)或者参考群友[Dreamry2C](https://github.com/Dreamry2C/MAC-arm-conda-alas?tab=readme-ov-file)的environment.yml 文件辅助接下来的安装（群友的安装教程也值得参考）。
 
 编译安装arm相关的库十分繁琐，而原生arm mxnet编译版可以在conda中安装。conda中支持最低版本的arm python=3.8
 
@@ -303,13 +303,10 @@ conda env create -f environment-arm-mac.yml
 
 激活环境alas python环境
 conda activate alas
-
-运行gui
-python gui.py
 ```
 
 
-### 准备模拟器
+### 三、准备模拟器
 
 1. 选择一款模拟器，并在上面安装碧蓝航线，模拟器分辨率设置为 `1280x720` 。
 
@@ -415,7 +412,7 @@ python -m uiautomator2 init
 
 	安装完成后，你会在模拟器中看到一个小黄车图标的应用，名为 `ATX`。
 
-### 运行 Alas
+### 四、运行 Alas
 
 1. 在激活虚拟环境后，执行：
 
@@ -427,7 +424,7 @@ python gui.py
 
 2. 参照 “开始使用 Alas” 一节，进行设置。
 
-### 使用桌面客户端
+### 五、使用桌面客户端
 
 桌面客户端是跨平台的，Windows，Mac 和 Linux 系统下均可以构建。
 
