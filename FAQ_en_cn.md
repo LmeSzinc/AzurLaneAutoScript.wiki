@@ -135,6 +135,22 @@ If the above does not help, check if you are using Anaconda. Old Anaconda versio
 
 If you still encounter the error after you have checked all the previous solutions, download [Dependencies](https://github.com/lucasg/Dependencies) and open the ``cv2.pyd`` (located usually at ``C:\Users\username\AppData\Local\Programs\Python\PythonXX\Lib\site-packages\cv2``) file with it to debug missing DLL issues.
 
+<hr/>
+
+## 舰队选择界面Alas一直点击FLEET_1_CHOOSE | Alas keeps clicking FLEET_1_CHOOSE in fleet selection UI([#4844](https://github.com/LmeSzinc/AzurLaneAutoScript/issues/4844))
+
+```log
+2025-07-22 16:20:57.145 | WARNING | Too many click for a button: FLEET_1_CHOOSE                                        
+2025-07-22 16:20:57.146 | WARNING | History click: ['4-1', 'MAP_PREPARATION', 'FLEET_2_CLEAR', 'FLEET_1_CHOOSE',       
+'FLEET_1_CHOOSE', 'FLEET_1_CHOOSE', 'FLEET_1_CHOOSE', 'FLEET_1_CHOOSE', 'FLEET_1_CHOOSE', 'FLEET_1_CHOOSE',            
+'FLEET_1_CHOOSE', 'FLEET_1_CHOOSE', 'FLEET_1_CHOOSE', 'FLEET_1_CHOOSE', 'FLEET_1_CHOOSE']                              
+2025-07-22 16:20:57.148 | ERROR | GameTooManyClickError: Too many click for a button: FLEET_1_CHOOSE  
+```
+
+没有解锁第四舰队导致Alas无法正常识别，请先通过主线5-4解锁第四舰队方可正常运行。
+
+You did not unlock the fourth fleet, Alas can't work. Please pass the 5-4 manually and unlock the fourth fleet. After that, Alas should work.
+
 
 # 以下部分问题已经过时，仅供参考 | Some of the following questions are outdated and are for reference only
 
