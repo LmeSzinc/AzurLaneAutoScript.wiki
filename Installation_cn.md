@@ -242,7 +242,7 @@ conda create -n alas python==3.7.6 -y
 conda activate alas
 ```
 
-3. 安装依赖（这里使用了豆瓣源）：
+3. 安装依赖（这里使用了清华源）：
 
 ```
 pip install -r D:\AzurLaneAutoScript\requirements.txt -i https://mirrors.tuna.tsinghua.edu.cn/pypi/web/simple
