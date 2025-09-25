@@ -64,7 +64,6 @@ PypiMirror: 'https://pypi.tuna.tsinghua.edu.cn/simple'
 > 这是因为国内的 pypi 镜像不稳定，你可以尝试重新打开 `Alas.exe`。如果问题未能解决，可以尝试其他国内镜像。
 >
 > - 清华源：`https://pypi.tuna.tsinghua.edu.cn/simple` --此为 cn 包默认使用的镜像源
-> - 豆瓣源：`https://pypi.douban.com/simple/`
 > - 阿里源：`https://mirrors.aliyun.com/pypi/simple/`
 > - 通过搜索引擎获得更多的国内 pypi 镜像
 
@@ -246,7 +245,7 @@ conda activate alas
 3. 安装依赖（这里使用了豆瓣源）：
 
 ```
-pip install -r D:\AzurLaneAutoScript\requirements.txt -i https://pypi.douban.com/simple/
+pip install -r D:\AzurLaneAutoScript\requirements.txt -i https://mirrors.tuna.tsinghua.edu.cn/pypi/web/simple
 ```
 
 >如果你遇到了网络连接问题，重试即可
