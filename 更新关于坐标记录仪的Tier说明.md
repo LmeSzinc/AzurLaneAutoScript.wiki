@@ -118,29 +118,30 @@ tip:商店过滤器留空会执行默认配置，而仅输入一个空格将不�
 | `PlatePlane`   | Plane plate        | 舰载机部件         |
 | `PlateRandom`  | Random plate       | 未知装备部件       |
 
-| Retrofit type | Description               | 描述           |
-| ------------- | ------------------------- | -------------- |
+| Retrofit type | Description               | 描述      |
+| ------------- | ------------------------- | ------- |
 | `Retrofit`    | Any types of retrofit     | 任意类型的图纸 |
-| `RetrofitDD`  | Destroyer retrofit        | 驱逐改造图纸   |
-| `RetrofitCL`  | Cruiser retrofit          | 巡洋改造图纸   |
-| `RetrofitBB`  | Battle ship retrofit      | 战列改造图纸   |
-| `RetrofitCV`  | Aircraft carrier retrofit | 航母改造图纸   |
+| `RetrofitDD`  | Destroyer retrofit        | 驱逐改造图纸  |
+| `RetrofitCL`  | Cruiser retrofit          | 巡洋改造图纸  |
+| `RetrofitBB`  | Battle ship retrofit      | 战列改造图纸  |
+| `RetrofitCV`  | Aircraft carrier retrofit | 航母改造图纸  |
 
-| Logger type     | Description         | 描述                 |
-| --------------- | ------------------- | -------------------- |
+| Logger type     | Description         | 描述         |
+| --------------- | ------------------- | ---------- |
 | `Logger`        | Any types of logger | 任意类型的坐标记录仪 |
-| `LoggerAbyssal` | Abyssal zone logger | 塞壬坐标记录仪       |
-| `LoggerObscure` | Obscure zone logger | 海域坐标记录仪       |
+| `LoggerAbyssal` | Abyssal zone logger | 塞壬坐标记录仪    |
+| `LoggerObscure` | Obscure zone logger | 海域坐标记录仪    |
 
 | Tuning type            | Description                | 描述               |
-| ---------------------- | -------------------------- | ------------------ |
-| `Tuning`               | Any types of Tuning sample | 任意类型的效能样本 |
-| `TuningCombat`         | Tuning combat              | 强力效能样本-攻击  |
-| `TuningOffense`        | Tuning offense             | 强力效能样本-耐久  |
-| `TuningSurvival`       | Tuning survival            | 强力效能样本-恢复  |
-| `TuningSampleCombat`   | Tuning combat T1           | 效能样本-攻击      |
-| `TuningSampleOffense`  | Tuning offense T1          | 效能样本-耐久      |
-| `TuningSampleSurvival` | Tuning survival T1         | 效能样本-恢复      |
+| ---------------------- | -------------------------- | ---------------- |
+| `Tuning`               | Any types of Tuning sample | 任意类型的效能样本或强力效能样本 |
+| `TuningCombat`         | Tuning combat T2           | 强力效能样本-攻击        |
+| `TuningOffense`        | Tuning offense T2          | 强力效能样本-耐久        |
+| `TuningSurvival`       | Tuning survival T2         | 强力效能样本-恢复        |
+| `TuningSample`         | Any types of Tuning Sample | 任意类型的效能样本        |
+| `TuningSampleCombat`   | Tuning combat T1           | 效能样本-攻击          |
+| `TuningSampleOffense`  | Tuning offense T1          | 效能样本-耐久          |
+| `TuningSampleSurvival` | Tuning survival T1         | 效能样本-恢复          |
 
 | Tuning type            | Description                | 描述                   |
 | ---------------------- | -------------------------- | ---------------------- |
@@ -153,7 +154,7 @@ tip:商店过滤器留空会执行默认配置，而仅输入一个空格将不�
 Add `T[Tier]` after items can specify its tier.  
 在商品后添加 `T[Tier]` 可以指定稀有度。
 
-| Item                  | Available tires 可用的稀有度                       | Examples 示例                                        |
+| Item                  | Available tires 可用的稀有度                             | Examples 示例                                          |
 | --------------------- | -------------------------------------------------- | ---------------------------------------------------- |
 | ActionPoint           | `20, 50, 100`                                      | `ActionPoint20`, `ActionPoint100`                    |
 | Book                  | `1-3`(General), `2-3`(Guild, Medal), `4` (Voucher) | `BookT3`, `BookRedT3`                                |
@@ -163,13 +164,15 @@ Add `T[Tier]` after items can specify its tier.
 | Food                  | `1, 2, 4-6`(General), `4-6`(Guild)                 | `FoodT1`, `FoodT6`                                   |
 | GearDesignPlan        | `2, 3`                                             | `GearDesignPlanT2`, `GearDesignPlanT3`               |
 | Logger                | `5-6`(Voucher)                                     | `LoggerT5`, `LoggerT6`                               |
+| LoggerAbyssal         | `4-6`                                              | `LoggerAbyssalT4`, `LoggerAbyssalT6`                 |
+| LoggerObscure         | `2-6`                                              | `LoggerObscureT2`, `LoggerObscureT6`                 |
 | METARedBook           | `1, 2`(Voucher)                                    | `METARedBookT1`, `METARedBookT2`                     |
 | OrdnanceTestingReport | `1-3`                                              | `OrdnanceTestingReportT1`, `OrdnanceTestingReportT3` |
 | Plate                 | `1-3`(General), `2-4`(Guild)                       | `PlateT4`, `PlateGeneralT3`                          |
 | PlateRandom           | `4`                                                | `PlateRandomT4`                                      |
 | Retrofit              | `1-3`(Medal), `2-3`(Guild)                         | `RetrofitT3`, `RetrofitDDT3`                         |
 | Retrofit              | `1-3`(Medal), `2-3`(Guild)                         | `RetrofitT3`, `RetrofitDDT3`                         |
-| Tuning                | `Tuning`(Voucher), `TuningSample`(Voucher)         | `TuningCombat` ,`   TuningSampleCombat`              |
+
 
 **`BoxT1` in Medal shop is `Submarine Tech Box`.**  
 **兑换商店中的 `深海潜航新手装备箱` 是 `BoxT1`。**
