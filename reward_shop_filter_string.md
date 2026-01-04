@@ -142,6 +142,12 @@ tip:商店过滤器留空会执行默认配置，而仅输入一个空格将不�
 | `TuningSampleOffense`  | Tuning offense T1          | 效能样本-耐久      |
 | `TuningSampleSurvival` | Tuning survival T1         | 效能样本-恢复      |
 
+| Tuning type            | Description                | 描述                   |
+| ---------------------- | -------------------------- | ---------------------- |
+| `GearPart`             | Any types of Gear part     | 任意类型的突破部件      |
+| `GearPartPrototype`    | Gear part prototype        | 特装型突破部件         |
+| `GearPartSpecialized`  | Gear part specialized      | 试作型突破部件         |
+
 ### Tiers
 
 Add `T[Tier]` after items can specify its tier.  
