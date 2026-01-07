@@ -263,6 +263,16 @@ LoggerAbyssal > LoggerObscure > HECombatPlan > Tuning > Book > Coin
 ```
 ### OS shop 大世界港口商店过滤器
 
+The following is a recommended custom configuration, with the sorting order based on the Azur Lane WIKI Operation Siren Exchange Ranking version 20260104.
+以下是一个推荐的自定义配置，排序顺序根据碧蓝航线WIKi大世界兑换榜20260104版本。
+
 ```
-ActionPoint > DevelopmentMaterialT3 > GearDesignPlan > GearPart > Logger > OrdnanceTestingReport > PlateRandom
+CostYellowCoins:
+> ActionPoint > PurpleCoins
+> LoggerObscureT6 > LoggerAbyssalT6 > LoggerObscureT5 > LoggerAbyssalT4 > LoggerAbyssalT4 > EnergyStorageDevice
+> CostPurpleCoins:
+> GearDesignPlanT3 > PlateRandomT4 > DevelopmentMaterialT3 > GearPartPrototype > GearPartSpecialized
+> GearDesignPlanT2 > OrdnanceTestingReportT3 > OrdnanceTestingReportT2
+> CrystallizedHeatResistantSteel> NanoceramicAlloy > NeuroplasticProstheticArm > SupercavitationGenerator > METARedBook
+> OrdnanceTestingReportT1 > DevelopmentMaterial > Tuning
 ```
