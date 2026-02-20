@@ -196,6 +196,22 @@ url: http://gotify.example.com
 token: YOUR_TOKEN       # Applications Token
 ```
 
+### Qmsg
+
+> [官网](https://qmsg.zendee.cn/)
+
+```yaml
+provider: qmsg
+key: 在Qmsg官网申请的key
+qq: xxxxxxxxxx
+```
+标准的错误推送示例：
+```
+Alas <alas> crashed
+
+<alas> GamePageUnknownError
+```
+
 
 ### 自定义 Webhook
 ```yaml
