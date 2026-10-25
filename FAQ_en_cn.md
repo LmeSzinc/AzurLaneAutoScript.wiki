@@ -4,6 +4,13 @@
 
 Here list some frequently asked questions (FAQ).
 
+## 卡在`battle_0`超时，演习卡在结算页面 | Stuck at battle_0 or Exercise ([#6034](https://github.com/LmeSzinc/AzurLaneAutoScript/issues/6034))
+请检查是否使用了尚未适配的战斗UI。
+
+战斗UI由于缺乏维护，一般很难及时更新到最新的种类。
+
+建议使用传统UI，基础款新UI和战斗UI装扮均无法使用脚本控制潜艇手动召唤。
+
 ## Alas 白屏 | Display white screen when opening Alas ([#876](https://github.com/LmeSzinc/AzurLaneAutoScript/issues/876))
 由未知原因引起的问题. (~~electron特性~~)
 
