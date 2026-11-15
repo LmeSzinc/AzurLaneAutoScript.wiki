@@ -47,6 +47,7 @@
 | S6         |  六期科研 |
 | S7         |  七期科研 |
 | S8         |  八期科研 |
+| S9         |  九期科研 |
 
 ### Genre
 
@@ -89,6 +90,14 @@ DR|PRY
 |Harbin         | 哈尔滨        |Schultz    |菲利克斯·舒尔茨 |Halford  | 哈尔福德        |Dmitri      |迪米特里·顿斯科伊  |
 |Chkalov        | 契卡洛夫      |Hindenburg |兴登堡          |Bayard   | 贝亚德          |Kansas      |堪萨斯             |
 |Brest          | 布雷斯特      |Flandre    |弗兰德尔        |Daisen   | 大山            |Vittorio    |维托里奥·库尼贝尔蒂 |
+
+| S9Name | 九期舰娘名称 |
+| --- | --- |
+| Valparaiso | 瓦尔帕莱索 |
+| MaxImmelmann | 马克斯·殷麦曼 |
+| Duncan | 邓肯 |
+| Takahashi | 高梁 |
+| Orage | 暴风雨 |
 
 ### Duration
 
