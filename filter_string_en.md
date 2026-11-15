@@ -14,6 +14,7 @@ This doc will show how to write "filter string" to choose research projects.
 | S6         | research series 6 | 六期科研 |
 | S7         | research series 7 | 七期科研 |
 | S8         | research series 8 | 八期科研 |
+| S9         | research series 9 | 九期科研 |
 
 ## Select project type
 
@@ -71,6 +72,11 @@ This doc will show how to write "filter string" to choose research projects.
 | Dmitri | Dmitri Donskoi | 迪米特里·顿斯科伊 |
 | Kansas | Kansas | 堪萨斯 |
 | Vittorio | Vittorio Cuniberti | 维托里奥·库尼贝尔蒂 |
+| Valparaiso | Valparaíso | 瓦尔帕莱索 |
+| MaxImmelmann | Max Immelmann | 马克斯·殷麦曼 |
+| Duncan | Duncan | 邓肯 |
+| Takahashi | Takahashi | 高梁 |
+| Orage | Orage | 暴风雨 |
 
 ## Select research duration
 
